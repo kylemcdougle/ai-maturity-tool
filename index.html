@@ -319,6 +319,7 @@
             }
             
             .maturity-option {
+                box-sizing: border-box;
                 width: 100%;
                 padding: 12px;
                 display: flex;
@@ -447,7 +448,7 @@
 <body>
     <div class="container">
         <h1>Government AI Maturity Assessment Tool</h1>
-        <p class="subtitle">Comprehensive evaluation framework based on international best practices</p>
+        <p class="subtitle">13 questions across six areas</p>
         
         <div class="tabs">
             <div class="tab active" onclick="showTab('instructions')">Instructions</div>
@@ -989,7 +990,6 @@
                     <li>Dimension scores and weights</li>
                     <li>Overall maturity calculation</li>
                     <li>Improvement recommendations for low-scoring areas</li>
-                    <li>Benchmark comparison data</li>
                 </ul>
                 
                 <div class="export-section">
@@ -1078,8 +1078,9 @@
             
             // Calculate dimension scores
             for (const [dimension, data] of Object.entries(assessmentData)) {
-                if (data.scores.length > 0) {
-                    const avgScore = data.scores.reduce((a, b) => a + b, 0) / data.scores.length;
+                const answered = data.scores.filter(v => v > 0);
+                if (answered.length > 0) {
+                    const avgScore = answered.reduce((a, b) => a + b, 0) / answered.length;
                     const scoreElement = document.getElementById(dimension + 'Score');
                     const progressElement = document.getElementById(dimension + 'Progress');
                     
@@ -1095,7 +1096,7 @@
             
             // Calculate overall score
             if (totalWeight > 0) {
-                overallScore = overallScore / totalWeight;
+                overallScore = Math.round(overallScore / totalWeight * 100) / 100;
                 document.getElementById('overallScore').textContent = overallScore.toFixed(1);
                 
                 // Determine maturity level
@@ -1115,6 +1116,7 @@
         }
         
         function exportDetailedExcel() {
+            calculateScores();
             let csv = 'Government AI Maturity Assessment Results\n\n';
             csv += 'Assessment Date:,' + new Date().toLocaleDateString() + '\n\n';
             
@@ -1165,21 +1167,13 @@
                 { text: 'What is your AI transparency level?', dim: 'Stakeholder', rec: 'Create public AI registry and impact assessments' }
             ];
             
-            // Add question responses (this would be populated from actual selections)
+            // Add each question with the answer that was picked
             questions.forEach((q, index) => {
-                const questionNum = index + 1;
-                // In a real implementation, we would get the actual selected values
-                csv += '"' + q.text + '",' + q.dim + ',Not Selected,N/A,"' + q.rec + '"\n';
+                const picked = document.querySelector('.maturity-scale[data-question="' + (index + 1) + '"] .maturity-option.selected');
+                const level = picked ? parseInt(picked.dataset.value) : 0;
+                const answer = picked ? picked.querySelector('.description').textContent.trim() : 'Not answered';
+                csv += '"' + q.text + '",' + q.dim + ',"' + answer + '",' + (level || '') + ',"' + (level && level <= 2 ? q.rec : '') + '"\n';
             });
-            
-            // Benchmarking section
-            csv += '\n\nBENCHMARKING DATA\n';
-            csv += 'Maturity Level,Government Average,Leading Practice\n';
-            csv += 'Level 1 - Initial,15%,5%\n';
-            csv += 'Level 2 - Developing,35%,15%\n';
-            csv += 'Level 3 - Established,30%,30%\n';
-            csv += 'Level 4 - Advanced,15%,35%\n';
-            csv += 'Level 5 - Optimized,5%,15%\n';
             
             // Download the file
             const blob = new Blob([csv], { type: 'text/csv' });
