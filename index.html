@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Government AI Maturity Assessment Tool</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Public+Sans:wght@400;600;800&display=swap">
     <style>
         body {
             font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -444,6 +445,46 @@
             }
         }
     </style>
+    <style>
+        body{background:#1d2170;color:#1d2170;font-family:"Public Sans",system-ui,sans-serif;font-size:17px;padding:clamp(10px,3vw,40px)}
+        .container{max-width:1040px;border-radius:6px;box-shadow:none;border-top:16px solid #ffe14d;padding:clamp(18px,4vw,44px)}
+        h1,.section-header h2,.instructions h3,.score-display,.dimension-score{font-family:"Dela Gothic One",Impact,sans-serif;font-weight:400;color:#1d2170;letter-spacing:-.01em}
+        h1{font-size:clamp(24px,4.4vw,40px)!important;line-height:1.08;text-align:left;margin:0 0 6px}
+        .subtitle{text-align:left;color:#1d2170;font-size:17px!important}
+        .tabs{border:0;gap:8px;flex-wrap:wrap;overflow:visible}
+        .tab{border:3px solid #1d2170;border-radius:5px;background:#fff;color:#1d2170;font-weight:800;font-size:16px!important;padding:9px 16px!important;margin:0;transition:none}
+        .tab:hover{background:#ffe14d;color:#1d2170}
+        .tab.active{background:#1d2170;color:#fff;border:3px solid #1d2170;margin:0}
+        .section-header{background:#ffe14d;color:#1d2170;border-radius:0;padding:18px 20px!important}
+        .section-header h2{font-size:clamp(21px,3vw,28px)!important;line-height:1.12}
+        .section-description{opacity:1;font-size:16px!important}
+        .question-group{background:#fff8d1;border:0;border-radius:4px}
+        .question{font-weight:800;font-size:18px!important;line-height:1.35}
+        .maturity-option{border:3px solid #1d2170;border-radius:5px;transition:none}
+        .maturity-option:hover{border-color:#1d2170;background:#ffe14d}
+        .maturity-option.selected{border-color:#1d2170;background:#1d2170;color:#fff}
+        .maturity-option .level{font-size:15px!important;font-weight:800}
+        .maturity-option .description{font-size:15px!important;line-height:1.35}
+        .low-maturity-insight{background:#ffeaf2;border:0;border-left:8px solid #e23b2e;border-radius:0}
+        .insight-header{color:#b3261b;font-size:16px!important}
+        .insight-text{color:#1d2170;font-size:16px!important}
+        .score-card,.instructions{background:#fff8d1;border:0;border-radius:4px}
+        .instructions li,.instructions p{font-size:17px!important;line-height:1.5}
+        .instructions h3{font-size:22px!important}
+        .score-display{font-size:clamp(64px,12vw,120px)!important;line-height:1;color:#1d2170}
+        .maturity-level{color:#1d2170;font-weight:800}
+        .dimension-card{border:3px solid #1d2170;border-radius:5px;text-align:left}
+        .dimension-name{color:#1d2170}
+        .dimension-score{color:#1d2170}
+        .progress-bar{border:3px solid #1d2170;border-radius:0;background:#fff;box-sizing:border-box}
+        .progress{background:#e23b2e}
+        .export-btn{background:#e23b2e;border-radius:5px;font-weight:800;font-family:inherit;transition:none}
+        .export-btn:hover{background:#1d2170;transform:none;box-shadow:none}
+        .tab:focus-visible,.maturity-option:focus-visible,.export-btn:focus-visible{outline:4px solid #e23b2e;outline-offset:3px}
+        .next-step{display:none}.tab-content.active+.next-step{display:block}
+        @media(prefers-reduced-motion:reduce){.progress{transition:none}}
+        @media(max-width:768px){.maturity-option{gap:12px}.tab{flex:1 1 40%;text-align:center;box-sizing:border-box}}
+    </style>
 </head>
 <body>
     <div class="container">
@@ -451,17 +492,17 @@
         <p class="subtitle">13 questions across six areas</p>
         
         <div class="tabs">
-            <div class="tab active" onclick="showTab('instructions')">Instructions</div>
-            <div class="tab" onclick="showTab('assessment')">Assessment</div>
-            <div class="tab" onclick="showTab('results')">Results & Scoring</div>
+            <div class="tab active" onclick="showTab('assessment')">Questions</div>
+            <div class="tab" onclick="showTab('results')">Results</div>
+            <div class="tab" onclick="showTab('instructions')">How it works</div>
             <div class="tab" onclick="showTab('export')">Export to Excel</div>
         </div>
         
-        <div id="instructions" class="tab-content active">
+        <div id="instructions" class="tab-content">
             <div class="instructions">
                 <h3>How to Use This Assessment Tool</h3>
                 <ol>
-                    <li><strong>Complete the Assessment:</strong> Navigate to the Assessment tab and answer all questions for each dimension. Select the maturity level that best describes your organization's current state.</li>
+                    <li><strong>Complete the Assessment:</strong> Open the Questions tab and answer all questions for each dimension. Select the maturity level that best describes your organization's current state.</li>
                     <li><strong>Review Low Maturity Insights:</strong> When you select levels 1 or 2, you'll see specific recommendations for improvement.</li>
                     <li><strong>View Results:</strong> The Results tab will automatically calculate your scores and display your overall maturity level.</li>
                     <li><strong>Export to Excel:</strong> Use the Export tab to download your results as an Excel file for further analysis.</li>
@@ -489,7 +530,7 @@
             </div>
         </div>
         
-        <div id="assessment" class="tab-content">
+        <div id="assessment" class="tab-content active">
             <div class="assessment-section">
                 <!-- Governance and Strategy -->
                 <div class="section-header">
@@ -919,6 +960,7 @@
             </div>
         </div>
         
+        <div class="next-step" id="nextstep"><button type="button" class="export-btn" id="seeresults">See my results</button></div>
         <div id="results" class="tab-content">
             <div class="results-section">
                 <h2>Assessment Results</h2>
@@ -1186,6 +1228,21 @@
             document.body.removeChild(a);
             window.URL.revokeObjectURL(url);
         }
+    </script>
+    <script>
+        // Let people use the tabs and answers with a keyboard or screen reader.
+        (function(){
+            var tabs=document.querySelectorAll('.tab'),opts=document.querySelectorAll('.maturity-option');
+            function sync(){tabs.forEach(function(t){t.setAttribute('aria-selected',t.classList.contains('active'))});opts.forEach(function(o){o.setAttribute('aria-pressed',o.classList.contains('selected'))})}
+            document.getElementById('seeresults').addEventListener('click',function(){tabs[1].click();scrollTo(0,0);if(parent!==window)parent.postMessage({g3cTop:1},'*')});
+            // Tell the page that holds this tool how tall it is, so nobody has to scroll inside a box.
+            var last=0;function tall(){var b=getComputedStyle(document.body),n=Math.ceil(document.querySelector('.container').offsetHeight+parseFloat(b.paddingTop)+parseFloat(b.paddingBottom));if(n!==last&&parent!==window){last=n;parent.postMessage({g3cTall:n},'*')}}
+            if(window.ResizeObserver)new ResizeObserver(tall).observe(document.querySelector('.container'));addEventListener('load',tall);
+            tabs.forEach(function(t){t.setAttribute('role','tab');t.tabIndex=0});opts.forEach(function(o){o.setAttribute('role','button');o.tabIndex=0});
+            document.querySelector('.tabs').setAttribute('role','tablist');
+            document.addEventListener('keydown',function(e){if((e.key==='Enter'||e.key===' ')&&e.target.matches('.tab,.maturity-option')){e.preventDefault();e.target.click()}});
+            document.addEventListener('click',function(){setTimeout(sync,0)});sync();
+        })();
     </script>
 </body>
 </html>
