@@ -7,6 +7,7 @@ name: Weekly bill list
 on:
   schedule:
     - cron: '37 20 * * 0'   # Sundays 20:37 UTC, before the Monday brief
+    - cron: '43 6 * * 1'    # Mondays 06:43 UTC, a second try. GitHub skipped or delayed the first one on December 27, 2026
   workflow_dispatch:
     inputs:
       days:
