@@ -8,7 +8,7 @@ The files that build g3c.io pages. The live site is on WordPress.com (site 26000
 git clone -b site-files https://github.com/kylemcdougle/ai-maturity-tool /home/claude/ai-maturity-tool
 cp -r /home/claude/ai-maturity-tool/site-src/{build,pages,redesign,kit,map} /home/claude/
 cd /home/claude/build && npm i
-cd /home/claude/redesign && npm i @fontsource/dela-gothic-one @fontsource-variable/public-sans
+cd /home/claude/redesign && npm i @fontsource/dela-gothic-one @fontsource-variable/public-sans && npm i --save-exact axe-core@4.14.1
 pip install playwright openpyxl --break-system-packages
 ```
 
@@ -53,8 +53,10 @@ The menu lives in five saved header parts. Update all five with the same `header
 
 ```bash
 cd /home/claude/redesign && mkdir -p loc o && python3 -m http.server 8131 &
-cd /home/claude/redesign && python3 loc.py && python3 sweep.py SLUG
+cd /home/claude/redesign && python3 loc.py && python3 sweep.py SLUG && python3 axe.py SLUG
 python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and messages, t18e calls, t18f board, t18g contract, t18h readiness, t18i outage, t18j RFP, t18k five-year cost, t20 cross-tool fixes, t17 report card
 ```
 
 `sweep.py` checks phone and desktop width, small buttons, missing labels and script errors.
+
+`axe.py` checks accessibility with axe-core, a free tool by Deque. Leave out SLUG to check every page, about 2 minutes. It prints what is wrong and where, and saves the details in `a11y/report.json`. It cannot replace a person with a screen reader, so do not say a page "meets WCAG" because it passed.
