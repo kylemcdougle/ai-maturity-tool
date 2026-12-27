@@ -44,6 +44,7 @@ The menu lives in five saved header parts. Update all five with the same `header
 
 ## Rules for the code
 
+- The brand red is `#d9342a` since December 27, 2026. White text on the old `#e23b2e` was too faint (4.28, and 4.5 is the minimum). Some live pages still use the old red for button hover. Take the new red from these files when you rebuild a page. It is not a sign that the live page is newer. The home page has not changed yet.
 - Write normal JavaScript in `build/`. `plain.mjs` turns it into code without `&` or `<`, because WordPress changes those.
 - Every number box uses `num()`. It reads 1,200, 250k, 1.2 million and 1.5 hrs. It asks when it cannot tell.
 - Copy, print and Word buttons use `act()`. It warns about sample text and blanks first.
@@ -60,3 +61,7 @@ python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and mess
 `sweep.py` checks phone and desktop width, small buttons, missing labels and script errors.
 
 `axe.py` checks accessibility with axe-core, a free tool by Deque. Leave out SLUG to check every page, about 2 minutes. It prints what is wrong and where, and saves the details in `a11y/report.json`. It cannot replace a person with a screen reader, so do not say a page "meets WCAG" because it passed.
+
+## Broken links
+
+A GitHub job checks every link on the live site on Wednesdays and writes `reports/links.md` on this branch. Read it before the Thursday check-up. "Broken" means the page is gone. "Could not tell" means the site turned a script away or was slow, so open those by hand. The job is in `.github/workflows/links.yml` on `main`.

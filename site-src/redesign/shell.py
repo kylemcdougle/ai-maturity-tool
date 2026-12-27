@@ -7,7 +7,7 @@ ART={'canary':('tools','665/665'),'sky':('wait','1000/900'),'mint':('learn','544
 sel=lambda k:','.join(f'body.page-id-{i}' for i in IDS[k])
 ART_MAP='body.page-id-133'
 CSS=f'''@import url("https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Public+Sans:wght@400;500;700;800&display=swap");
-:root,body{{--g-ink:#1d2170;--g-canary:#ffe14d;--g-pink:#ffa9c9;--g-mint:#c4e6d5;--g-sky:#bcd4ff;--g-gold:#ffb84d;--g-red:#e23b2e;--copy:#ffe14d;--tint:#fff8d1;--band:var(--copy);--on:#1d2170;--art:url({U}g3c-walk-tools.webp);
+:root,body{{--g-ink:#1d2170;--g-canary:#ffe14d;--g-pink:#ffa9c9;--g-mint:#c4e6d5;--g-sky:#bcd4ff;--g-gold:#ffb84d;--g-red:#d9342a;--copy:#ffe14d;--tint:#fff8d1;--band:var(--copy);--on:#1d2170;--art:url({U}g3c-walk-tools.webp);
 --dela:"Dela Gothic One","Arial Black",Impact,sans-serif;--ps:"Public Sans",Arial,sans-serif;
 --wp--preset--color--contrast:#1d2170;--wp--preset--color--secondary:#ffffff;--wp--preset--color--accent-2:var(--tint);--wp--preset--color--base:var(--band);--wp--preset--color--primary:var(--copy);--wp--preset--font-family--body:var(--ps);--wp--preset--font-family--poppins:var(--ps)}}
 {sel('sky')}{{--copy:#bcd4ff;--tint:#eaf1ff;--art:url({U}g3c-walk-wait2.webp)}}
@@ -24,10 +24,10 @@ body{{background:#fff;color:#1d2170;font-family:var(--ps);-webkit-font-smoothing
 #siteWrapper{{background:#fff;overflow:visible!important}}#siteWrapper,#siteWrapper *{{box-sizing:border-box;letter-spacing:normal}}
 #page h1,#page h2{{font-family:var(--dela);font-weight:400;letter-spacing:-.012em;text-wrap:balance}}#page h3,#page h4{{font-family:var(--ps);font-weight:800;letter-spacing:-.01em}}
 #page p,#page li,#page td,#page th,#page label,#page input,#page button,#page select,#page textarea,#page dt,#page dd{{font-family:var(--ps)}}
-#page a:not([class]){{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:#e23b2e}}#page a:not([class]):hover{{background:#ffe14d}}
+#page a:not([class]){{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:#d9342a}}#page a:not([class]):hover{{background:#ffe14d}}
 #page :is(p,.wp-block-list li,td,h3) a:not([class]){{text-decoration-line:underline!important}}
-#page :focus-visible{{outline:4px solid #e23b2e;outline-offset:3px}}
-#page .wp-block-button__link{{border-radius:6px!important;font-weight:800;background:#1d2170;color:#fff;border:0;transition:transform .08s}}#page .wp-block-button__link:hover{{background:#e23b2e!important;color:#fff!important}}#page .wp-block-button__link:active{{transform:translateY(3px)}}
+#page :focus-visible{{outline:4px solid #d9342a;outline-offset:3px}}
+#page .wp-block-button__link{{border-radius:6px!important;font-weight:800;background:#1d2170;color:#fff;border:0;transition:transform .08s}}#page .wp-block-button__link:hover{{background:#d9342a!important;color:#fff!important}}#page .wp-block-button__link:active{{transform:translateY(3px)}}
 #page .wp-block-image img{{border-radius:8px!important}}
 #page .wp-block-table table{{border-collapse:collapse;border:0}}#page .wp-block-table th{{text-align:left;border:0;border-bottom:3px solid #1d2170;padding:10px 12px 10px 0;font-weight:800}}#page .wp-block-table td{{border:0;border-bottom:1px solid #b9c0e4;padding:12px 12px 12px 0;vertical-align:top}}
 /* page opener: one colored copy of the form, torn along the bottom */
@@ -41,20 +41,20 @@ body:not(.home) #page>.wp-block-group:first-child::after{{content:"";position:ab
 #page .g3list .wp-block-post-template{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:40px 32px;padding:0;margin:0;list-style:none}}#page .g3list li{{margin:0!important;width:auto!important}}
 #page .g3list .wp-block-post-featured-image{{margin:0 0 16px}}#page .g3list img{{border-radius:8px;display:block;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover}}#page .g3list h3{{font-size:24px;line-height:1.25;margin:0 0 8px}}#page .g3list p{{font-size:17px;line-height:1.5;margin:0}}#page .g3list .wp-block-post-date{{font-size:15px;font-weight:700;margin-top:8px}}
 /* sign-up */
-#page .wp-block-jetpack-subscriptions input[type=email]{{border:3px solid #1d2170!important;border-radius:6px!important;background:#fff!important;color:#1d2170!important;font:500 18px var(--ps)!important;min-height:58px}}#page .wp-block-jetpack-subscriptions button{{border-radius:6px!important;background:#1d2170!important;color:#fff!important;font:800 18px var(--ps)!important;min-height:56px;padding:0 28px!important}}#page .wp-block-jetpack-subscriptions button:hover{{background:#e23b2e!important}}
+#page .wp-block-jetpack-subscriptions input[type=email]{{border:3px solid #1d2170!important;border-radius:6px!important;background:#fff!important;color:#1d2170!important;font:500 18px var(--ps)!important;min-height:58px}}#page .wp-block-jetpack-subscriptions button{{border-radius:6px!important;background:#1d2170!important;color:#fff!important;font:800 18px var(--ps)!important;min-height:56px;padding:0 28px!important}}#page .wp-block-jetpack-subscriptions button:hover{{background:#d9342a!important}}
 /* top bar */
 #g3h{{position:sticky;top:0;z-index:60;background:#fff;color:#1d2170;border-bottom:3px solid #1d2170;font:700 16px/1.2 var(--ps)}}.admin-bar #g3h{{top:32px}}
 div:has(>#g3h){{position:sticky;top:0;z-index:60;margin:0!important;max-width:none!important;padding:0!important}}
 #g3h *{{box-sizing:border-box}}#g3h .in{{max-width:1280px;margin:0 auto;padding:0 24px;height:68px;display:flex;align-items:center;gap:20px}}
-#g3h .lg{{font:400 24px/1 var(--dela);background:#1d2170;color:#ffe14d;padding:9px 12px 10px;border-radius:5px;text-decoration:none;margin-right:auto}}#g3h .lg:hover{{background:#e23b2e;color:#fff}}
+#g3h .lg{{font:400 24px/1 var(--dela);background:#1d2170;color:#ffe14d;padding:9px 12px 10px;border-radius:5px;text-decoration:none;margin-right:auto}}#g3h .lg:hover{{background:#d9342a;color:#fff}}
 #g3h ul{{list-style:none;margin:0;padding:0}}#g3h nav>ul{{display:flex;align-items:center;gap:2px}}#g3h li{{margin:0;position:relative}}
 #g3h a{{color:inherit;text-decoration:none}}#g3h nav>ul>li>a,#g3h summary{{display:block;padding:12px;border-radius:5px;cursor:pointer;list-style:none;white-space:nowrap}}#g3h summary::-webkit-details-marker{{display:none}}#g3h summary::after{{content:"";display:inline-block;width:7px;height:7px;border:solid currentColor;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-2px,-2px);margin-left:9px}}#g3h details[open] summary::after{{transform:rotate(225deg) translate(-3px,-3px)}}
 #g3h nav>ul>li>a:hover,#g3h summary:hover,#g3h details[open]>summary{{background:var(--c,#ffe14d)}}
 #g3h details>ul{{position:absolute;top:calc(100% + 14px);left:-8px;width:310px;background:var(--c);border:3px solid #1d2170;border-radius:0 0 8px 8px;padding:10px;-webkit-mask:none}}#g3h details>ul a{{display:block;padding:8px 12px;border-radius:4px}}#g3h details>ul a:hover{{background:#fff}}#g3h small{{display:block;font:500 14px/1.35 var(--ps);margin-top:2px}}
 #g3h details>ul.two{{width:640px;display:grid;grid-template-columns:1fr 1fr;align-items:start}}#g3h li:nth-last-child(-n+3) details>ul{{left:auto;right:-8px}}
-#g3h .mail>a{{background:#e23b2e!important;color:#fff;margin-left:8px;padding:12px 18px!important}}#g3h .mail>a:hover{{background:#1d2170!important}}
+#g3h .mail>a{{background:#d9342a!important;color:#fff;margin-left:8px;padding:12px 18px!important}}#g3h .mail>a:hover{{background:#1d2170!important}}
 #g3h .mb{{display:none;font:inherit;background:#ffe14d;color:#1d2170;border:3px solid #1d2170;border-radius:6px;padding:9px 14px;min-height:44px;cursor:pointer}}
-#g3h :focus-visible{{outline:4px solid #e23b2e;outline-offset:2px}}
+#g3h :focus-visible{{outline:4px solid #d9342a;outline-offset:2px}}
 @media(max-width:1180px){{#g3h .mb{{display:block}}#g3h nav{{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:3px solid #1d2170;max-height:calc(100vh - 71px);max-height:calc(100dvh - 71px);overflow:auto;padding:10px 24px 28px}}#g3h.open nav{{display:block}}#g3h nav>ul{{display:block}}#g3h nav>ul>li>a,#g3h summary{{font-size:20px;padding:15px 12px}}#g3h details>ul,#g3h details>ul.two{{position:static;display:block;width:auto;border-radius:6px;margin:2px 0 10px}}#g3h .mail>a{{margin:12px 0 0;text-align:center}}}}
 .screen-reader-text+#siteWrapper{{margin-top:0}}
 /* footer */
