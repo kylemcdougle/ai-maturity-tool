@@ -40,8 +40,9 @@ jobs:
           ./lychee --files-from pages.txt --format json --output out.json --no-progress \
             --max-concurrency 8 --host-concurrency 2 --host-request-interval 400ms \
             --timeout 30 --max-retries 2 --retry-wait-time 3 \
-            --exclude 'g3c\.io/(xmlrpc\.php|wp-json|wp-admin|wp-login|osd\.xml|.*[?&](replytocom|share|like_comment)=)' \
+            --exclude 'g3c\.io/(xmlrpc\.php|wp-comments-post\.php|wp-json|wp-admin|wp-login|osd\.xml|.*[?&](replytocom|share|like_comment)=)' \
             --exclude '^https?://(s[0-9]|v[0-9]|stats|public-api|widgets|jetpack)\.(wp|wordpress)\.com' \
+            --exclude '^https?://(www\.)?(x|instagram)\.com/' \
             --exclude '^https?://fonts\.(googleapis|gstatic)\.com' \
             || echo "lychee found links it could not confirm"
           test -s out.json
