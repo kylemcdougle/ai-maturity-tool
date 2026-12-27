@@ -27,6 +27,8 @@ Paths in the scripts start with /home/claude, so keep them there.
 | software-contract-checklist-government | 87 | `python3 content18.py contract` | build/contract.js |
 | permit-system-outage-plan | 390 | `python3 content19.py down` | build/down.js |
 | permit-software-rfp-builder | 391 | `python3 content19.py bid` | build/bid.js, pages/bidtopics.py |
+| permit-system-lessons-learned | 427 | `python3 content20.py lessons` | build/lessons.js |
+| permit-bills-to-watch-2027 | 426 | `python3 content20.py bills` | none, text only |
 | permitting-software-total-cost | 88 | `python3 content18.py cost` | build/cost.js |
 | permit-report-card | 376 | `python3 content17.py` | build/card.js |
 | permit-shot-clock-laws | 83 | `python3 content13.py` | in content13.py |
@@ -55,7 +57,7 @@ The menu lives in five saved header parts. Update all five with the same `header
 ```bash
 cd /home/claude/redesign && mkdir -p loc o && python3 -m http.server 8131 &
 cd /home/claude/redesign && python3 loc.py && python3 sweep.py SLUG && python3 axe.py SLUG
-python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and messages, t18e calls, t18f board, t18g contract, t18h readiness, t18i outage, t18j RFP, t18k five-year cost, t20 cross-tool fixes, t17 report card
+python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and messages, t18e calls, t18f board, t18g contract, t18h readiness, t18i outage, t18j RFP, t18k five-year cost, t20 cross-tool fixes, t21 project checkup, t17 report card
 ```
 
 `sweep.py` checks phone and desktop width, small buttons, missing labels and script errors.

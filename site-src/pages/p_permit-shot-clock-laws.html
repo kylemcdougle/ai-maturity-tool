@@ -24,7 +24,7 @@
 #tk input[type=text],#tk select,#tk textarea{display:block;width:100%;margin-top:6px;font:500 17px/1.35 var(--ps);color:#1d2170;background:#ffe14d;border:3px solid #1d2170;border-radius:6px;padding:10px 12px;min-height:50px}#tk textarea{resize:vertical}
 #tk .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 18px;align-items:end}#tk .ou{position:sticky;top:88px}
 #tk pre{font:500 16px/1.5 var(--ps);white-space:pre-wrap;overflow-wrap:anywhere;background:#fff8d1;color:#1d2170;border:3px solid #1d2170;border-radius:6px;padding:20px;margin:0 0 16px;max-height:58vh;overflow:auto}
-#tk button{font:800 17px/1.2 var(--ps);background:#1d2170;color:#fff;border:3px solid #1d2170;border-radius:6px;padding:14px 20px;min-height:54px;cursor:pointer;margin:0 10px 10px 0}#tk button.o{background:#fff;color:#1d2170}#tk button:hover{background:#e23b2e;border-color:#e23b2e;color:#fff}#tk .m{font-size:16px;min-height:24px;margin:0 0 8px;font-weight:700}
+#tk button{font:800 17px/1.2 var(--ps);background:#1d2170;color:#fff;border:3px solid #1d2170;border-radius:6px;padding:14px 20px;min-height:54px;cursor:pointer;margin:0 10px 10px 0}#tk button.o{background:#fff;color:#1d2170}#tk button:hover{background:#d9342a;border-color:#d9342a;color:#fff}#tk .m{font-size:16px;min-height:24px;margin:0 0 8px;font-weight:700}
 #tk .t{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 20px}#tk .t div{background:#c4e6d5;border-radius:6px;padding:12px;font-size:15px;line-height:1.3}#tk .t strong{display:block;font:400 clamp(19px,2vw,27px)/1.1 var(--dela);margin-bottom:5px}
 @media(max-width:899px){#tk{padding:56px 20px 64px}#tk .w{grid-template-columns:minmax(0,1fr)}#tk .ou{position:static}#tk pre{max-height:none}}#tk .w{grid-template-columns:minmax(0,7fr) minmax(0,5fr)}#tk svg{width:100%;height:auto;display:block}#tk path{fill:#dfe3f2;stroke:#fff;stroke-width:1.5}#tk path[data-s]{cursor:pointer}#tk path.on{stroke:#1d2170;stroke-width:6;stroke-linejoin:round}#tk text{font:800 17px var(--ps);fill:#fff;text-anchor:middle;pointer-events:none;paint-order:stroke;stroke:#1d2170;stroke-width:4px;stroke-linejoin:round}
 #tk .gr{border-top:3px solid #1d2170;padding:14px 0 6px}#tk .gr p{font:800 18px/1.3 var(--ps);margin:0 0 10px}#tk .gr i{display:inline-block;width:20px;height:20px;border-radius:50%;margin-right:10px;vertical-align:-4px}#tk button.st{background:#fff;color:#1d2170;font-size:16px;font-weight:700;padding:10px 14px;min-height:44px;margin:0 8px 8px 0}#tk button.st:hover{background:#ffe14d;border-color:#1d2170;color:#1d2170}#tk button.st[aria-pressed=true]{background:#1d2170;color:#fff}
@@ -138,6 +138,8 @@ var n=new Date();$('tkF').value=iso(ut(n.getFullYear(),n.getMonth(),n.getDate())
 <div class="wp-block-button"><a class="wp-block-button__link has-secondary-color has-contrast-background-color has-text-color has-background has-custom-font-size wp-element-button" href="/permit-application-checklist-maker/" style="border-radius:300px;padding-top:16px;padding-right:32px;padding-bottom:16px;padding-left:32px;font-size:17px">Make a checklist</a></div>
 <!-- /wp:button --><!-- wp:button {"backgroundColor":"contrast","textColor":"secondary","style":{"border":{"radius":"300px"},"spacing":{"padding":{"top":"16px","right":"32px","bottom":"16px","left":"32px"}},"typography":{"fontSize":"17px"}}} -->
 <div class="wp-block-button"><a class="wp-block-button__link has-secondary-color has-contrast-background-color has-text-color has-background has-custom-font-size wp-element-button" href="/permit-staffing-calculator/" style="border-radius:300px;padding-top:16px;padding-right:32px;padding-bottom:16px;padding-left:32px;font-size:17px">Count the staff you need</a></div>
+<!-- /wp:button --><!-- wp:button {"backgroundColor":"contrast","textColor":"secondary","style":{"border":{"radius":"300px"},"spacing":{"padding":{"top":"16px","right":"32px","bottom":"16px","left":"32px"}},"typography":{"fontSize":"17px"}}} -->
+<div class="wp-block-button"><a class="wp-block-button__link has-secondary-color has-contrast-background-color has-text-color has-background has-custom-font-size wp-element-button" href="/permit-bills-to-watch-2027/" style="border-radius:300px;padding-top:16px;padding-right:32px;padding-bottom:16px;padding-left:32px;font-size:17px">See the 2027 bills</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
@@ -177,6 +179,14 @@ var n=new Date();$('tkF').value=iso(ut(n.getFullYear(),n.getMonth(),n.getDate())
 
 <!-- wp:paragraph {"style":{"typography":{"fontSize":"18px","lineHeight":"1.6"}}} -->
 <p style="font-size:18px;line-height:1.6">Maybe. We have not checked yet. Look in your state code for "building permit" and "days," or ask your lawyer. Your city or county may also have its own rule. Then use "My own rule" in the counter.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"21px","lineHeight":"1.3"}}} -->
+<h3 class="wp-block-heading" style="font-size:21px;line-height:1.3">Are more rules coming?</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"18px","lineHeight":"1.6"}}} -->
+<p style="font-size:18px;line-height:1.6">Maybe. We read <a href="/permit-bills-to-watch-2027/">seven state bills for 2027</a>. None was a law when we checked on December 27, 2026.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"21px","lineHeight":"1.3"}}} -->
