@@ -1,0 +1,35 @@
+# key, group, name, default (m must, n nice, s skip), needs, show us
+G=['For people who apply','For staff','Other systems','Running it']
+TOP=[
+('apply',0,'Apply online','m',['A person can apply, add files, stop, and come back later.','The form asks only the questions that fit that permit.','Staff can check an application and send it back before it is accepted.'],'Apply for a fence permit on a phone. Then send it back with one item missing.'),
+('status',0,'See the status without calling','m',['Applicants can see each step, who has it and what is missing.','The system sends an email or a text at each step.','Our staff can change the words in every message.'],'Change the words in one message while we watch.'),
+('pay',0,'Pay fees','m',['People can pay online, in parts if we allow it.','Staff can make refunds and hold credits.','Staff can change a fee and pick the day it starts, without calling you.','The system records who changed a fee and when.'],'Set a fee change for July 1. Then refund half of a payment.'),
+('find',0,'Search permits by address','n',['Anyone can look up a permit by address, on a list or a map, with no account.'],'Find every permit on one street.'),
+('review',1,'Review by many people at once','m',['One application can go to several reviewers at the same time, each with a due date.','Comments stay grouped by round, so nobody chases an old one.','A manager can see who is holding things up.'],'Send one project to four reviewers. Show us where it is stuck.'),
+('plans',1,'Mark up plans','n',['Reviewers can mark up drawings, compare two versions and stamp the final one.'],'Compare two versions of the same drawing.'),
+('clock',1,'Count the days','m',['The system counts the days for each step, by calendar days or workdays.','The count can pause while we wait for the applicant, with a reason and a record.','Reports show our days and the applicant\'s days apart.','Staff can see what is due this week and what is late.'],'Pause the count for 12 days. Show us the new due date and the reason.'),
+('inspect',1,'Inspections','m',['Staff can book, assign and route visits, and hold them to the right order.','Inspectors can enter results, photos and fixes on a phone or tablet.','It works with no signal and sends everything later. Nothing gets lost.'],'Turn the signal off. Finish an inspection with two photos. Turn it back on.'),
+('code',1,'Complaints and code cases','n',['Staff can log a complaint, open a case, set follow-up dates and send notices.','Cases tie to the address and its permits.'],'Turn a phone complaint into a case with a follow-up date.'),
+('license',1,'Licenses and renewals','n',['Staff can send renewal notices to a whole group on dates we choose.','A person can renew and pay without calling.','Anyone can look up whether a license is active.','The system can hold a new application when a license or insurance has run out. A manager can allow it.'],'Renew 50 licenses at once. Then show us one that should be blocked.'),
+('files',1,'Store the files','m',['Every file stays with its permit, and old versions are kept.','We can set how long to keep each kind of record.'],'Find the first version of a plan that was changed twice.'),
+('gis',2,'Maps and addresses','m',['The system checks each address against our map and flags ones outside our borders.','Zoning, flood and historic areas show up on the permit.'],'Enter an address across the city line. What happens?'),
+('money',2,'Finance system','m',['Each day\'s payments go to our finance system and match the bank deposit.'],'Close out one day with a refund in it.'),
+('parcel',2,'Property records','n',['Owner and parcel facts update on a schedule we choose.'],'Show us what happens to an open permit when the owner changes.'),
+('report',3,'Reports and our data','m',['Staff can build, save and share a report without your help.','We can export all of our data, and all of our files, at any time.'],'Build this report from scratch: middle wait by permit type, last 12 months.'),
+('self',3,'Change it ourselves','m',['A trained staff member can add a permit type, a question, a step or a letter.','We have a practice copy to test changes first.'],'Add a new permit type in front of us. We will time it.'),
+('access',3,'Work for people with disabilities','m',['The public side and the staff side meet WCAG 2.1, Level AA.','You give us a current accessibility report on the product before we sign.','You fix what fails, and updates do not make it worse.'],'Apply for a permit with only a keyboard. No mouse.'),
+('secure',3,'Security','m',['Staff sign in with our own accounts and a second step.','Backups cannot be changed, and you test them at least once a year.','You tell us about a possible data breach within a set number of hours.','We can see who looked at or changed a record.'],'Show us the record of who opened one file.'),
+('ai',3,'AI features','n',['You list every place the product uses AI.','You do not train AI on our data unless we agree in writing.','We can turn each AI feature off.','A person makes the final call, and the system keeps a record of what the AI said.'],'Turn one AI feature off.'),
+]
+# id, label, sample, line in the bid, question a seller will ask
+FACT=[('fSt','Staff who will use it every day','12','Staff who will use it every day','How many people will use it?'),
+('fIn','Inspectors in the field','4','Inspectors in the field','How many inspectors work in the field?'),
+('fVi','People who only need to look','20','People who only need to look things up','How many people only need to look?'),
+('fPe','Permits a year','1,800','Permits a year','How many permits do you handle a year?'),
+('fVs','Inspections a year','3,000','Inspections a year','How many inspections a year?'),
+('fLi','Licenses, if you have them','','Active licenses','' ),
+('fTy','Kinds of permits and licenses','35','Kinds of permits and licenses','How many kinds of permits do you have?'),
+('fFe','Fee tables','4','Fee tables','How many fee tables?'),
+('fRc','Old records to move','60,000','Old records to move','How many old records must move?'),
+('fGb','Size of the files to move','400 GB','Size of the files to move','How big are the files?'),
+('fRp','Reports you cannot live without','10','Reports to set up before launch','How many reports must we build?')]

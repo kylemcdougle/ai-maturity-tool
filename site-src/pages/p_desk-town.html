@@ -1,0 +1,305 @@
+<!-- wp:group {"anchor":"siteWrapper","className":"site-wrapper","style":{"spacing":{"blockGap":"0"}},"fontFamily":"body","layout":{"type":"default"}} -->
+<div id="siteWrapper" class="wp-block-group site-wrapper has-body-font-family"><!-- wp:template-part {"slug":"header-53de97adeb14","area":"header","tagName":"div","className":"www-g3c-io-template-part","theme":"www-g3c-io"} /-->
+
+<!-- wp:group {"tagName":"main","anchor":"page","style":{"spacing":{"blockGap":"0"}},"layout":{"type":"default"}} -->
+<main id="page" class="wp-block-group"><!-- wp:group {"style":{"spacing":{"padding":{"top":"150px","right":"24px","bottom":"64px","left":"24px"},"blockGap":"28px"}},"backgroundColor":"primary","textColor":"secondary","layout":{"type":"constrained","contentSize":"1100px"}} -->
+<div class="wp-block-group has-secondary-color has-primary-background-color has-text-color has-background" style="padding-top:150px;padding-right:24px;padding-bottom:64px;padding-left:24px"><!-- wp:heading {"level":1,"style":{"typography":{"fontSize":"clamp(34px, 5.2vw, 60px)","lineHeight":"1.12"}},"textColor":"secondary"} -->
+<h1 class="wp-block-heading has-secondary-color has-text-color" style="font-size:clamp(34px, 5.2vw, 60px);line-height:1.12">Desk Town</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"clamp(18px, 2.1vw, 22px)","lineHeight":"1.6"}}} -->
+<p style="font-size:clamp(18px, 2.1vw, 22px);line-height:1.6">You are three inches tall, and this is a permit officer's desk. Walk up to anything and open it.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"0","bottom":"0"}}},"backgroundColor":"contrast","layout":{"type":"default"}} -->
+<div class="wp-block-group has-contrast-background-color has-background" style="padding-top:0;padding-bottom:0"><!-- wp:html -->
+<iframe id="desk" title="Desk Town, a 3D desk you can walk around" allow="clipboard-write; autoplay; fullscreen" style="display:block;width:100%;max-width:100%;margin:0 auto;height:min(820px,calc(100svh - 130px));min-height:520px;border:0;background:#f7d9c4"></iframe>
+<script type="text/plain" id="desk-src"><\!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Desk Town</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap">
+<style>
+:root{color-scheme:light;--form:#f3c13f;--ink:#2b1d3a;--paper:#fff8e3;--red:#c92b38;--pink:#f6b3ba;--teal:#2f7f79}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%;margin:0;overflow:hidden}
+body{background:var(--form);color:var(--ink);font:400 23px/1.12 "Jersey 10","Courier New",monospace;font-synthesis:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent}
+canvas{position:absolute;inset:0;width:100%;height:100%;image-rendering:pixelated;touch-action:none;cursor:pointer;outline:0}
+button,.b{font:400 24px/1.05 "Jersey 10","Courier New",monospace;color:var(--ink);background:var(--paper);border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink);padding:10px 14px;min-height:48px;cursor:pointer;touch-action:manipulation;text-decoration:none;display:inline-block;text-align:center}
+button:active,.b:active{transform:translateY(4px);box-shadow:0 1px 0 var(--ink)}
+button:focus-visible,a:focus-visible,canvas:focus-visible{outline:4px solid var(--red);outline-offset:3px}
+.go{background:var(--red);color:#fff}
+[hidden]{display:none!important}
+#top{position:absolute;left:12px;right:12px;top:12px;display:flex;gap:10px;align-items:flex-start;justify-content:space-between;pointer-events:none}
+#top>*{pointer-events:auto}
+#card{background:var(--paper);border:3px solid var(--ink);padding:7px 12px 9px;font-size:23px}
+#card i{display:flex;gap:4px;margin-top:5px}
+#card i b{width:15px;height:15px;border:3px solid var(--ink)}
+#card i b.x{background:var(--red)}
+#bub{position:absolute;max-width:230px;transform:translate(-50%,-100%);background:#fff;border:3px solid var(--ink);padding:6px 10px 8px;font-size:21px;line-height:1;pointer-events:none;text-align:center}
+#low{position:absolute;left:0;right:0;bottom:22px;display:flex;justify-content:center;pointer-events:none}
+#low button{pointer-events:auto;font-size:29px;padding:13px 22px}
+#stick{position:absolute;left:18px;bottom:18px;width:118px;height:118px;border:4px solid var(--ink);border-radius:50%;background:#fff8e3b8;touch-action:none}
+#stick::after{content:"";position:absolute;left:50%;top:50%;width:48px;height:48px;margin:-24px;border-radius:50%;background:var(--ink);transform:translate(var(--x,0px),var(--y,0px))}
+@media(hover:hover) and (pointer:fine){#stick{display:none}}
+@media(hover:none){#low{justify-content:flex-end;padding-right:16px;bottom:44px}}
+.sheet{position:absolute;inset:0;background:#2b1d3a80;display:grid;place-items:center;padding:14px;overflow:auto}
+.in{background:var(--paper);border:4px solid var(--ink);width:100%;max-width:540px;padding:20px 20px 24px;box-shadow:0 8px 0 var(--ink);max-height:100%;overflow:auto;-webkit-overflow-scrolling:touch}
+.in h2,.in h1{font-weight:400;font-size:44px;line-height:.92;margin:0 0 10px}
+.in p{margin:0 0 14px;font-size:25px}
+.in small{font-size:20px;display:block;margin-top:14px}
+.ls{display:grid;gap:13px;margin:0 0 20px;padding:0;list-style:none}
+.ls a,.ls button{display:block;width:100%;text-align:left;font-size:26px}
+.ls span{display:block;font-size:20px;color:#5c4e6b;margin-top:3px;line-height:1.05}
+@media(max-width:600px){.st0{align-items:end}.st0 .in{padding:14px 16px 18px}.st0 .in h1{font-size:38px}.st0 .in p{font-size:23px;margin-bottom:10px}}
+.row{display:flex;flex-wrap:wrap;gap:14px 12px}
+.st{display:inline-block;color:var(--red);border:4px solid var(--red);padding:1px 10px 4px;font-size:30px;transform:rotate(-5deg);margin:0 0 14px}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+<canvas id="cv" tabindex="0" aria-label="Desk Town. A tiny visitor walks around a giant permit office desk. Use arrow keys to walk and Enter to open things, or use the Map button for a plain list."></canvas>
+<div id="top" hidden><div id="card" role="status"><span id="cnt">0 of 8 stamps</span><i id="dots" aria-hidden="true"></i></div><button id="map">Map</button></div>
+<div id="bub" hidden></div>
+<div id="stick" hidden aria-hidden="true"></div>
+<div id="low"><button class="go" id="act" hidden></button></div>
+<div class="sheet" id="sheet"><div class="in" id="in" role="dialog" aria-modal="true" aria-live="polite">
+<h1>Desk Town</h1><p>Loading the desk. It was messy when we got here.</p></div></div>
+<\script>
+const U='https://g3c.io/',X='https://g3c.io/wp-content/uploads/';
+/* what each thing on the desk opens: title, joke, links [label, note, address] */
+const PLACES=[
+{id:'guides',n:'How-to guides',go:'Open the drawer',a:0,h:'The filing cabinet',p:'Short guides for hard decisions. Nobody has ever regretted reading one page.',l:[
+['Score a software demo','Turn a sales pitch into a fair test',U+'score-permitting-software-demo/'],
+['Check a contract before you sign','What a $96 million licensing project teaches',U+'software-contract-checklist-government/'],
+['Find the five-year price','The number that is not in the proposal',U+'permitting-software-total-cost/'],
+['Find what a permit costs you','Before anyone argues about fees',U+'permit-fee-cost-recovery/']]},
+{id:'books',n:'Excel workbooks',go:'Grab a binder',a:48,h:'The big binders',p:'Free Excel files. Type in the yellow cells and read the answer at the top. No sign-up needed.',l:[
+['Get the workbooks','Five of them. All free.',U+'free-tools/'],
+['Vendor scorecard','Who really won the demo?',U+'score-permitting-software-demo/'],
+['Permit clock','What is due, late or paused',U+'permit-shot-clock-laws/']]},
+{id:'games',n:'Games',go:'Poke the printer',a:96,h:'The printer',p:'It has a paper jam. It has always had a paper jam. Play something while you wait.',l:[
+['Please take a number','Survive one day at the permit counter',U+'please-take-a-number/'],
+['Stamp or send back?','45 seconds. Real lessons. Fake forms.',U+'stamp-or-send-back/'],
+['What kind of permit office are you?','A two-minute quiz you can share',U+'permit-office-quiz/']]},
+{id:'chat',n:"Let's chat",go:'Climb the mug',a:144,h:'The coffee mug',p:'Still warm. Kyle runs G3C and will talk through your licensing or permitting project.',l:[
+['Schedule a chat','Pick a time by email',U+'calendar/'],['Send a note','Ask one question or ten',U+'contact/'],['See the services','What G3C helps with',U+'services/']]},
+{id:'mail',n:'Get the mail',go:'Check the in-tray',a:-144,h:'The in-tray',p:'One short email when there is a new tool, guide or game. That is the whole deal.',l:[
+['Sign up for free','New tools, guides and games',U+'subscribe/']]},
+{id:'video',n:'Videos',go:'Tap the phone',a:-96,h:'The giant phone',p:'Very short videos. It is at 4 percent battery, so be quick.',l:[
+['Watch the videos','All under a minute',U+'videos/'],['See more on Instagram','@g3c.io','https://www.instagram.com/g3c.io/']]},
+{id:'ai',n:'AI check-up',go:'Wake the computer',a:-48,h:'The old computer',p:'It would like to know if your agency is ready for AI. It has some concerns about itself.',l:[
+['Take the AI check-up','Six areas, one honest score',U+'ai-maturity-assessment-tool/']]},
+{id:'clock',n:'Deadline laws',go:'Read the clock',a:null,at:[-5.8,1.5],h:'The alarm clock',p:'More states now put a clock on permit decisions. Here is what happens when it rings.',l:[
+['Permit deadline laws, explained','19 states and a due-date counter',U+'permit-shot-clock-laws/']]}];
+const $=i=>document.getElementById(i);
+let mem={s:[],p:null};try{mem=Object.assign(mem,JSON.parse(localStorage.getItem('g3c-desk')||'{}'))}catch(e){}
+const save=()=>{try{localStorage.setItem('g3c-desk',JSON.stringify(mem))}catch(e){}};
+const esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const links=l=>'<ul class="ls">'+l.map(x=>`<li><a class="b" target="_top" href="${x[2]}">${esc(x[0])}<span>${esc(x[1])}</span></a></li>`).join('')+'</ul>';
+function plain(why){$('in').innerHTML=`<h1>Desk Town</h1><p>${why}</p>`+PLACES.map(q=>`<p style="margin:0 0 8px">${esc(q.n)}</p>`+links(q.l)).join('')+(window.desk?'<button data-x>Back to the desk</button>':'');$('sheet').hidden=false;$('in').scrollTop=0}
+setTimeout(()=>{if(!window.desk)plain('The 3D desk did not load here, so this is the plain list. Same good stuff, less walking.')},12000);
+<\/script>
+<\script type="module">
+import * as T from 'https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.module.min.js';
+/* ---------- setup ---------- */
+const C={form:'#f3c13f',line:'#c98f1d',ink:'#2b1d3a',paper:'#fff8e3',red:'#c92b38',pink:'#f6b3ba',teal:'#2f7f79',sage:'#8fa08a',wood:'#a8683c',wood2:'#95592f',blue:'#4a6fa5',grey:'#b9b3c4',dk:'#5c4e6b',skin:'#e0a77d',skin2:'#8a5a3c',white:'#ffffff',mint:'#9fd8b0'};
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,cv=$('cv');
+let R;try{R=new T.WebGLRenderer({canvas:cv,antialias:false,powerPreference:'low-power'})}catch(e){plain('This browser cannot draw the 3D desk, so here is the plain list.');throw e}
+R.shadowMap.enabled=true;R.shadowMap.type=T.BasicShadowMap;
+const S=new T.Scene();S.background=new T.Color('#f7d9c4');S.fog=new T.Fog('#f7d9c4',55,120);
+const cam=new T.PerspectiveCamera(56,1,.1,220);
+S.add(new T.HemisphereLight('#fff4e0','#9a6b7c',2.1));
+const sun=new T.DirectionalLight('#fff1cf',2.3);sun.position.set(-26,42,22);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-46,right:46,top:46,bottom:-46,near:5,far:120});sun.shadow.bias=-.0015;S.add(sun);
+const M={},mat=c=>M[c]||(M[c]=new T.MeshLambertMaterial({color:c,flatShading:true}));
+const add=(g,o,x=0,y=0,z=0,p=S,sh=1)=>{const m=new T.Mesh(g,typeof o==='string'?mat(o):o);m.position.set(x,y,z);m.castShadow=!!sh;m.receiveShadow=true;p.add(m);return m};
+const box=(w,h,d,c,x,y,z,p,sh)=>add(new T.BoxGeometry(w,h,d),c,x,y,z,p,sh);
+const cyl=(a,b,h,c,x,y,z,p,n=14,open)=>add(new T.CylinderGeometry(a,b,h,n,1,!!open),c,x,y,z,p);
+const paint=(w,h,f)=>{const c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');f(g,w,h);const t=new T.CanvasTexture(c);t.colorSpace=T.SRGBColorSpace;t.magFilter=T.NearestFilter;t.g=g;return t};
+const tm=t=>new T.MeshLambertMaterial({map:t});
+const lit=t=>new T.MeshBasicMaterial({map:t});
+const F=s=>`${s}px "Jersey 10","Courier New",monospace`;
+await Promise.race([document.fonts.load(F(40)),new Promise(r=>setTimeout(r,2500))]);
+const label=(lines,w,h,bg,fg,size,basic)=>{const t=paint(w,h,g=>{g.fillStyle=bg;g.fillRect(0,0,w,h);g.fillStyle=fg;g.font=F(size);g.textAlign='center';g.textBaseline='middle';lines.forEach((l,i)=>g.fillText(l,w/2,h/2+(i-(lines.length-1)/2)*size*.86))});return basic?lit(t):tm(t)};
+/* ---------- the desk and the form you walk on ---------- */
+box(150,3,130,C.wood,0,-1.62,0,S,0);
+for(let i=-6;i<7;i++)box(150,.02,.5,C.wood2,0,-.1,i*10+3,S,0);
+const D=2048,K=D/72,form=paint(D,D,g=>{
+g.fillStyle=C.form;g.fillRect(0,0,D,D);g.strokeStyle=C.line;g.lineWidth=5;
+for(let y=0;y<D;y+=58){g.beginPath();g.moveTo(0,y);g.lineTo(D,y);g.stroke()}
+g.strokeStyle=C.ink;g.lineWidth=14;g.strokeRect(40,40,D-80,D-80);
+g.fillStyle=C.paper;g.beginPath();g.arc(D/2-5.8*K,D/2+1.5*K,150,0,7);g.fill();g.lineWidth=12;g.stroke()});form.anisotropy=8;
+const at=a=>[Math.sin(a*Math.PI/180),-Math.cos(a*Math.PI/180)];
+const tick=(q,on)=>{const g=form.g;g.save();const[r,s]=q.a==null?[0,0]:at(q.a);g.translate(D/2+(q.at?q.at[0]:r*16.4)*K,D/2+(q.at?q.at[1]+7.6:s*16.4)*K);g.rotate(q.a==null?0:q.a*Math.PI/180);
+g.fillStyle=C.paper;g.fillRect(-168,-56,336,112);g.strokeStyle=C.ink;g.lineWidth=9;g.strokeRect(-168,-56,336,112);
+g.fillStyle=C.ink;g.font=F(58);g.textAlign='center';g.textBaseline='middle';g.fillText(q.n,0,4);
+if(on){g.rotate(-.13);g.globalAlpha=.9;g.strokeStyle=g.fillStyle=C.red;g.lineWidth=11;g.strokeRect(-150,-52,300,104);g.fillStyle='#fff8e3c0';g.fillRect(-150,-52,300,104);g.fillStyle=C.red;g.font=F(88);g.fillText('SEEN IT',0,4)}
+g.restore();form.needsUpdate=true};
+{const p=new T.Mesh(new T.PlaneGeometry(72,72),tm(form));p.rotation.x=-Math.PI/2;p.position.y=.02;p.receiveShadow=true;S.add(p);
+const g=form.g;g.fillStyle=C.ink;g.font=F(120);g.textAlign='center';g.fillText('APPLICATION TO LOOK AROUND',D/2,1905);g.font=F(56);g.fillText('Form G3-C. Please walk on this form. Do not fold.',D/2,1965)}
+/* ---------- things on the desk ---------- */
+const spin=[],solid=[];
+const place=(id,fn,r)=>{const q=PLACES.find(p=>p.id===id),g=new T.Group();if(q.a!=null){const[x,z]=at(q.a);g.position.set(x*27,0,z*27);g.rotation.y=-q.a*Math.PI/180;q.door=[x*(27-r-2.2),z*(27-r-2.2)];q.look=[x*27,z*27];solid.push({x:x*27,z:z*27,r})}else{const[x,z]=q.at;g.position.set(x,0,z);g.scale.setScalar(.86);q.door=[x,z+5];q.look=q.at;solid.push({x,z,r:3})}S.add(g);q.g=g;g.userData.q=q;fn(g);tick(q,mem.s.includes(id));return g};
+const sign=(g,t,y,z,w=8,c=C.ink,f=C.paper)=>{const m=[mat(c),mat(c),mat(c),mat(c),label([t],w*32,64,c,f,58,1),mat(c)];const s=add(new T.BoxGeometry(w,2,.5),m,0,y,z,g);return s};
+place('guides',g=>{box(10,14,8,C.teal,0,7,0,g);for(let i=0;i<3;i++){const o=i===2?2.6:0;box(9,3.8,.5,'#3c958e',0,2.5+i*4.4,4.1+o,g);box(3,.5,.6,C.paper,0,1.7+i*4.4,4.5+o,g);if(o){box(9,3.4,2.6,'#26665f',0,2.3+i*4.4,5.3,g);[C.form,C.pink,C.paper,C.red].forEach((c,k)=>box(7.6,3,.18,c,0,4.4+i*4.4+k*.1,4.7+k*.6,g))}}add(new T.BoxGeometry(5,1.3,.2),[0,0,0,0,label(['A TO MAYBE'],320,83,C.paper,C.ink,64),0].map(m=>m||mat(C.paper)),0,3.6,4.45,g);sign(g,'HOW-TO GUIDES',17.2,5.8,9)},6.2);
+place('books',g=>{const L=[['VENDORS',C.red],['CONTRACT',C.teal],['5 YEARS',C.blue],['FEES',C.dk],['CLOCK',C.red]];L.forEach(([t,c],i)=>{const h=10.5+(i*7%3)*.7,b=new T.Group();b.position.set(-5+i*2.5,0,0);if(i===4){b.rotation.z=.13;b.position.x+=.6}g.add(b);box(2.3,h,7,c,0,h/2,0,b);box(1.9,h-.6,6.8,C.white,0,h/2,-.25,b);const tx=paint(64,256,k=>{k.fillStyle=C.paper;k.fillRect(0,0,64,256);k.fillStyle=C.ink;k.translate(32,128);k.rotate(-Math.PI/2);k.font=F(60);k.textAlign='center';k.textBaseline='middle';k.fillText(t,0,3)});const p=add(new T.PlaneGeometry(1.5,6),tm(tx),0,h/2+1,3.52,b,0);cyl(.42,.42,.12,C.ink,0,1.7,3.52,b).rotation.x=Math.PI/2});sign(g,'EXCEL WORKBOOKS',14,1,10)},6.4);
+place('games',g=>{box(12,5,8,C.grey,0,3,0,g);box(11,1.4,7,'#8f889d',0,6.1,-.3,g);box(12.4,.8,8.4,C.ink,0,.6,0,g);box(7,.5,3.4,C.ink,0,2.2,4.6,g);const pp=box(6,.12,6,C.white,0,2.7,5.6,g);pp.rotation.x=.12;const pf=add(new T.PlaneGeometry(5,4),label(['JAM.','AGAIN.'],160,128,C.white,C.red,58),0,2.95,6.1,g,0);pf.rotation.x=-Math.PI/2+.12;const b=box(6,5,.15,C.white,0,8.6,-2.6,g);b.rotation.x=-.3;const l=add(new T.BoxGeometry(.8,.8,.2),new T.MeshBasicMaterial({color:C.red}),4.6,4.4,4.1,g);spin.push(t=>l.visible=calm||t%1<.6);add(new T.BoxGeometry(3,1.3,.2),[0,0,0,0,label(['PAPER JAM'],192,83,'#1d3b2a','#9fe8a8',46,1),0].map(m=>m||mat(C.ink)),-3.6,4.4,4.05,g);sign(g,'GAMES',11.6,.5,6)},6.6);
+place('chat',g=>{cyl(4.6,4,9,C.red,0,4.5,0,g,18);cyl(4,4,.2,'#4a2c1c',0,8.75,0,g,18);const r=add(new T.TorusGeometry(4.35,.34,6,18),C.red,0,9,0,g);r.rotation.x=Math.PI/2;const h=add(new T.TorusGeometry(2.4,.65,8,14),C.red,5.4,4.8,0,g);add(new T.PlaneGeometry(5.4,3.4),label(['WORLD\'S','OKAYEST','PERMIT'],216,136,C.paper,C.ink,46),0,4.9,4.5,g,0);const s=[0,1,2].map(i=>{const m=add(new T.BoxGeometry(.9,.9,.9),new T.MeshBasicMaterial({color:C.white,transparent:true}),0,0,0,g,0);spin.push(t=>{const k=(t*.22+i/3)%1;m.position.set(Math.sin(k*6+i)*1.1,9.4+k*5,i-1);m.rotation.y=k*3;m.material.opacity=.7*(1-k)});return m});sign(g,"LET'S CHAT",14.4,0,7)},5.6);
+place('mail',g=>{box(11,.6,8,C.dk,0,.3,0,g);for(const x of[-5.2,5.2])box(.6,7.4,8,C.dk,x,3.7,0,g);box(11,7.4,.6,C.dk,0,3.7,-3.8,g);box(10.4,.5,7.6,C.dk,0,4.2,0,g);const env=(x,y,z,r,c)=>{const e=new T.Group();e.position.set(x,y,z);e.rotation.y=r;g.add(e);const t=paint(192,128,k=>{k.fillStyle=c;k.fillRect(0,0,192,128);k.strokeStyle=C.ink;k.lineWidth=6;k.strokeRect(3,3,186,122);k.beginPath();k.moveTo(0,0);k.lineTo(96,72);k.lineTo(192,0);k.stroke();k.fillStyle=C.red;k.fillRect(84,60,24,24)});const m=box(7.4,.3,5,c,0,0,0,e);const p=add(new T.PlaneGeometry(7.4,5),tm(t),0,.17,0,e,0);p.rotation.x=-Math.PI/2;return e};env(0,.8,.4,.1,C.paper);env(.4,1.2,.6,-.12,C.pink);env(-.3,4.7,.5,.06,C.paper);const top=env(0,5.6,1,-.1,C.form);top.rotation.x=.32;box(.3,5,.3,C.ink,6.2,8,2.6,g);const f=box(2.4,1.5,.2,C.red,7.4,9.7,2.6,g);sign(g,'GET THE MAIL',10,-2,8.4)},6.4);
+let vid;place('video',g=>{const b=new T.Group();b.rotation.x=-.16;b.position.set(0,0,-.6);g.add(b);box(7.6,13.4,1,C.ink,0,6.9,0,b);vid=paint(128,224,()=>{});add(new T.PlaneGeometry(6.8,12),lit(vid),0,6.9,.52,b,0);box(3,6,.5,C.dk,0,2.8,-2.8,g).rotation.x=.42;sign(g,'VIDEOS',15.2,-1.6,6)},5);
+let scr;place('ai',g=>{box(10,8.4,7.6,'#d9cfb4',0,6.6,-1,g);box(6,1.4,5,'#c6bb9d',0,1.6,-1,g);box(8,.8,6.4,'#d9cfb4',0,.6,-1,g);scr=paint(128,96,()=>{});add(new T.PlaneGeometry(8,6),lit(scr),0,7,2.86,g,0);box(10,.6,3.4,'#d9cfb4',0,.4,5.2,g);for(let i=0;i<24;i++)box(.9,.3,.6,i===17?C.red:C.paper,-4.2+(i%8)*1.2,.85,4.3+(i/8|0)*.85,g);sign(g,'AI CHECK-UP',12.2,.4,7.8)},6.4);
+let hh,mh;place('clock',g=>{cyl(3.4,3.4,2.2,C.teal,0,5.2,0,g,20).rotation.x=Math.PI/2;for(const s of[1,-1]){const f=add(new T.CircleGeometry(3,20),lit(paint(192,192,k=>{k.fillStyle=C.paper;k.fillRect(0,0,192,192);k.fillStyle=C.ink;k.font=F(40);k.textAlign='center';k.textBaseline='middle';for(let i=1;i<13;i++)k.fillText(i,96+Math.sin(i*Math.PI/6)*74,98-Math.cos(i*Math.PI/6)*74);k.fillStyle=C.red;k.font=F(26);k.fillText('DAYS LEFT',96,130)})),0,5.2,1.13*s,g,0);if(s<0)f.rotation.y=Math.PI}
+for(const x of[-1.9,1.9]){const l=cyl(.3,.3,2.6,C.ink,x,1.4,0,g,6);l.rotation.z=x>0?.35:-.35;const b=add(new T.SphereGeometry(1.35,10,6,0,7,0,1.6),C.red,x,8.2,0,g);b.rotation.z=x>0?-.5:.5;spin.push(t=>{if(!calm)b.position.y=8.2+(t%6<.7?Math.sin(t*70)*.09:0)})}
+const hand=(l,w,c)=>[1,-1].map(s=>{const p=new T.Group();p.position.set(0,5.2,1.2*s);g.add(p);box(w,l,.1,c,0,l/2-.2,0,p,0);p.s=s;return p});hh=hand(1.6,.34,C.ink);mh=hand(2.4,.22,C.red)},0);
+/* smaller clutter */
+const pencil=(x,z,r,c,l=15)=>{const g=new T.Group();g.position.set(x,.6,z);g.rotation.y=r;S.add(g);const a=(w,b,h,c,p)=>{const m=cyl(w,b,h,c,p,0,0,g,6);m.rotation.z=Math.PI/2};a(.6,.6,l,c,0);a(.6,.6,1,C.grey,-l/2-.5);a(.6,.6,1,C.pink,-l/2-1.5);a(.05,.6,1.6,'#e8c79a',l/2+.8);g.children[3].rotation.z=-Math.PI/2};
+pencil(13,33.5,.12,C.form);pencil(-39,-20,1.2,C.red,18);pencil(41,-10,1.75,C.teal,17);
+const pin=(x,z,c)=>{cyl(.07,.02,1.5,C.grey,x,.75,z,S,5);cyl(.55,.8,.35,c,x,1.6,z);cyl(.4,.5,1.2,c,x,2.3,z);cyl(.85,.75,.3,c,x,3,z)};
+[[17.5,-25.5,C.red],[-17.5,-25.5,C.form],[31.5,-11.5,C.teal],[-31.5,-11.5,C.red],[30.5,12,C.pink],[-30.5,12,C.teal],[8,29,C.red],[-8,29,C.red]].forEach(p=>{pin(...p);solid.push({x:p[0],z:p[1],r:1})});
+const note=(x,z,r,c,l)=>{const m=add(new T.PlaneGeometry(6,6),tm(paint(192,192,g=>{g.fillStyle=c;g.fillRect(0,0,192,192);g.fillStyle=C.ink;g.font=F(35);g.textAlign='center';g.textBaseline='middle';l.forEach((s,i)=>g.fillText(s,96,98+(i-(l.length-1)/2)*33))})),x,.06,z,S,0);m.rotation.set(-Math.PI/2,0,r)};
+note(8.8,20,-.12,'#ffe98a',['WHO TOOK','MY STAPLER?','(Not Gary.)']);note(-9.5,19.4,.14,C.mint,['Fence permit','since 2019.','Be nice.']);note(7.5,-8,.3,C.pink,['Password is','on the other','sticky note']);note(-3.5,-12,-.2,'#ffe98a',['This IS the','other sticky','note']);
+{const g=new T.Group();g.position.set(-22,0,33);g.rotation.y=.5;S.add(g);box(7,1.6,4,C.ink,0,.8,0,g);box(6.6,.5,3.6,C.red,0,1.85,0,g);cyl(1,1.5,4,'#7a4a2a',0,4,0,g,10);add(new T.SphereGeometry(1.6,10,8),'#7a4a2a',0,6.6,0,g)}
+{const g=new T.Group();g.position.set(26,0,33);g.rotation.y=-.35;S.add(g);box(9,.4,7,C.sage,0,.2,0,g);box(6,.7,4.4,'#d9a45b',0,.8,0,g);box(5.8,.5,4.8,'#7fa36a',0,1.3,0,g);box(5.4,.5,3.4,C.grey,.2,1.7,0,g);box(6,.8,4.4,'#d9a45b',0,2.3,0,g);const w=[0,1,2].map(i=>{const m=add(new T.BoxGeometry(.5,1.4,.2),new T.MeshBasicMaterial({color:'#8fae3c',transparent:true}),0,0,0,g,0);spin.push(t=>{const k=(t*.3+i/3)%1;m.position.set((i-1)*1.8+Math.sin(t*3+i)*.3,3.2+k*3,0);m.material.opacity=1-k})})}
+/* ---------- people ---------- */
+const person=(o)=>{const g=new T.Group(),j=new T.Group();g.add(j);const limb=(x,y,w,h,c,c2)=>{const p=new T.Group();p.position.set(x,y,0);j.add(p);box(w,h,w,c,0,-h/2,0,p);box(w+.04,.18,w+.12,c2,0,-h+.05,.03,p);return p};
+g.L=limb(-.24,.92,.34,.9,o.legs,C.ink);g.R=limb(.24,.92,.34,.9,o.legs,C.ink);box(1,1.05,.56,o.top,0,1.42,0,j);g.A=limb(-.64,1.88,.26,.95,o.top,o.skin);g.B=limb(.64,1.88,.26,.95,o.top,o.skin);
+box(.8,.8,.74,o.skin,0,2.38,0,j);box(.88,.3,.82,o.hair,0,2.78,-.02,j);box(.88,.6,.22,o.hair,0,2.5,-.36,j);for(const x of[-.18,.18])box(.12,.14,.05,C.ink,x,2.42,.37,j,0);
+if(o.tie)box(.18,.7,.06,o.tie,0,1.5,.3,j,0);if(o.hat){cyl(.52,.56,.34,o.hat,0,3,0,j,10);box(1.1,.08,1.2,o.hat,0,2.84,.12,j)}if(o.bag)box(.76,.8,.34,o.bag,0,1.45,-.42,j);j.scale.setScalar(o.s||1);S.add(g);g.j=j;return g};
+const me=person({top:C.paper,legs:C.blue,skin:C.skin,hair:'#5b3420',tie:C.red,bag:C.red});
+const NPC=[{x:6.4,z:6,f:-.6,o:{top:C.blue,legs:C.dk,skin:C.skin,hair:'#c9a24a',tie:C.form},t:["Hi, I'm Gary. Got a minute?","Quick story. Well, not quick.","Did I show you my boat photos?"],w:1},
+{x:-9.5,z:-10.5,f:.8,o:{top:C.form,legs:C.dk,skin:C.skin2,hair:C.ink,hat:C.white},t:["I inspected this desk.","One sandwich. Many concerns."]},
+{x:-15.5,z:12.2,f:2.2,o:{top:C.pink,legs:C.teal,skin:C.skin2,hair:C.ink},t:["I'm number 847.","They are on 12."]},
+{x:15.8,z:7.6,f:-2,o:{top:C.teal,legs:C.ink,skin:C.skin,hair:C.grey},t:["Do not say printer.","It can hear you."]},
+{x:17,z:-13.6,f:-1.2,o:{top:C.red,legs:C.dk,skin:C.skin,hair:C.ink},t:["Yellow cells are yours.","The math does itself."]}].map(n=>{const g=person(n.o);g.position.set(n.x,0,n.z);g.rotation.y=n.f;solid.push(n.s={x:n.x,z:n.z,r:.9});return Object.assign(g,{n,home:[n.x,n.z]})});
+/* ---------- walking ---------- */
+const P={x:0,z:22,a:Math.PI,v:0},V={yaw:Math.PI,pitch:.36,d:9.5};if(mem.p){P.x=mem.p[0];P.z=mem.p[1];P.a=V.yaw=mem.p[2]}
+let going=null,near=null,live=false,open=false,time=0,step=0;const key={},joy={x:0,y:0};
+const turn=(a,b,k)=>{let d=((b-a+Math.PI)%(2*Math.PI)+2*Math.PI)%(2*Math.PI)-Math.PI;return a+d*k};
+function tickAll(dt){time+=dt;let mx=0,mz=0;
+if(live&&!open){let f=(key.ArrowUp||key.w?1:0)-(key.ArrowDown||key.s?1:0)-joy.y,s=(key.ArrowRight||key.d?1:0)-(key.ArrowLeft||key.a?1:0)+joy.x;const l=Math.hypot(f,s);
+if(l>.12){going=null;const k=Math.min(1,l)/l;f*=k;s*=k;const sy=Math.sin(V.yaw),cy=Math.cos(V.yaw);mx=sy*f-cy*s;mz=cy*f+sy*s}
+else if(going){let dx=going.x-P.x,dz=going.z-P.z,d=Math.hypot(dx,dz);if(d<.35){const q=going.q;going=null;if(q){P.a=Math.atan2(q.look[0]-P.x,q.look[1]-P.z);show(q)}}else{dx/=d;dz/=d;/* curve around whatever stands in the way */for(const o of solid){const ox=o.x-P.x,oz=o.z-P.z,t=ox*dx+oz*dz;if(t>0&&t<Math.min(d,o.r+5)){const px=ox-dx*t,pz=oz-dz*t,q=Math.hypot(px,pz);if(q<o.r+.9){const side=(dx*oz-dz*ox)>0?-1:1,w=(1-q/(o.r+.9))*1.6+.3;const ex=-dz*side,ez=dx*side;dx+=ex*w;dz+=ez*w}}}const n=Math.hypot(dx,dz);mx=dx/n;mz=dz/n;if(going.t-time<0)going=null}}}
+const sp=going?11:8.2,l=Math.hypot(mx,mz);P.v+=((l>0?sp:0)*Math.min(1,l)-P.v)*Math.min(1,dt*9);
+if(live&&l===0&&P.v<.05)P.v=0;if(l>0){P.a=turn(P.a,Math.atan2(mx,mz),Math.min(1,dt*11));P.x+=mx/l*P.v*dt;P.z+=mz/l*P.v*dt}
+for(const o of solid){const dx=P.x-o.x,dz=P.z-o.z,d=Math.hypot(dx,dz)||1,m=o.r+.55;if(d<m){P.x=o.x+dx/d*m;P.z=o.z+dz/d*m}}
+const pr=Math.hypot(P.x,P.z);if(pr>33.5){P.x*=33.5/pr;P.z*=33.5/pr}
+step+=P.v*dt*1.5;const sw=Math.sin(step*1.6)*Math.min(1,P.v/6)*.85;me.L.rotation.x=sw;me.R.rotation.x=-sw;me.A.rotation.x=-sw;me.B.rotation.x=sw;me.j.position.y=calm?0:Math.abs(Math.sin(step*1.6))*.12*Math.min(1,P.v/6);me.position.set(P.x,0,P.z);me.rotation.y=P.a;
+/* camera stays behind you and inside the ring of objects */
+if(live&&l>0&&!drag)V.yaw=turn(V.yaw,P.a,Math.min(1,dt*(going?2.2:1.1)));
+if(!live&&!calm)V.yaw=Math.PI+Math.sin(time*.18)*.75;
+let d=V.d;const sy=Math.sin(V.yaw),cy=Math.cos(V.yaw);while(d>3.2&&Math.hypot(P.x-sy*d,P.z-cy*d)>25.5&&!(P.z-cy*d>17&&Math.abs(P.x-sy*d)<9&&P.z-cy*d<33))d-=.3;{const k=PLACES[7].at;for(let i=.6;i<d;i+=.3)if(Math.hypot(P.x-sy*i-k[0],P.z-cy*i-k[1])<4.1){d=Math.max(2.6,i-.3);break}}
+V.c=V.c==null?d:V.c+(d-V.c)*Math.min(1,dt*(d<V.c?12:3));const h=Math.sin(V.pitch)*V.d+1.6;cam.position.set(P.x-sy*V.c*Math.cos(V.pitch),h,P.z-cy*V.c*Math.cos(V.pitch));cam.lookAt(P.x+sy*3.2,3.1,P.z+cy*3.2);
+/* people */
+let talk=null,td=5.2;for(const g of NPC){const d=Math.hypot(P.x-g.position.x,P.z-g.position.z);if(d<8)g.rotation.y=turn(g.rotation.y,Math.atan2(P.x-g.position.x,P.z-g.position.z),Math.min(1,dt*5));
+if(g.n.w&&live&&!open&&d<9&&d>3.3&&Math.hypot(g.position.x-g.home[0],g.position.z-g.home[1])<9){const k=2.4*dt/d;g.position.x+=(P.x-g.position.x)*k;g.position.z+=(P.z-g.position.z)*k;const w=Math.sin(time*9)*.6;g.L.rotation.x=w;g.R.rotation.x=-w;g.n.s.x=g.position.x;g.n.s.z=g.position.z}else{g.L.rotation.x*=.8;g.R.rotation.x*=.8}
+g.B.rotation.x=calm?0:d<8?-2.5+Math.sin(time*7+g.home[0])*.35:0;if(d<td){td=d;talk=g}}
+if(talk&&live&&!open){const v=new T.Vector3(talk.position.x,3.9,talk.position.z).project(cam);if(v.z<1&&Math.abs(v.x)<.95){const b=$('bub'),w=cv.clientWidth,h=cv.clientHeight;const t=talk.n.t[(time/3.2|0)%talk.n.t.length];if(b.textContent!==t)b.textContent=t;b.hidden=false;b.style.left=Math.max(120,Math.min(w-120,(v.x+1)/2*w))+'px';b.style.top=Math.max(130,(1-v.y)/2*h)+'px'}else $('bub').hidden=true}else $('bub').hidden=true;
+near=null;if(live&&!open)for(const q of PLACES){const d=q.at?Math.hypot(P.x-q.at[0],P.z-q.at[1])-3.4:Math.hypot(P.x-q.door[0],P.z-q.door[1]);if(d<(q.at?2.6:5)){near=q;break}}
+const b=$('act');if(near&&!going){if(b.q!==near){b.q=near;b.textContent=near.go}b.hidden=false}else b.hidden=true;
+for(const f of spin)f(time);const n=new Date(),mi=n.getMinutes()/60,hr=(n.getHours()%12+mi)/12;for(const p of hh)p.rotation.z=-p.s*hr*6.283;for(const p of mh)p.rotation.z=-p.s*mi*6.283;
+if((time*8|0)!==tickAll.k){tickAll.k=time*8|0;screens()}}
+function screens(){const g=scr.g,b=time%3.4<.16;g.fillStyle='#1d3b2a';g.fillRect(0,0,128,96);g.fillStyle='#9fe8a8';const y=b?46:34,h=b?4:22;g.fillRect(34,y,14,h);g.fillRect(80,y,14,h);g.fillRect(48,70,32,5);g.fillRect(43,65,5,5);g.fillRect(80,65,5,5);scr.needsUpdate=true;
+const v=vid.g,t=calm?1:time%4;v.fillStyle=C.form;v.fillRect(0,0,128,224);v.fillStyle=C.ink;v.font=F(38);v.textAlign='center';v.fillText('PLEASE',64,40);v.fillText('TAKE A',64,68);v.fillText('NUMBER',64,96);v.fillStyle=C.paper;v.fillRect(14,112,100,64);v.fillStyle=C.red;const k=Math.abs(Math.sin(t*3))*10;v.beginPath();v.moveTo(50,124-0+k*.0);v.lineTo(50,164);v.lineTo(86,144);v.fill();v.fillStyle=C.ink;v.fillRect(14,192,100,8);v.fillStyle=C.red;v.fillRect(14,192,25*t,8);vid.needsUpdate=true}
+/* ---------- panels ---------- */
+function show(q){open=true;live&&(mem.p=[P.x,P.z,P.a]);const isNew=!mem.s.includes(q.id);if(isNew){mem.s.push(q.id);tick(q,true)}save();count();
+$('in').innerHTML=`<h2>${esc(q.h)}</h2>${isNew?`<div class="st">${esc(q.n)}: seen it</div>`:''}<p>${esc(q.p)}</p>${links(q.l)}<div class="row"><button data-x>Keep walking</button>${mem.s.length===8?'<button class="go" data-w>See your permit</button>':''}</div>`;$('sheet').hidden=false;$('in').scrollTop=0;$('in').querySelector('a').focus({preventScroll:true})}
+function win(){open=true;$('in').innerHTML=`<h2>Approved.</h2><div class="st">Permit to look around</div><p>You visited all eight stops. The printer is still on page one.</p><p>Want a note when the desk gets something new?</p><div class="row"><a class="b go" target="_top" href="${U}subscribe/">Sign up for free</a><button data-x>Keep walking</button></div>`;$('sheet').hidden=false}
+function map(){open=true;$('in').innerHTML='<h2>Where to?</h2><p>Pick a spot and your tiny self will run there.</p><ul class="ls">'+PLACES.map((q,i)=>`<li><button data-g="${i}">${esc(q.n)}${mem.s.includes(q.id)?'<span>Seen it</span>':''}</button></li>`).join('')+'</ul><div class="row"><button data-x>Close the map</button><button data-p>Plain list of links</button></div>';$('sheet').hidden=false;$('in').scrollTop=0}
+function close(){$('sheet').hidden=true;open=false;if(!live)begin();cv.focus({preventScroll:true})}
+function count(){$('cnt').textContent=mem.s.length+' of 8 stamps';$('dots').innerHTML=PLACES.map(q=>`<b class="${mem.s.includes(q.id)?'x':''}"></b>`).join('')}
+function begin(){live=true;V.yaw=P.a;V.c=null;$('top').hidden=false;$('stick').hidden=false}
+const goTo=q=>{going={x:q.door[0],z:q.door[1],q,t:time+14}};
+$('sheet').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return e.target===$('sheet')&&live&&close();if(b.dataset.g){close();goTo(PLACES[b.dataset.g])}else if('w'in b.dataset)win();else if('p'in b.dataset)plain('Everything on the desk, no walking required.');else if('x'in b.dataset)close()});
+$('map').onclick=map;$('act').onclick=()=>near&&show(near);
+addEventListener('keydown',e=>{if(e.key==='Escape'&&open&&live)return close();if(open)return;if((e.key==='Enter'||e.key===' ')&&near&&document.activeElement===cv){e.preventDefault();return show(near)}const k=e.key.length===1?e.key.toLowerCase():e.key;if(/^(Arrow|[wasd]$)/.test(k)){key[k]=1;e.preventDefault()}});
+addEventListener('keyup',e=>{delete key[e.key.length===1?e.key.toLowerCase():e.key]});addEventListener('blur',()=>{for(const k in key)delete key[k];joy.x=joy.y=0});
+const st=$('stick');const jm=e=>{const r=st.getBoundingClientRect();let x=(e.clientX-r.left-r.width/2)/46,y=(e.clientY-r.top-r.height/2)/46;const l=Math.hypot(x,y);if(l>1){x/=l;y/=l}joy.x=x;joy.y=y;st.style.setProperty('--x',x*36+'px');st.style.setProperty('--y',y*36+'px')};
+st.onpointerdown=e=>{st.setPointerCapture(e.pointerId);jm(e)};st.onpointermove=e=>{if(st.hasPointerCapture(e.pointerId))jm(e)};st.onpointerup=st.onpointercancel=()=>{joy.x=joy.y=0;st.style.setProperty('--x','0px');st.style.setProperty('--y','0px')};
+let drag=null;const ray=new T.Raycaster();
+cv.onpointerdown=e=>{drag={x:e.clientX,y:e.clientY,m:0};cv.setPointerCapture(e.pointerId)};
+cv.onpointermove=e=>{if(!drag)return;const dx=e.clientX-drag.x,dy=e.clientY-drag.y;drag.m+=Math.abs(dx)+Math.abs(dy);drag.x=e.clientX;drag.y=e.clientY;if(drag.m>8){V.yaw-=dx*.006;V.pitch=Math.max(.12,Math.min(.95,V.pitch+dy*.004))}};
+cv.onpointerup=e=>{const d=drag;drag=null;if(!d||d.m>8||!live||open)return;const r=cv.getBoundingClientRect();ray.setFromCamera({x:(e.clientX-r.left)/r.width*2-1,y:1-(e.clientY-r.top)/r.height*2},cam);const h=ray.intersectObjects(S.children,true)[0];if(!h)return;let o=h.object;while(o&&!o.userData.q)o=o.parent;if(o)goTo(o.userData.q);else{const l=Math.min(1,33/Math.hypot(h.point.x,h.point.z));going={x:h.point.x*l,z:h.point.z*l,t:time+8}}};
+cv.onpointercancel=()=>drag=null;
+const size=()=>{const w=innerWidth,h=innerHeight,s=Math.max(1.35,Math.min(2.4,Math.min(w,h)/330));R.setPixelRatio(1);R.setSize(Math.round(w/s),Math.round(h/s),false);cam.aspect=w/h;cam.fov=w<h?66:54;cam.updateProjectionMatrix()};addEventListener('resize',size);size();
+let last=0,seen=true;const loop=t=>{requestAnimationFrame(loop);const dt=Math.min(.05,(t-last)/1000);last=t;if(!seen||document.hidden||window.desk.hold)return;tickAll(dt);R.render(S,cam)};
+new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(cv);
+window.desk={P,V,PLACES,goTo,show,map,win,close,begin,tick(dt){tickAll(dt);R.render(S,cam)},hold:false,cv,size,cam,S};
+count();$('in').innerHTML=`<h1>Desk Town</h1><p>You are three inches tall. This is a permit officer's desk. Everything on it opens something useful.</p><p>Visit all eight stops to earn your permit.</p><div class="row"><button class="go" data-x id="start">${mem.s.length?'Keep walking':'Start walking'}</button><button data-p>Just show me the list</button></div><small>Tap anything to run to it. Or use the arrow keys, or the round pad on a phone.</small>`;$('sheet').style.background='transparent';$('sheet').classList.add('st0');
+{const o=close;$('sheet').addEventListener('click',()=>{if(live){$('sheet').style.background='';$('sheet').classList.remove('st0')}},{once:false})}
+requestAnimationFrame(loop);
+<\/script>
+</body>
+</html></script>
+<script>
+(function(){
+// Shows the stored page in the frame above.
+var t=document.getElementById('desk-src').textContent.split('<\\/script').join('</'+'script').split('<\\script').join('<'+'script').split('<\\!DOCTYPE').join('<!DOCTYPE');
+document.getElementById('desk').srcdoc=t;
+})();
+</script>
+<!-- /wp:html --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"72px","right":"24px","bottom":"72px","left":"24px"},"blockGap":"24px"}},"backgroundColor":"accent-2","textColor":"contrast","layout":{"type":"constrained","contentSize":"760px"}} -->
+<div class="wp-block-group has-contrast-color has-accent-2-background-color has-text-color has-background" style="padding-top:72px;padding-right:24px;padding-bottom:72px;padding-left:24px"><!-- wp:heading {"style":{"typography":{"fontSize":"clamp(26px, 3.6vw, 38px)","lineHeight":"1.2"}}} -->
+<h2 class="wp-block-heading" style="font-size:clamp(26px, 3.6vw, 38px);line-height:1.2">What is on the desk?</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"18px","lineHeight":"1.6"}}} -->
+<p style="font-size:18px;line-height:1.6">Prefer a plain list? Here is everything, no walking required.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:list {"style":{"typography":{"fontSize":"18px","lineHeight":"1.6"}}} -->
+<ul style="font-size:18px;line-height:1.6" class="wp-block-list"><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/free-tools/">The filing cabinet: how-to guides</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/free-tools/">The big binders: five free Excel workbooks</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/permit-shot-clock-laws/">The alarm clock: permit deadline laws in 19 states</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/please-take-a-number/">The printer: a game about the permit counter</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/ai-maturity-assessment-tool/">The old computer: an AI check-up for your agency</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/videos/">The giant phone: very short videos</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/calendar/">The coffee mug: talk with G3C</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a style="text-decoration:underline" href="/subscribe/">The in-tray: get new tools by email</a></li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list -->
+
+<!-- wp:heading {"style":{"typography":{"fontSize":"26px","lineHeight":"1.2"}}} -->
+<h2 class="wp-block-heading" style="font-size:26px;line-height:1.2">How to move</h2>
+<!-- /wp:heading -->
+
+<!-- wp:list {"style":{"typography":{"fontSize":"18px","lineHeight":"1.6"}}} -->
+<ul style="font-size:18px;line-height:1.6" class="wp-block-list"><!-- wp:list-item -->
+<li><strong>On a phone:</strong> tap a thing to run to it, or use the round pad. Drag to look around.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>On a computer:</strong> use the arrow keys and press Enter to open something. You can also click.</li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><strong>In a hurry:</strong> press Map and pick a place.</li>
+<!-- /wp:list-item --></ul>
+<!-- /wp:list --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"style":{"spacing":{"padding":{"top":"64px","right":"24px","bottom":"80px","left":"24px"},"blockGap":"24px"}},"backgroundColor":"base","textColor":"contrast","layout":{"type":"constrained","contentSize":"820px"}} -->
+<div class="wp-block-group has-contrast-color has-base-background-color has-text-color has-background" style="padding-top:64px;padding-right:24px;padding-bottom:80px;padding-left:24px"><!-- wp:heading {"style":{"typography":{"fontSize":"clamp(28px, 4.2vw, 46px)","lineHeight":"1.15"}}} -->
+<h2 class="wp-block-heading" style="font-size:clamp(28px, 4.2vw, 46px);line-height:1.15">Get the next free tool, guide or game first.</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"style":{"typography":{"fontSize":"18px","lineHeight":"1.6"}}} -->
+<p style="font-size:18px;line-height:1.6">One short email when there is something new. It is free, and you can leave any time.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:jetpack/subscriptions {"subscribePlaceholder":"Your work email","showSubscribersTotal":false,"buttonOnNewLine":true,"submitButtonText":"Sign me up","buttonBackgroundColor":"contrast","textColor":"secondary","borderRadius":30,"padding":16} /--></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"div","className":"www-g3c-io-template-part","theme":"www-g3c-io"} /--></div>
+<!-- /wp:group -->

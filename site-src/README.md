@@ -1,0 +1,59 @@
+# G3C site source
+
+The files that build g3c.io pages. The live site is on WordPress.com (site 260009450). Nothing here publishes by itself.
+
+## Set up in a new workspace
+
+```bash
+git clone -b site-files https://github.com/kylemcdougle/ai-maturity-tool /home/claude/ai-maturity-tool
+cp -r /home/claude/ai-maturity-tool/site-src/{build,pages,redesign,kit,map} /home/claude/
+cd /home/claude/build && npm i
+cd /home/claude/redesign && npm i @fontsource/dela-gothic-one @fontsource-variable/public-sans
+pip install playwright openpyxl --break-system-packages
+```
+
+Paths in the scripts start with /home/claude, so keep them there.
+
+## Build a tool page
+
+| Page | Page ID | Command (run in /home/claude/pages) | Tool code |
+|---|---|---|---|
+| permit-staffing-calculator | 347 | `python3 content18.py staffing` | build/staff.js |
+| council-memo-permit-software | 337 | `python3 content18.py memo` | build/memo.js |
+| permit-application-checklist-maker | 346 | `python3 content18.py checklist` | build/check.js |
+| permit-email-templates | 348 | `python3 content18.py mail` | build/mail.js |
+| software-reference-check-questions | 349 | `python3 content18.py calls` | build/calls.js |
+| licensing-board-system-plan | 351 | `python3 content18.py board` | build/board.js |
+| software-contract-checklist-government | 87 | `python3 content18.py contract` | build/contract.js |
+| permit-system-outage-plan | 390 | `python3 content19.py down` | build/down.js |
+| permit-software-rfp-builder | 391 | `python3 content19.py bid` | build/bid.js, pages/bidtopics.py |
+| permit-report-card | 376 | `python3 content17.py` | build/card.js |
+| permit-shot-clock-laws | 83 | `python3 content13.py` | in content13.py |
+| start-here | 338 | `python3 content10.py` | in content10.py |
+| free-tools | 90 | `python3 content15.py && python3 content9.py`, then publish `q_free-tools.html` | in content15.py |
+| games | 113 | `python3 content9.py`, then publish `q_games.html` | in content9.py |
+
+Each command writes `pages/p_SLUG.html` and prints its size and SHA-256. Send that file as the page's content. Keep it under 65,000 bytes.
+
+`pack.sh` copies changed files from /home/claude back into this folder. Run it, then commit and push to site-files.
+
+Shared parts: `build/base.js` (number reading, saving, sample warnings, Word and print), `pages/kit2.py` (styles and form pieces), `redesign/shell.py` (menu, colors, footer), `redesign/home.py` (home page).
+
+The menu lives in five saved header parts. Update all five with the same `header.html`: header-53de97adeb14, header, header-04c2472bbedd, header-8ade1eeba289, header-008066f1bc16. Then `footer`.
+
+## Rules for the code
+
+- Write normal JavaScript in `build/`. `plain.mjs` turns it into code without `&` or `<`, because WordPress changes those.
+- Every number box uses `num()`. It reads 1,200, 250k, 1.2 million and 1.5 hrs. It asks when it cannot tell.
+- Copy, print and Word buttons use `act()`. It warns about sample text and blanks first.
+- Words stay in the reader's browser. Nothing is sent.
+
+## Test before you publish
+
+```bash
+cd /home/claude/redesign && mkdir -p loc o && python3 -m http.server 8131 &
+cd /home/claude/redesign && python3 loc.py && python3 sweep.py SLUG
+python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and messages, t18e calls, t18f board, t18g contract, t18h readiness, t18i outage, t18j RFP, t17 report card
+```
+
+`sweep.py` checks phone and desktop width, small buttons, missing labels and script errors.
