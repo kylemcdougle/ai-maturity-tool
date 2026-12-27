@@ -3,7 +3,7 @@ import sys
 with tab('permit-system-outage-plan') as g:
     T=lambda i:g.inner_text(i)
     print(T('#tkB'),T('#tb').replace('\n',' / '));print(T('#tkO'));g.click('#bA');print(T('#tkGt'))
-    for i,v in{'fP':'Elm Falls Permit Desk','fC':'555-0142','fW':'12 Main Street','fR':'Kay Lin'}.items():g.fill('#'+i,v)
+    for i,v in{'fP':'Elm Falls Permit Desk','fC':'555-0142','fW':'12 Main Street','fR':'Kay Lin','fK':'water heaters, roofs and emergency repairs'}.items():g.fill('#'+i,v)
     print(T('#tkB'));g.click('#tb button >> nth=1');print(T('#tkO'))
     g.evaluate("window.__p=null;var a=Node.prototype.appendChild;");
     # build the print copy and make a PDF of it

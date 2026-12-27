@@ -18,8 +18,8 @@ TOP=[
 ('report',3,'Reports and our data','m',['Staff can build, save and share a report without your help.','We can export all of our data, and all of our files, at any time.'],'Build this report from scratch: middle wait by permit type, last 12 months.'),
 ('self',3,'Change it ourselves','m',['A trained staff member can add a permit type, a question, a step or a letter.','We have a practice copy to test changes first.'],'Add a new permit type in front of us. We will time it.'),
 ('access',3,'Work for people with disabilities','m',['The public side and the staff side meet WCAG 2.1, Level AA.','You give us a current accessibility report on the product before we sign.','You fix what fails, and updates do not make it worse.'],'Apply for a permit with only a keyboard. No mouse.'),
-('secure',3,'Security','m',['Staff sign in with our own accounts and a second step.','Backups cannot be changed, and you test them at least once a year.','You tell us about a possible data breach within a set number of hours.','We can see who looked at or changed a record.'],'Show us the record of who opened one file.'),
-('ai',3,'AI features','n',['You list every place the product uses AI.','You do not train AI on our data unless we agree in writing.','We can turn each AI feature off.','A person makes the final call, and the system keeps a record of what the AI said.'],'Turn one AI feature off.'),
+('secure',3,'Security','m',['Staff sign in with our own accounts and a second step.','Backups cannot be changed, and you test them at least once a year.','We can see who looked at or changed a record.'],'Show us the record of who opened one file.'),
+('ai',3,'AI features','n',['We can turn each AI feature off.','A person makes the final call, and the system keeps a record of what the AI said.'],'Turn one AI feature off.'),
 ]
 # id, label, sample, line in the bid, question a seller will ask
 FACT=[('fSt','Staff who will use it every day','12','Staff who will use it every day','How many people will use it?'),

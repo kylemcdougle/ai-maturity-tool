@@ -22,7 +22,8 @@ draw=function(){
  var pg=pages(memo);$('cmPg').textContent=pg<=1?'Fits on one page.':'Runs to about '+(pg<1.5?'a page and a bit':Math.ceil(pg)+' pages')+'. Keep your three strongest problems and two measures to get it back to one.'};
 /* bring in what the reader did in the other tools */
 var K=get('g3c-calls'),V=get('g3c-contract'),calls=((K&&K.list)||[]).filter(function(c){return c.f&&c.f[0]}).slice(0,2),pull=$('cmPull');
-if(calls.length||(V&&V.gaps&&V.gaps.length)){pull.hidden=false;
+var Z=get('g3c-cost');if(calls.length||Z||(V&&V.gaps&&V.gaps.length)){pull.hidden=false;
+ if(Z){var bz=el('button','o','Use my five-year cost: '+Z.n);bz.type='button';bz.addEventListener('click',function(){[['cmS',cash(Z.s)],['cmY',cash(Z.y)],['cmI',Z.i],['cmT',fix(Z.h)],['cmR',cash(Z.r)],['cmN',Z.q?fix(Z.q):'']].forEach(function(x){if(x[1]!==''){$(x[0]).value=x[1];delete SM[x[0]]}});keep();draw();strip();say('The prices from '+Z.n+' are in the memo.')});pull.appendChild(bz)}
  if(calls.length){var b=el('button','o','Use my call notes: '+join(calls.map(function(c){return c.f[0]})));b.type='button';b.addEventListener('click',function(){calls.forEach(function(c,k){$('cmC'+(k+1)).value=c.f[0];delete SM['cmC'+(k+1)];var n=(c.q||[]).filter(function(x){return x[1]}).sort(function(a,z){return (z[0]==='Worry')-(a[0]==='Worry')})[0];if(n)$('cmL'+(k+1)).value=n[1]});keep();draw();strip();say('Your call notes are in. Trim each one to a sentence.')});pull.appendChild(b)}
  if(V&&V.gaps&&V.gaps.length){pull.appendChild(el('p','hint','Your contract check has '+V.gaps.length+(V.gaps.length===1?' gap':' gaps')+' left. The biggest: '+V.gaps[0].replace(/\.$/,'')+'.'))}}
 act('tkX',function(){return memo},function(t){copy(t,$('tkO'))});act('tkZ',function(){return memo},function(t){printText(t,'Council memo')});act('tkR',function(){return memo},function(t){word(t,'council-memo')});start('See my memo');
