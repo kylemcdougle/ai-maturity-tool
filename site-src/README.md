@@ -65,3 +65,7 @@ python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and mess
 ## Broken links
 
 A GitHub job checks every link on the live site on Wednesdays and writes `reports/links.md` on this branch. Read it before the Thursday check-up. "Broken" means the page is gone. "Could not tell" means the site turned a script away or was slow, so open those by hand. The job is in `.github/workflows/links.yml` on `main`.
+
+## State bills
+
+A GitHub job lists state bills on permits and licensing on Sundays and writes `reports/bills.md` on this branch. It needs a free Open States key, saved in GitHub as the secret `OPENSTATES_API_KEY`. Without it the job does nothing, so the file may not exist yet. Check the date at the top. The list is a lead, not proof: read the signed act or the state's own page before using a fact. The job is in `.github/workflows/bills.yml` on `main`.
