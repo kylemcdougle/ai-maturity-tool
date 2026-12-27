@@ -1,9 +1,9 @@
 from tk import *
 import json,glob,os,re
-T=json.load(open('/tmp/ut2/truth.json'))
+T=json.load(open('/home/claude/redesign/tests/truth.json'))
 with tab('permit-report-card') as g:
     for k,v in T.items():
-        p='/tmp/ut2/'+k
+        p='/home/claude/redesign/tests/'+k
         if not os.path.exists(p):print(k,'missing');continue
         g.go();g.wait_for_timeout(150);g.set_input_files('#fI',p);g.wait_for_timeout(700)
         sel=lambda i:g.eval_on_selector(i,'e=>e.selectedOptions[0]?e.selectedOptions[0].textContent:""')

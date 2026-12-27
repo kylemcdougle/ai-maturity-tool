@@ -1,0 +1,537 @@
+Permit Number,Permit Type,Application Date,Issue Date,Status,Inspection
+BLD-2025-0001,Fence,2025-01-06,2025-01-13,Issued,Insp 1
+BLD-2025-0002,"Re-Roof, Residential",2025-01-08,2025-01-10,Issued,Insp 1
+BLD-2025-0002,"Re-Roof, Residential",2025-01-08,2025-01-10,Issued,Insp 2
+BLD-2025-0002,"Re-Roof, Residential",2025-01-08,2025-01-10,Issued,Insp 3
+BLD-2025-0003,Deck or Porch,2025-01-10,2025-01-22,Issued,Insp 1
+BLD-2025-0004,Kitchen/Bath Remodel,2025-01-13,2025-01-23,Issued,Insp 1
+BLD-2025-0004,Kitchen/Bath Remodel,2025-01-13,2025-01-23,Issued,Insp 2
+BLD-2025-0004,Kitchen/Bath Remodel,2025-01-13,2025-01-23,Issued,Insp 3
+BLD-2025-0005,Water Heater,2025-01-15,2025-01-16,Issued,Insp 1
+BLD-2025-0005,Water Heater,2025-01-15,2025-01-16,Issued,Insp 2
+BLD-2025-0005,Water Heater,2025-01-15,2025-01-16,Issued,Insp 3
+BLD-2025-0006,New Single Family,2025-01-17,2025-02-19,Issued,Insp 1
+BLD-2025-0006,New Single Family,2025-01-17,2025-02-19,Issued,Insp 2
+BLD-2025-0006,New Single Family,2025-01-17,2025-02-19,Issued,Insp 3
+BLD-2025-0007,Water Heater,2025-01-20,2025-01-27,Issued,Insp 1
+BLD-2025-0008,Kitchen/Bath Remodel,2025-01-22,2025-02-04,Issued,Insp 1
+BLD-2025-0008,Kitchen/Bath Remodel,2025-01-22,2025-02-04,Issued,Insp 2
+BLD-2025-0008,Kitchen/Bath Remodel,2025-01-22,2025-02-04,Issued,Insp 3
+BLD-2025-0009,New Single Family,2025-01-24,2025-07-21,Issued,Insp 1
+BLD-2025-0010,Fence,2025-01-27,2025-02-03,Issued,Insp 1
+BLD-2025-0010,Fence,2025-01-27,2025-02-03,Issued,Insp 2
+BLD-2025-0011,Water Heater,2025-01-29,2025-02-03,Issued,Insp 1
+BLD-2025-0012,"Re-Roof, Residential",2025-01-31,2025-02-14,Issued,Insp 1
+BLD-2025-0012,"Re-Roof, Residential",2025-01-31,2025-02-14,Issued,Insp 2
+BLD-2025-0013,Solar PV,2025-02-03,2025-03-17,Issued,Insp 1
+BLD-2025-0014,New Single Family,2025-02-05,2025-06-23,Issued,Insp 1
+BLD-2025-0015,Kitchen/Bath Remodel,2025-02-07,2025-03-17,Issued,Insp 1
+BLD-2025-0015,Kitchen/Bath Remodel,2025-02-07,2025-03-17,Issued,Insp 2
+BLD-2025-0015,Kitchen/Bath Remodel,2025-02-07,2025-03-17,Issued,Insp 3
+BLD-2025-0016,Kitchen/Bath Remodel,2025-02-10,2025-03-20,Issued,Insp 1
+BLD-2025-0016,Kitchen/Bath Remodel,2025-02-10,2025-03-20,Issued,Insp 2
+BLD-2025-0016,Kitchen/Bath Remodel,2025-02-10,2025-03-20,Issued,Insp 3
+BLD-2025-0017,"Re-Roof, Residential",2025-02-12,2025-02-21,Issued,Insp 1
+BLD-2025-0017,"Re-Roof, Residential",2025-02-12,2025-02-21,Issued,Insp 2
+BLD-2025-0018,Kitchen/Bath Remodel,2025-02-14,2025-03-10,Issued,Insp 1
+BLD-2025-0018,Kitchen/Bath Remodel,2025-02-14,2025-03-10,Issued,Insp 2
+BLD-2025-0018,Kitchen/Bath Remodel,2025-02-14,2025-03-10,Issued,Insp 3
+BLD-2025-0019,Deck or Porch,2025-02-17,2025-03-24,Issued,Insp 1
+BLD-2025-0019,Deck or Porch,2025-02-17,2025-03-24,Issued,Insp 2
+BLD-2025-0019,Deck or Porch,2025-02-17,2025-03-24,Issued,Insp 3
+BLD-2025-0020,Deck or Porch,2025-02-19,2025-02-25,Issued,Insp 1
+BLD-2025-0020,Deck or Porch,2025-02-19,2025-02-25,Issued,Insp 2
+BLD-2025-0020,Deck or Porch,2025-02-19,2025-02-25,Issued,Insp 3
+BLD-2025-0021,Water Heater,2025-02-21,2025-02-21,Issued,Insp 1
+BLD-2025-0021,Water Heater,2025-02-21,2025-02-21,Issued,Insp 2
+BLD-2025-0021,Water Heater,2025-02-21,2025-02-21,Issued,Insp 3
+BLD-2025-0022,Fence,2025-02-24,2025-03-04,Issued,Insp 1
+BLD-2025-0022,Fence,2025-02-24,2025-03-04,Issued,Insp 2
+BLD-2025-0023,Fence,2025-02-26,2025-03-18,Issued,Insp 1
+BLD-2025-0023,Fence,2025-02-26,2025-03-18,Issued,Insp 2
+BLD-2025-0023,Fence,2025-02-26,2025-03-18,Issued,Insp 3
+BLD-2025-0024,New Single Family,2025-02-28,2025-08-27,Issued,Insp 1
+BLD-2025-0024,New Single Family,2025-02-28,2025-08-27,Issued,Insp 2
+BLD-2025-0024,New Single Family,2025-02-28,2025-08-27,Issued,Insp 3
+BLD-2025-0025,Kitchen/Bath Remodel,2025-03-03,2025-05-02,Issued,Insp 1
+BLD-2025-0026,"Re-Roof, Residential",2025-03-05,2025-03-10,Issued,Insp 1
+BLD-2025-0027,Kitchen/Bath Remodel,2025-03-07,2025-04-10,Issued,Insp 1
+BLD-2025-0028,Fence,2025-03-10,2025-03-12,Issued,Insp 1
+BLD-2025-0028,Fence,2025-03-10,2025-03-12,Issued,Insp 2
+BLD-2025-0028,Fence,2025-03-10,2025-03-12,Issued,Insp 3
+BLD-2025-0029,Deck or Porch,2025-03-12,2025-04-16,Issued,Insp 1
+BLD-2025-0029,Deck or Porch,2025-03-12,2025-04-16,Issued,Insp 2
+BLD-2025-0029,Deck or Porch,2025-03-12,2025-04-16,Issued,Insp 3
+BLD-2025-0030,New Single Family,2025-03-14,2025-04-16,Issued,Insp 1
+BLD-2025-0031,Solar PV,2025-03-17,2025-05-23,Issued,Insp 1
+BLD-2025-0032,New Single Family,2025-03-19,2025-04-14,Issued,Insp 1
+BLD-2025-0032,New Single Family,2025-03-19,2025-04-14,Issued,Insp 2
+BLD-2025-0032,New Single Family,2025-03-19,2025-04-14,Issued,Insp 3
+BLD-2025-0033,"Re-Roof, Residential",2025-03-21,2025-03-31,Issued,Insp 1
+BLD-2025-0034,"Re-Roof, Residential",2025-03-24,2025-03-28,Issued,Insp 1
+BLD-2025-0035,New Single Family,2025-03-26,2025-05-22,Issued,Insp 1
+BLD-2025-0035,New Single Family,2025-03-26,2025-05-22,Issued,Insp 2
+BLD-2025-0036,Deck or Porch,2025-03-28,2025-04-07,Issued,Insp 1
+BLD-2025-0036,Deck or Porch,2025-03-28,2025-04-07,Issued,Insp 2
+BLD-2025-0037,New Single Family,2025-03-31,2025-06-09,Issued,Insp 1
+BLD-2025-0038,Kitchen/Bath Remodel,2025-04-02,2025-05-05,Issued,Insp 1
+BLD-2025-0038,Kitchen/Bath Remodel,2025-04-02,2025-05-05,Issued,Insp 2
+BLD-2025-0038,Kitchen/Bath Remodel,2025-04-02,2025-05-05,Issued,Insp 3
+BLD-2025-0039,Kitchen/Bath Remodel,2025-04-04,2025-05-05,Issued,Insp 1
+BLD-2025-0039,Kitchen/Bath Remodel,2025-04-04,2025-05-05,Issued,Insp 2
+BLD-2025-0040,Solar PV,2025-04-07,2025-04-23,Issued,Insp 1
+BLD-2025-0040,Solar PV,2025-04-07,2025-04-23,Issued,Insp 2
+BLD-2025-0040,Solar PV,2025-04-07,2025-04-23,Issued,Insp 3
+BLD-2025-0041,Fence,2025-04-09,2025-04-15,Issued,Insp 1
+BLD-2025-0042,Fence,2025-04-11,2025-04-14,Issued,Insp 1
+BLD-2025-0042,Fence,2025-04-11,2025-04-14,Issued,Insp 2
+BLD-2025-0042,Fence,2025-04-11,2025-04-14,Issued,Insp 3
+BLD-2025-0043,Deck or Porch,2025-04-14,2025-04-28,Issued,Insp 1
+BLD-2025-0044,New Single Family,2025-04-16,2025-06-13,Issued,Insp 1
+BLD-2025-0044,New Single Family,2025-04-16,2025-06-13,Issued,Insp 2
+BLD-2025-0045,"Re-Roof, Residential",2025-04-18,2025-04-21,Issued,Insp 1
+BLD-2025-0046,Kitchen/Bath Remodel,2025-04-21,2025-05-30,Issued,Insp 1
+BLD-2025-0046,Kitchen/Bath Remodel,2025-04-21,2025-05-30,Issued,Insp 2
+BLD-2025-0046,Kitchen/Bath Remodel,2025-04-21,2025-05-30,Issued,Insp 3
+BLD-2025-0047,Fence,2025-04-23,2025-04-25,Issued,Insp 1
+BLD-2025-0047,Fence,2025-04-23,2025-04-25,Issued,Insp 2
+BLD-2025-0047,Fence,2025-04-23,2025-04-25,Issued,Insp 3
+BLD-2025-0048,Water Heater,2025-04-25,2025-04-25,Issued,Insp 1
+BLD-2025-0048,Water Heater,2025-04-25,2025-04-25,Issued,Insp 2
+BLD-2025-0049,Fence,2025-04-28,2025-05-12,Issued,Insp 1
+BLD-2025-0049,Fence,2025-04-28,2025-05-12,Issued,Insp 2
+BLD-2025-0049,Fence,2025-04-28,2025-05-12,Issued,Insp 3
+BLD-2025-0050,Solar PV,2025-04-30,2025-05-12,Issued,Insp 1
+BLD-2025-0050,Solar PV,2025-04-30,2025-05-12,Issued,Insp 2
+BLD-2025-0051,New Single Family,2025-05-02,2025-06-11,Issued,Insp 1
+BLD-2025-0051,New Single Family,2025-05-02,2025-06-11,Issued,Insp 2
+BLD-2025-0052,Fence,2025-05-05,2025-05-12,Issued,Insp 1
+BLD-2025-0052,Fence,2025-05-05,2025-05-12,Issued,Insp 2
+BLD-2025-0052,Fence,2025-05-05,2025-05-12,Issued,Insp 3
+BLD-2025-0053,Kitchen/Bath Remodel,2025-05-07,2025-06-16,Issued,Insp 1
+BLD-2025-0053,Kitchen/Bath Remodel,2025-05-07,2025-06-16,Issued,Insp 2
+BLD-2025-0053,Kitchen/Bath Remodel,2025-05-07,2025-06-16,Issued,Insp 3
+BLD-2025-0054,Fence,2025-05-09,2025-05-26,Issued,Insp 1
+BLD-2025-0054,Fence,2025-05-09,2025-05-26,Issued,Insp 2
+BLD-2025-0054,Fence,2025-05-09,2025-05-26,Issued,Insp 3
+BLD-2025-0055,Fence,2025-05-12,2025-05-21,Issued,Insp 1
+BLD-2025-0055,Fence,2025-05-12,2025-05-21,Issued,Insp 2
+BLD-2025-0055,Fence,2025-05-12,2025-05-21,Issued,Insp 3
+BLD-2025-0056,New Single Family,2025-05-14,2025-07-28,Issued,Insp 1
+BLD-2025-0056,New Single Family,2025-05-14,2025-07-28,Issued,Insp 2
+BLD-2025-0056,New Single Family,2025-05-14,2025-07-28,Issued,Insp 3
+BLD-2025-0057,"Re-Roof, Residential",2025-05-16,2025-05-22,Issued,Insp 1
+BLD-2025-0058,Solar PV,2025-05-19,2025-06-10,Issued,Insp 1
+BLD-2025-0059,Solar PV,2025-05-21,2025-06-25,Issued,Insp 1
+BLD-2025-0059,Solar PV,2025-05-21,2025-06-25,Issued,Insp 2
+BLD-2025-0059,Solar PV,2025-05-21,2025-06-25,Issued,Insp 3
+BLD-2025-0060,"Re-Roof, Residential",2025-05-23,2025-05-27,Issued,Insp 1
+BLD-2025-0060,"Re-Roof, Residential",2025-05-23,2025-05-27,Issued,Insp 2
+BLD-2025-0060,"Re-Roof, Residential",2025-05-23,2025-05-27,Issued,Insp 3
+BLD-2025-0061,Solar PV,2025-05-26,2025-07-07,Issued,Insp 1
+BLD-2025-0061,Solar PV,2025-05-26,2025-07-07,Issued,Insp 2
+BLD-2025-0062,Fence,2025-05-28,2025-06-02,Issued,Insp 1
+BLD-2025-0063,Deck or Porch,2025-05-30,2025-06-10,Issued,Insp 1
+BLD-2025-0064,Kitchen/Bath Remodel,2025-06-02,2025-06-12,Issued,Insp 1
+BLD-2025-0064,Kitchen/Bath Remodel,2025-06-02,2025-06-12,Issued,Insp 2
+BLD-2025-0064,Kitchen/Bath Remodel,2025-06-02,2025-06-12,Issued,Insp 3
+BLD-2025-0065,Kitchen/Bath Remodel,2025-06-04,2025-06-23,Issued,Insp 1
+BLD-2025-0065,Kitchen/Bath Remodel,2025-06-04,2025-06-23,Issued,Insp 2
+BLD-2025-0065,Kitchen/Bath Remodel,2025-06-04,2025-06-23,Issued,Insp 3
+BLD-2025-0066,Solar PV,2025-06-06,2025-06-19,Issued,Insp 1
+BLD-2025-0066,Solar PV,2025-06-06,2025-06-19,Issued,Insp 2
+BLD-2025-0066,Solar PV,2025-06-06,2025-06-19,Issued,Insp 3
+BLD-2025-0067,Fence,2025-06-09,2025-06-13,Issued,Insp 1
+BLD-2025-0068,Water Heater,2025-06-11,2025-06-11,Issued,Insp 1
+BLD-2025-0069,Solar PV,2025-06-13,2025-06-18,Issued,Insp 1
+BLD-2025-0070,Water Heater,2025-06-16,2025-06-16,Issued,Insp 1
+BLD-2025-0070,Water Heater,2025-06-16,2025-06-16,Issued,Insp 2
+BLD-2025-0070,Water Heater,2025-06-16,2025-06-16,Issued,Insp 3
+BLD-2025-0071,Kitchen/Bath Remodel,2025-06-18,2025-07-31,Issued,Insp 1
+BLD-2025-0071,Kitchen/Bath Remodel,2025-06-18,2025-07-31,Issued,Insp 2
+BLD-2025-0072,"Re-Roof, Residential",2025-06-20,2025-06-23,Issued,Insp 1
+BLD-2025-0072,"Re-Roof, Residential",2025-06-20,2025-06-23,Issued,Insp 2
+BLD-2025-0072,"Re-Roof, Residential",2025-06-20,2025-06-23,Issued,Insp 3
+BLD-2025-0073,"Re-Roof, Residential",2025-06-23,2025-06-27,Issued,Insp 1
+BLD-2025-0073,"Re-Roof, Residential",2025-06-23,2025-06-27,Issued,Insp 2
+BLD-2025-0073,"Re-Roof, Residential",2025-06-23,2025-06-27,Issued,Insp 3
+BLD-2025-0074,Kitchen/Bath Remodel,2025-06-25,2025-07-10,Issued,Insp 1
+BLD-2025-0074,Kitchen/Bath Remodel,2025-06-25,2025-07-10,Issued,Insp 2
+BLD-2025-0075,Deck or Porch,2025-06-27,2025-07-14,Issued,Insp 1
+BLD-2025-0076,"Re-Roof, Residential",2025-06-30,2025-07-10,Issued,Insp 1
+BLD-2025-0077,New Single Family,2025-07-02,2025-07-23,Issued,Insp 1
+BLD-2025-0078,"Re-Roof, Residential",2025-07-04,2025-07-08,Issued,Insp 1
+BLD-2025-0078,"Re-Roof, Residential",2025-07-04,2025-07-08,Issued,Insp 2
+BLD-2025-0079,Kitchen/Bath Remodel,2025-07-07,2025-08-01,Issued,Insp 1
+BLD-2025-0080,New Single Family,2025-07-09,,In Review,Insp 1
+BLD-2025-0080,New Single Family,2025-07-09,,In Review,Insp 2
+BLD-2025-0081,Fence,2025-07-11,2025-07-15,Issued,Insp 1
+BLD-2025-0081,Fence,2025-07-11,2025-07-15,Issued,Insp 2
+BLD-2025-0081,Fence,2025-07-11,2025-07-15,Issued,Insp 3
+BLD-2025-0082,Fence,2025-07-14,2025-07-28,Issued,Insp 1
+BLD-2025-0082,Fence,2025-07-14,2025-07-28,Issued,Insp 2
+BLD-2025-0082,Fence,2025-07-14,2025-07-28,Issued,Insp 3
+BLD-2025-0083,Water Heater,2025-07-16,2025-07-17,Issued,Insp 1
+BLD-2025-0083,Water Heater,2025-07-16,2025-07-17,Issued,Insp 2
+BLD-2025-0083,Water Heater,2025-07-16,2025-07-17,Issued,Insp 3
+BLD-2025-0084,"Re-Roof, Residential",2025-07-18,2025-07-25,Issued,Insp 1
+BLD-2025-0085,"Re-Roof, Residential",2025-07-21,2025-07-23,Issued,Insp 1
+BLD-2025-0086,Water Heater,2025-07-23,2025-07-23,Issued,Insp 1
+BLD-2025-0086,Water Heater,2025-07-23,2025-07-23,Issued,Insp 2
+BLD-2025-0087,Solar PV,2025-07-25,2025-08-11,Issued,Insp 1
+BLD-2025-0087,Solar PV,2025-07-25,2025-08-11,Issued,Insp 2
+BLD-2025-0088,New Single Family,2025-07-28,2025-09-01,Issued,Insp 1
+BLD-2025-0088,New Single Family,2025-07-28,2025-09-01,Issued,Insp 2
+BLD-2025-0088,New Single Family,2025-07-28,2025-09-01,Issued,Insp 3
+BLD-2025-0089,Deck or Porch,2025-07-30,2025-09-04,Issued,Insp 1
+BLD-2025-0089,Deck or Porch,2025-07-30,2025-09-04,Issued,Insp 2
+BLD-2025-0090,Kitchen/Bath Remodel,2025-08-01,2025-08-11,Issued,Insp 1
+BLD-2025-0090,Kitchen/Bath Remodel,2025-08-01,2025-08-11,Issued,Insp 2
+BLD-2025-0091,Fence,2025-08-04,2025-08-11,Issued,Insp 1
+BLD-2025-0092,"Re-Roof, Residential",2025-08-06,2025-08-11,Issued,Insp 1
+BLD-2025-0092,"Re-Roof, Residential",2025-08-06,2025-08-11,Issued,Insp 2
+BLD-2025-0093,New Single Family,2025-08-08,2025-10-13,Issued,Insp 1
+BLD-2025-0094,Water Heater,2025-08-11,2025-08-11,Issued,Insp 1
+BLD-2025-0095,New Single Family,2025-08-13,2025-10-29,Issued,Insp 1
+BLD-2025-0096,New Single Family,2025-08-15,2026-04-29,Issued,Insp 1
+BLD-2025-0096,New Single Family,2025-08-15,2026-04-29,Issued,Insp 2
+BLD-2025-0096,New Single Family,2025-08-15,2026-04-29,Issued,Insp 3
+BLD-2025-0097,Solar PV,2025-08-18,2025-09-22,Issued,Insp 1
+BLD-2025-0097,Solar PV,2025-08-18,2025-09-22,Issued,Insp 2
+BLD-2025-0098,"Re-Roof, Residential",2025-08-20,2025-08-28,Issued,Insp 1
+BLD-2025-0099,Solar PV,2025-08-22,2025-10-20,Issued,Insp 1
+BLD-2025-0100,Kitchen/Bath Remodel,2025-08-25,,In Review,Insp 1
+BLD-2025-0101,"Re-Roof, Residential",2025-08-27,2025-09-02,Issued,Insp 1
+BLD-2025-0101,"Re-Roof, Residential",2025-08-27,2025-09-02,Issued,Insp 2
+BLD-2025-0102,Fence,2025-08-29,2025-09-04,Issued,Insp 1
+BLD-2025-0103,Kitchen/Bath Remodel,2025-09-01,,In Review,Insp 1
+BLD-2025-0103,Kitchen/Bath Remodel,2025-09-01,,In Review,Insp 2
+BLD-2025-0103,Kitchen/Bath Remodel,2025-09-01,,In Review,Insp 3
+BLD-2025-0104,"Re-Roof, Residential",2025-09-03,2025-09-15,Issued,Insp 1
+BLD-2025-0105,Water Heater,2025-09-05,2025-09-05,Issued,Insp 1
+BLD-2025-0106,Fence,2025-09-08,2025-09-15,Issued,Insp 1
+BLD-2025-0107,Water Heater,2025-09-10,2025-09-10,Issued,Insp 1
+BLD-2025-0107,Water Heater,2025-09-10,2025-09-10,Issued,Insp 2
+BLD-2025-0107,Water Heater,2025-09-10,2025-09-10,Issued,Insp 3
+BLD-2025-0108,Deck or Porch,2025-09-12,2025-10-10,Issued,Insp 1
+BLD-2025-0109,"Re-Roof, Residential",2025-09-15,2025-09-17,Issued,Insp 1
+BLD-2025-0109,"Re-Roof, Residential",2025-09-15,2025-09-17,Issued,Insp 2
+BLD-2025-0109,"Re-Roof, Residential",2025-09-15,2025-09-17,Issued,Insp 3
+BLD-2025-0110,Water Heater,2025-09-17,2025-09-19,Issued,Insp 1
+BLD-2025-0110,Water Heater,2025-09-17,2025-09-19,Issued,Insp 2
+BLD-2025-0111,Deck or Porch,2025-09-19,2025-10-27,Issued,Insp 1
+BLD-2025-0112,Solar PV,2025-09-22,2025-10-13,Issued,Insp 1
+BLD-2025-0112,Solar PV,2025-09-22,2025-10-13,Issued,Insp 2
+BLD-2025-0113,Fence,2025-09-24,2025-09-29,Issued,Insp 1
+BLD-2025-0113,Fence,2025-09-24,2025-09-29,Issued,Insp 2
+BLD-2025-0114,Deck or Porch,2025-09-26,2025-10-13,Issued,Insp 1
+BLD-2025-0114,Deck or Porch,2025-09-26,2025-10-13,Issued,Insp 2
+BLD-2025-0115,"Re-Roof, Residential",2025-09-29,2025-10-06,Issued,Insp 1
+BLD-2025-0115,"Re-Roof, Residential",2025-09-29,2025-10-06,Issued,Insp 2
+BLD-2025-0116,Kitchen/Bath Remodel,2025-10-01,2025-12-01,Issued,Insp 1
+BLD-2025-0117,New Single Family,2025-10-03,2026-01-02,Issued,Insp 1
+BLD-2025-0117,New Single Family,2025-10-03,2026-01-02,Issued,Insp 2
+BLD-2025-0118,Solar PV,2025-10-06,2025-10-16,Issued,Insp 1
+BLD-2025-0118,Solar PV,2025-10-06,2025-10-16,Issued,Insp 2
+BLD-2025-0119,Fence,2025-10-08,2025-10-09,Issued,Insp 1
+BLD-2025-0119,Fence,2025-10-08,2025-10-09,Issued,Insp 2
+BLD-2025-0119,Fence,2025-10-08,2025-10-09,Issued,Insp 3
+BLD-2025-0120,Kitchen/Bath Remodel,2025-10-10,2025-10-27,Issued,Insp 1
+BLD-2025-0121,New Single Family,2025-10-13,2025-12-11,Issued,Insp 1
+BLD-2025-0122,Deck or Porch,2025-10-15,2025-11-12,Issued,Insp 1
+BLD-2025-0122,Deck or Porch,2025-10-15,2025-11-12,Issued,Insp 2
+BLD-2025-0122,Deck or Porch,2025-10-15,2025-11-12,Issued,Insp 3
+BLD-2025-0123,Deck or Porch,2025-10-17,2025-10-28,Issued,Insp 1
+BLD-2025-0123,Deck or Porch,2025-10-17,2025-10-28,Issued,Insp 2
+BLD-2025-0124,Deck or Porch,2025-10-20,2025-11-03,Issued,Insp 1
+BLD-2025-0125,Kitchen/Bath Remodel,2025-10-22,2026-01-05,Issued,Insp 1
+BLD-2025-0126,Fence,2025-10-24,2025-10-27,Issued,Insp 1
+BLD-2025-0127,Water Heater,2025-10-27,2025-10-30,Issued,Insp 1
+BLD-2025-0127,Water Heater,2025-10-27,2025-10-30,Issued,Insp 2
+BLD-2025-0127,Water Heater,2025-10-27,2025-10-30,Issued,Insp 3
+BLD-2025-0128,New Single Family,2025-10-29,2026-03-12,Issued,Insp 1
+BLD-2025-0129,"Re-Roof, Residential",2025-10-31,2025-11-10,Issued,Insp 1
+BLD-2025-0130,Solar PV,2025-11-03,2025-11-13,Issued,Insp 1
+BLD-2025-0131,Fence,2025-11-05,2025-11-26,Issued,Insp 1
+BLD-2025-0131,Fence,2025-11-05,2025-11-26,Issued,Insp 2
+BLD-2025-0132,"Re-Roof, Residential",2025-11-07,2025-11-17,Issued,Insp 1
+BLD-2025-0132,"Re-Roof, Residential",2025-11-07,2025-11-17,Issued,Insp 2
+BLD-2025-0133,Deck or Porch,2025-11-10,2025-11-20,Issued,Insp 1
+BLD-2025-0133,Deck or Porch,2025-11-10,2025-11-20,Issued,Insp 2
+BLD-2025-0134,Water Heater,2025-11-12,2025-11-12,Issued,Insp 1
+BLD-2025-0135,Deck or Porch,2025-11-14,2025-11-24,Issued,Insp 1
+BLD-2025-0136,Water Heater,2025-11-17,2025-11-17,Issued,Insp 1
+BLD-2025-0137,Deck or Porch,2025-11-19,2025-12-15,Issued,Insp 1
+BLD-2025-0138,Fence,2025-11-21,2025-12-08,Issued,Insp 1
+BLD-2025-0138,Fence,2025-11-21,2025-12-08,Issued,Insp 2
+BLD-2025-0138,Fence,2025-11-21,2025-12-08,Issued,Insp 3
+BLD-2025-0139,Deck or Porch,2025-11-24,2025-12-15,Issued,Insp 1
+BLD-2025-0139,Deck or Porch,2025-11-24,2025-12-15,Issued,Insp 2
+BLD-2025-0139,Deck or Porch,2025-11-24,2025-12-15,Issued,Insp 3
+BLD-2025-0140,Solar PV,2025-11-26,2025-12-15,Issued,Insp 1
+BLD-2025-0141,Water Heater,2025-11-28,2025-11-28,Issued,Insp 1
+BLD-2025-0141,Water Heater,2025-11-28,2025-11-28,Issued,Insp 2
+BLD-2025-0141,Water Heater,2025-11-28,2025-11-28,Issued,Insp 3
+BLD-2025-0142,Deck or Porch,2025-12-01,2025-12-25,Issued,Insp 1
+BLD-2025-0142,Deck or Porch,2025-12-01,2025-12-25,Issued,Insp 2
+BLD-2025-0142,Deck or Porch,2025-12-01,2025-12-25,Issued,Insp 3
+BLD-2025-0143,Solar PV,2025-12-03,2025-12-15,Issued,Insp 1
+BLD-2025-0144,New Single Family,2025-12-05,2026-02-02,Issued,Insp 1
+BLD-2025-0145,Water Heater,2025-12-08,2025-12-08,Issued,Insp 1
+BLD-2025-0146,Deck or Porch,2025-12-10,2026-01-05,Issued,Insp 1
+BLD-2025-0146,Deck or Porch,2025-12-10,2026-01-05,Issued,Insp 2
+BLD-2025-0146,Deck or Porch,2025-12-10,2026-01-05,Issued,Insp 3
+BLD-2025-0147,Kitchen/Bath Remodel,2025-12-12,2026-01-16,Issued,Insp 1
+BLD-2025-0148,"Re-Roof, Residential",2025-12-15,2025-12-18,Issued,Insp 1
+BLD-2025-0148,"Re-Roof, Residential",2025-12-15,2025-12-18,Issued,Insp 2
+BLD-2025-0149,New Single Family,2025-12-17,2026-01-13,Issued,Insp 1
+BLD-2025-0150,Fence,2025-12-19,2026-01-01,Issued,Insp 1
+BLD-2025-0150,Fence,2025-12-19,2026-01-01,Issued,Insp 2
+BLD-2025-0151,"Re-Roof, Residential",2025-12-22,2025-12-31,Issued,Insp 1
+BLD-2025-0152,New Single Family,2025-12-24,2026-03-16,Issued,Insp 1
+BLD-2025-0152,New Single Family,2025-12-24,2026-03-16,Issued,Insp 2
+BLD-2025-0153,Solar PV,2025-12-26,2026-05-05,Issued,Insp 1
+BLD-2025-0153,Solar PV,2025-12-26,2026-05-05,Issued,Insp 2
+BLD-2025-0154,Deck or Porch,2025-12-29,2026-01-05,Issued,Insp 1
+BLD-2025-0154,Deck or Porch,2025-12-29,2026-01-05,Issued,Insp 2
+BLD-2025-0154,Deck or Porch,2025-12-29,2026-01-05,Issued,Insp 3
+BLD-2025-0155,Solar PV,2025-12-31,,In Review,Insp 1
+BLD-2025-0155,Solar PV,2025-12-31,,In Review,Insp 2
+BLD-2025-0155,Solar PV,2025-12-31,,In Review,Insp 3
+BLD-2026-0156,Deck or Porch,2026-01-02,2026-01-21,Issued,Insp 1
+BLD-2026-0156,Deck or Porch,2026-01-02,2026-01-21,Issued,Insp 2
+BLD-2026-0156,Deck or Porch,2026-01-02,2026-01-21,Issued,Insp 3
+BLD-2026-0157,Solar PV,2026-01-05,2026-01-14,Issued,Insp 1
+BLD-2026-0157,Solar PV,2026-01-05,2026-01-14,Issued,Insp 2
+BLD-2026-0158,Deck or Porch,2026-01-07,2026-01-14,Issued,Insp 1
+BLD-2026-0159,New Single Family,2026-01-09,2026-02-03,Issued,Insp 1
+BLD-2026-0160,Deck or Porch,2026-01-12,2026-01-19,Issued,Insp 1
+BLD-2026-0160,Deck or Porch,2026-01-12,2026-01-19,Issued,Insp 2
+BLD-2026-0161,Deck or Porch,2026-01-14,,In Review,Insp 1
+BLD-2026-0161,Deck or Porch,2026-01-14,,In Review,Insp 2
+BLD-2026-0161,Deck or Porch,2026-01-14,,In Review,Insp 3
+BLD-2026-0162,Solar PV,2026-01-16,2026-03-02,Issued,Insp 1
+BLD-2026-0163,Deck or Porch,2026-01-19,2026-02-02,Issued,Insp 1
+BLD-2026-0164,Fence,2026-01-21,2026-02-09,Issued,Insp 1
+BLD-2026-0165,Deck or Porch,2026-01-23,2026-03-26,Issued,Insp 1
+BLD-2026-0165,Deck or Porch,2026-01-23,2026-03-26,Issued,Insp 2
+BLD-2026-0166,Fence,2026-01-26,2026-02-02,Issued,Insp 1
+BLD-2026-0167,"Re-Roof, Residential",2026-01-28,,In Review,Insp 1
+BLD-2026-0168,Kitchen/Bath Remodel,2026-01-30,2026-02-19,Issued,Insp 1
+BLD-2026-0169,"Re-Roof, Residential",2026-02-02,2026-02-06,Issued,Insp 1
+BLD-2026-0170,Water Heater,2026-02-04,2026-02-05,Issued,Insp 1
+BLD-2026-0171,Solar PV,2026-02-06,2026-02-23,Issued,Insp 1
+BLD-2026-0171,Solar PV,2026-02-06,2026-02-23,Issued,Insp 2
+BLD-2026-0172,Kitchen/Bath Remodel,2026-02-09,2026-04-08,Issued,Insp 1
+BLD-2026-0172,Kitchen/Bath Remodel,2026-02-09,2026-04-08,Issued,Insp 2
+BLD-2026-0173,Deck or Porch,2026-02-11,2026-02-23,Issued,Insp 1
+BLD-2026-0173,Deck or Porch,2026-02-11,2026-02-23,Issued,Insp 2
+BLD-2026-0174,Deck or Porch,2026-02-13,2026-03-10,Issued,Insp 1
+BLD-2026-0174,Deck or Porch,2026-02-13,2026-03-10,Issued,Insp 2
+BLD-2026-0175,"Re-Roof, Residential",2026-02-16,2026-02-17,Issued,Insp 1
+BLD-2026-0175,"Re-Roof, Residential",2026-02-16,2026-02-17,Issued,Insp 2
+BLD-2026-0176,Solar PV,2026-02-18,2026-03-09,Issued,Insp 1
+BLD-2026-0176,Solar PV,2026-02-18,2026-03-09,Issued,Insp 2
+BLD-2026-0177,Deck or Porch,2026-02-20,,In Review,Insp 1
+BLD-2026-0178,Fence,2026-02-23,2026-03-02,Issued,Insp 1
+BLD-2026-0178,Fence,2026-02-23,2026-03-02,Issued,Insp 2
+BLD-2026-0178,Fence,2026-02-23,2026-03-02,Issued,Insp 3
+BLD-2026-0179,New Single Family,2026-02-25,,In Review,Insp 1
+BLD-2026-0180,New Single Family,2026-02-27,2026-04-07,Issued,Insp 1
+BLD-2026-0181,Solar PV,2026-03-02,2026-03-23,Issued,Insp 1
+BLD-2026-0182,Kitchen/Bath Remodel,2026-03-04,2026-07-10,Issued,Insp 1
+BLD-2026-0182,Kitchen/Bath Remodel,2026-03-04,2026-07-10,Issued,Insp 2
+BLD-2026-0182,Kitchen/Bath Remodel,2026-03-04,2026-07-10,Issued,Insp 3
+BLD-2026-0183,"Re-Roof, Residential",2026-03-06,2026-03-09,Issued,Insp 1
+BLD-2026-0183,"Re-Roof, Residential",2026-03-06,2026-03-09,Issued,Insp 2
+BLD-2026-0184,Deck or Porch,2026-03-09,2026-03-17,Issued,Insp 1
+BLD-2026-0185,Water Heater,2026-03-11,2026-03-11,Issued,Insp 1
+BLD-2026-0185,Water Heater,2026-03-11,2026-03-11,Issued,Insp 2
+BLD-2026-0185,Water Heater,2026-03-11,2026-03-11,Issued,Insp 3
+BLD-2026-0186,Fence,2026-03-13,2026-03-17,Issued,Insp 1
+BLD-2026-0187,Deck or Porch,2026-03-16,2026-03-23,Issued,Insp 1
+BLD-2026-0187,Deck or Porch,2026-03-16,2026-03-23,Issued,Insp 2
+BLD-2026-0188,New Single Family,2026-03-18,2026-04-13,Issued,Insp 1
+BLD-2026-0189,Fence,2026-03-20,2026-03-25,Issued,Insp 1
+BLD-2026-0190,"Re-Roof, Residential",2026-03-23,2026-04-01,Issued,Insp 1
+BLD-2026-0191,Deck or Porch,2026-03-25,2026-05-11,Issued,Insp 1
+BLD-2026-0191,Deck or Porch,2026-03-25,2026-05-11,Issued,Insp 2
+BLD-2026-0191,Deck or Porch,2026-03-25,2026-05-11,Issued,Insp 3
+BLD-2026-0192,Kitchen/Bath Remodel,2026-03-27,2026-04-30,Issued,Insp 1
+BLD-2026-0192,Kitchen/Bath Remodel,2026-03-27,2026-04-30,Issued,Insp 2
+BLD-2026-0192,Kitchen/Bath Remodel,2026-03-27,2026-04-30,Issued,Insp 3
+BLD-2026-0193,Water Heater,2026-03-30,2026-03-30,Issued,Insp 1
+BLD-2026-0193,Water Heater,2026-03-30,2026-03-30,Issued,Insp 2
+BLD-2026-0194,Solar PV,2026-04-01,2026-05-11,Issued,Insp 1
+BLD-2026-0194,Solar PV,2026-04-01,2026-05-11,Issued,Insp 2
+BLD-2026-0195,"Re-Roof, Residential",2026-04-03,2026-04-13,Issued,Insp 1
+BLD-2026-0195,"Re-Roof, Residential",2026-04-03,2026-04-13,Issued,Insp 2
+BLD-2026-0195,"Re-Roof, Residential",2026-04-03,2026-04-13,Issued,Insp 3
+BLD-2026-0196,New Single Family,2026-04-06,2026-06-01,Issued,Insp 1
+BLD-2026-0197,Water Heater,2026-04-08,2026-04-08,Issued,Insp 1
+BLD-2026-0197,Water Heater,2026-04-08,2026-04-08,Issued,Insp 2
+BLD-2026-0197,Water Heater,2026-04-08,2026-04-08,Issued,Insp 3
+BLD-2026-0198,New Single Family,2026-04-10,2026-09-01,Issued,Insp 1
+BLD-2026-0198,New Single Family,2026-04-10,2026-09-01,Issued,Insp 2
+BLD-2026-0199,Solar PV,2026-04-13,2026-05-06,Issued,Insp 1
+BLD-2026-0200,New Single Family,2026-04-15,2026-06-11,Issued,Insp 1
+BLD-2026-0200,New Single Family,2026-04-15,2026-06-11,Issued,Insp 2
+BLD-2026-0200,New Single Family,2026-04-15,2026-06-11,Issued,Insp 3
+BLD-2026-0201,New Single Family,2026-04-17,2026-08-11,Issued,Insp 1
+BLD-2026-0201,New Single Family,2026-04-17,2026-08-11,Issued,Insp 2
+BLD-2026-0202,Deck or Porch,2026-04-20,2026-05-18,Issued,Insp 1
+BLD-2026-0203,Kitchen/Bath Remodel,2026-04-22,2026-05-18,Issued,Insp 1
+BLD-2026-0203,Kitchen/Bath Remodel,2026-04-22,2026-05-18,Issued,Insp 2
+BLD-2026-0203,Kitchen/Bath Remodel,2026-04-22,2026-05-18,Issued,Insp 3
+BLD-2026-0204,Water Heater,2026-04-24,2026-04-24,Issued,Insp 1
+BLD-2026-0204,Water Heater,2026-04-24,2026-04-24,Issued,Insp 2
+BLD-2026-0205,"Re-Roof, Residential",2026-04-27,2026-04-29,Issued,Insp 1
+BLD-2026-0206,Kitchen/Bath Remodel,2026-04-29,2026-06-04,Issued,Insp 1
+BLD-2026-0206,Kitchen/Bath Remodel,2026-04-29,2026-06-04,Issued,Insp 2
+BLD-2026-0206,Kitchen/Bath Remodel,2026-04-29,2026-06-04,Issued,Insp 3
+BLD-2026-0207,Kitchen/Bath Remodel,2026-05-01,,In Review,Insp 1
+BLD-2026-0208,Fence,2026-05-04,2026-05-11,Issued,Insp 1
+BLD-2026-0209,Kitchen/Bath Remodel,2026-05-06,2026-05-25,Issued,Insp 1
+BLD-2026-0210,Water Heater,2026-05-08,,In Review,Insp 1
+BLD-2026-0211,Solar PV,2026-05-11,2026-06-11,Issued,Insp 1
+BLD-2026-0212,Water Heater,2026-05-13,2026-05-15,Issued,Insp 1
+BLD-2026-0212,Water Heater,2026-05-13,2026-05-15,Issued,Insp 2
+BLD-2026-0212,Water Heater,2026-05-13,2026-05-15,Issued,Insp 3
+BLD-2026-0213,Deck or Porch,2026-05-15,2026-07-09,Issued,Insp 1
+BLD-2026-0214,Water Heater,2026-05-18,2026-05-18,Issued,Insp 1
+BLD-2026-0215,Water Heater,2026-05-20,2026-05-20,Issued,Insp 1
+BLD-2026-0216,Fence,2026-05-22,,In Review,Insp 1
+BLD-2026-0216,Fence,2026-05-22,,In Review,Insp 2
+BLD-2026-0217,Fence,2026-05-25,2026-06-03,Issued,Insp 1
+BLD-2026-0217,Fence,2026-05-25,2026-06-03,Issued,Insp 2
+BLD-2026-0217,Fence,2026-05-25,2026-06-03,Issued,Insp 3
+BLD-2026-0218,Fence,2026-05-27,2026-06-02,Issued,Insp 1
+BLD-2026-0218,Fence,2026-05-27,2026-06-02,Issued,Insp 2
+BLD-2026-0218,Fence,2026-05-27,2026-06-02,Issued,Insp 3
+BLD-2026-0219,New Single Family,2026-05-29,2026-09-11,Issued,Insp 1
+BLD-2026-0220,Water Heater,2026-06-01,2026-06-01,Issued,Insp 1
+BLD-2026-0221,Water Heater,2026-06-03,2026-06-08,Issued,Insp 1
+BLD-2026-0221,Water Heater,2026-06-03,2026-06-08,Issued,Insp 2
+BLD-2026-0222,Fence,2026-06-05,2026-06-08,Issued,Insp 1
+BLD-2026-0223,Water Heater,2026-06-08,2026-06-08,Issued,Insp 1
+BLD-2026-0224,Deck or Porch,2026-06-10,2026-07-27,Issued,Insp 1
+BLD-2026-0224,Deck or Porch,2026-06-10,2026-07-27,Issued,Insp 2
+BLD-2026-0224,Deck or Porch,2026-06-10,2026-07-27,Issued,Insp 3
+BLD-2026-0225,"Re-Roof, Residential",2026-06-12,2026-06-18,Issued,Insp 1
+BLD-2026-0226,Water Heater,2026-06-15,2026-06-16,Issued,Insp 1
+BLD-2026-0227,Fence,2026-06-17,2026-07-08,Issued,Insp 1
+BLD-2026-0228,New Single Family,2026-06-19,2026-07-27,Issued,Insp 1
+BLD-2026-0229,Deck or Porch,2026-06-22,2026-07-02,Issued,Insp 1
+BLD-2026-0230,Kitchen/Bath Remodel,2026-06-24,2026-07-21,Issued,Insp 1
+BLD-2026-0231,"Re-Roof, Residential",2026-06-26,2026-06-29,Issued,Insp 1
+BLD-2026-0231,"Re-Roof, Residential",2026-06-26,2026-06-29,Issued,Insp 2
+BLD-2026-0232,Solar PV,2026-06-29,2026-07-08,Issued,Insp 1
+BLD-2026-0232,Solar PV,2026-06-29,2026-07-08,Issued,Insp 2
+BLD-2026-0233,Fence,2026-07-01,2026-07-06,Issued,Insp 1
+BLD-2026-0234,Solar PV,2026-07-03,2026-07-09,Issued,Insp 1
+BLD-2026-0235,Kitchen/Bath Remodel,2026-07-06,2026-08-06,Issued,Insp 1
+BLD-2026-0235,Kitchen/Bath Remodel,2026-07-06,2026-08-06,Issued,Insp 2
+BLD-2026-0236,Deck or Porch,2026-07-08,2026-07-13,Issued,Insp 1
+BLD-2026-0236,Deck or Porch,2026-07-08,2026-07-13,Issued,Insp 2
+BLD-2026-0236,Deck or Porch,2026-07-08,2026-07-13,Issued,Insp 3
+BLD-2026-0237,Fence,2026-07-10,2026-07-14,Issued,Insp 1
+BLD-2026-0238,Fence,2026-07-13,2026-07-17,Issued,Insp 1
+BLD-2026-0238,Fence,2026-07-13,2026-07-17,Issued,Insp 2
+BLD-2026-0238,Fence,2026-07-13,2026-07-17,Issued,Insp 3
+BLD-2026-0239,Fence,2026-07-15,2026-07-20,Issued,Insp 1
+BLD-2026-0240,Water Heater,2026-07-17,2026-07-17,Issued,Insp 1
+BLD-2026-0241,"Re-Roof, Residential",2026-07-20,2026-07-23,Issued,Insp 1
+BLD-2026-0241,"Re-Roof, Residential",2026-07-20,2026-07-23,Issued,Insp 2
+BLD-2026-0241,"Re-Roof, Residential",2026-07-20,2026-07-23,Issued,Insp 3
+BLD-2026-0242,Deck or Porch,2026-07-22,2026-09-02,Issued,Insp 1
+BLD-2026-0242,Deck or Porch,2026-07-22,2026-09-02,Issued,Insp 2
+BLD-2026-0242,Deck or Porch,2026-07-22,2026-09-02,Issued,Insp 3
+BLD-2026-0243,Deck or Porch,2026-07-24,2026-08-04,Issued,Insp 1
+BLD-2026-0244,Deck or Porch,2026-07-27,2026-08-18,Issued,Insp 1
+BLD-2026-0244,Deck or Porch,2026-07-27,2026-08-18,Issued,Insp 2
+BLD-2026-0245,Fence,2026-07-29,2026-08-31,Issued,Insp 1
+BLD-2026-0246,New Single Family,2026-07-31,,In Review,Insp 1
+BLD-2026-0246,New Single Family,2026-07-31,,In Review,Insp 2
+BLD-2026-0246,New Single Family,2026-07-31,,In Review,Insp 3
+BLD-2026-0247,Water Heater,2026-08-03,2026-08-03,Issued,Insp 1
+BLD-2026-0247,Water Heater,2026-08-03,2026-08-03,Issued,Insp 2
+BLD-2026-0248,Fence,2026-08-05,2026-08-14,Issued,Insp 1
+BLD-2026-0249,Solar PV,2026-08-07,2026-08-14,Issued,Insp 1
+BLD-2026-0250,"Re-Roof, Residential",2026-08-10,2026-08-12,Issued,Insp 1
+BLD-2026-0250,"Re-Roof, Residential",2026-08-10,2026-08-12,Issued,Insp 2
+BLD-2026-0250,"Re-Roof, Residential",2026-08-10,2026-08-12,Issued,Insp 3
+BLD-2026-0251,Deck or Porch,2026-08-12,2026-09-01,Issued,Insp 1
+BLD-2026-0252,"Re-Roof, Residential",2026-08-14,2026-08-18,Issued,Insp 1
+BLD-2026-0253,New Single Family,2026-08-17,2026-11-18,Issued,Insp 1
+BLD-2026-0253,New Single Family,2026-08-17,2026-11-18,Issued,Insp 2
+BLD-2026-0254,Fence,2026-08-19,2026-08-26,Issued,Insp 1
+BLD-2026-0254,Fence,2026-08-19,2026-08-26,Issued,Insp 2
+BLD-2026-0255,Fence,2026-08-21,2026-08-31,Issued,Insp 1
+BLD-2026-0256,Kitchen/Bath Remodel,2026-08-24,2026-09-14,Issued,Insp 1
+BLD-2026-0257,New Single Family,2026-08-26,2026-11-16,Issued,Insp 1
+BLD-2026-0258,Deck or Porch,2026-08-28,2026-10-21,Issued,Insp 1
+BLD-2026-0258,Deck or Porch,2026-08-28,2026-10-21,Issued,Insp 2
+BLD-2026-0259,Water Heater,2026-08-31,2026-08-31,Issued,Insp 1
+BLD-2026-0260,Kitchen/Bath Remodel,2026-09-02,2026-09-21,Issued,Insp 1
+BLD-2026-0261,"Re-Roof, Residential",2026-09-04,2026-09-07,Issued,Insp 1
+BLD-2026-0262,"Re-Roof, Residential",2026-09-07,2026-09-23,Issued,Insp 1
+BLD-2026-0262,"Re-Roof, Residential",2026-09-07,2026-09-23,Issued,Insp 2
+BLD-2026-0263,New Single Family,2026-09-09,2026-11-23,Issued,Insp 1
+BLD-2026-0263,New Single Family,2026-09-09,2026-11-23,Issued,Insp 2
+BLD-2026-0264,Deck or Porch,2026-09-11,2026-09-21,Issued,Insp 1
+BLD-2026-0264,Deck or Porch,2026-09-11,2026-09-21,Issued,Insp 2
+BLD-2026-0265,Deck or Porch,2026-09-14,2026-09-29,Issued,Insp 1
+BLD-2026-0266,Kitchen/Bath Remodel,2026-09-16,2026-10-05,Issued,Insp 1
+BLD-2026-0266,Kitchen/Bath Remodel,2026-09-16,2026-10-05,Issued,Insp 2
+BLD-2026-0266,Kitchen/Bath Remodel,2026-09-16,2026-10-05,Issued,Insp 3
+BLD-2026-0267,Deck or Porch,2026-09-18,2026-11-16,Issued,Insp 1
+BLD-2026-0268,Water Heater,2026-09-21,2026-09-21,Issued,Insp 1
+BLD-2026-0269,"Re-Roof, Residential",2026-09-23,2026-10-05,Issued,Insp 1
+BLD-2026-0270,New Single Family,2026-09-25,2026-10-19,Issued,Insp 1
+BLD-2026-0270,New Single Family,2026-09-25,2026-10-19,Issued,Insp 2
+BLD-2026-0270,New Single Family,2026-09-25,2026-10-19,Issued,Insp 3
+BLD-2026-0271,Water Heater,2026-09-28,2026-09-29,Issued,Insp 1
+BLD-2026-0272,New Single Family,2026-09-30,2026-11-16,Issued,Insp 1
+BLD-2026-0273,Solar PV,2026-10-02,2026-11-17,Issued,Insp 1
+BLD-2026-0273,Solar PV,2026-10-02,2026-11-17,Issued,Insp 2
+BLD-2026-0273,Solar PV,2026-10-02,2026-11-17,Issued,Insp 3
+BLD-2026-0274,Kitchen/Bath Remodel,2026-10-05,2026-12-14,Issued,Insp 1
+BLD-2026-0275,Water Heater,2026-10-07,2026-10-07,Issued,Insp 1
+BLD-2026-0276,Deck or Porch,2026-10-09,2026-10-19,Issued,Insp 1
+BLD-2026-0276,Deck or Porch,2026-10-09,2026-10-19,Issued,Insp 2
+BLD-2026-0276,Deck or Porch,2026-10-09,2026-10-19,Issued,Insp 3
+BLD-2026-0277,Fence,2026-10-12,2026-10-15,Issued,Insp 1
+BLD-2026-0278,New Single Family,2026-10-14,,In Review,Insp 1
+BLD-2026-0278,New Single Family,2026-10-14,,In Review,Insp 2
+BLD-2026-0279,Kitchen/Bath Remodel,2026-10-16,2026-11-30,Issued,Insp 1
+BLD-2026-0279,Kitchen/Bath Remodel,2026-10-16,2026-11-30,Issued,Insp 2
+BLD-2026-0280,Solar PV,2026-10-19,2026-11-30,Issued,Insp 1
+BLD-2026-0281,"Re-Roof, Residential",2026-10-21,2026-10-29,Issued,Insp 1
+BLD-2026-0281,"Re-Roof, Residential",2026-10-21,2026-10-29,Issued,Insp 2
+BLD-2026-0282,New Single Family,2026-10-23,,In Review,Insp 1
+BLD-2026-0283,Deck or Porch,2026-10-26,2026-12-14,Issued,Insp 1
+BLD-2026-0284,Kitchen/Bath Remodel,2026-10-28,,In Review,Insp 1
+BLD-2026-0284,Kitchen/Bath Remodel,2026-10-28,,In Review,Insp 2
+BLD-2026-0285,Fence,2026-10-30,2026-11-10,Issued,Insp 1
+BLD-2026-0285,Fence,2026-10-30,2026-11-10,Issued,Insp 2
+BLD-2026-0286,"Re-Roof, Residential",2026-11-02,2026-11-03,Issued,Insp 1
+BLD-2026-0286,"Re-Roof, Residential",2026-11-02,2026-11-03,Issued,Insp 2
+BLD-2026-0286,"Re-Roof, Residential",2026-11-02,2026-11-03,Issued,Insp 3
+BLD-2026-0287,Water Heater,2026-11-04,2026-11-04,Issued,Insp 1
+BLD-2026-0288,Fence,2026-11-06,2026-11-23,Issued,Insp 1
+BLD-2026-0289,Kitchen/Bath Remodel,2026-11-09,2026-12-10,Issued,Insp 1
+BLD-2026-0290,New Single Family,2026-11-11,,In Review,Insp 1
+BLD-2026-0291,New Single Family,2026-11-13,,In Review,Insp 1
+BLD-2026-0292,Water Heater,2026-11-16,2026-11-16,Issued,Insp 1
+BLD-2026-0293,Kitchen/Bath Remodel,2026-11-18,2026-12-02,Issued,Insp 1
+BLD-2026-0294,New Single Family,2026-11-20,,In Review,Insp 1
+BLD-2026-0294,New Single Family,2026-11-20,,In Review,Insp 2
+BLD-2026-0294,New Single Family,2026-11-20,,In Review,Insp 3
+BLD-2026-0295,Deck or Porch,2026-11-23,2026-11-30,Issued,Insp 1
+BLD-2026-0296,Water Heater,2026-11-25,2026-11-25,Issued,Insp 1
+BLD-2026-0297,Deck or Porch,2026-11-27,2026-12-04,Issued,Insp 1
+BLD-2026-0297,Deck or Porch,2026-11-27,2026-12-04,Issued,Insp 2
+BLD-2026-0298,New Single Family,2026-11-30,,In Review,Insp 1
+BLD-2026-0298,New Single Family,2026-11-30,,In Review,Insp 2
+BLD-2026-0299,Fence,2026-12-02,2026-12-11,Issued,Insp 1
+BLD-2026-0300,Deck or Porch,2026-12-04,,In Review,Insp 1

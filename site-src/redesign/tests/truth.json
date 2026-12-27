@@ -1,0 +1,143 @@
+{
+ "f1.csv": {
+  "issued": 246,
+  "mid": 14.0,
+  "p90": 92,
+  "pct": 66,
+  "open": 20,
+  "late": 17,
+  "oldest": 574,
+  "last": "2026-12-16"
+ },
+ "f2.csv": {
+  "issued": 186,
+  "mid": 14.0,
+  "p90": 63,
+  "pct": 75,
+  "open": 29,
+  "late": 22,
+  "oldest": 645,
+  "last": "2026-12-15"
+ },
+ "f3.xlsx": {
+  "issued": 163,
+  "mid": 14,
+  "p90": 82,
+  "pct": 72,
+  "open": 25,
+  "late": 19,
+  "oldest": 469,
+  "last": "2026-12-14"
+ },
+ "f3b.csv": {
+  "issued": 163,
+  "mid": 14,
+  "p90": 82,
+  "pct": 72,
+  "open": 25,
+  "late": 19,
+  "oldest": 469,
+  "last": "2026-12-14"
+ },
+ "f4.csv": {
+  "issued": 141,
+  "mid": 12,
+  "p90": 62,
+  "pct": 71,
+  "open": 20,
+  "late": 17,
+  "oldest": 523,
+  "last": "2026-12-14"
+ },
+ "f5.csv": {
+  "issued": 0,
+  "mid": null,
+  "p90": null,
+  "pct": null,
+  "open": 60,
+  "late": 50,
+  "oldest": 186,
+  "last": "2026-12-04"
+ },
+ "f6.csv": {
+  "issued": 131,
+  "mid": 14,
+  "p90": 54,
+  "pct": 69,
+  "open": 17,
+  "late": 15,
+  "oldest": 439,
+  "last": "2026-12-14",
+  "missing_issue_but_done": 23
+ },
+ "f7.csv": {
+  "issued": 147,
+  "mid": 13,
+  "p90": 59,
+  "pct": 74,
+  "open": 11,
+  "late": 9,
+  "oldest": 642,
+  "last": "2026-12-16"
+ },
+ "f8.csv": {
+  "issued": 98,
+  "mid": 10.5,
+  "p90": 54,
+  "pct": 82,
+  "open": 122,
+  "late": 103,
+  "oldest": 289,
+  "last": "2026-12-16"
+ },
+ "f9.csv": {
+  "issued": 564,
+  "mid": 12.5,
+  "p90": 72,
+  "pct": 74,
+  "open": 411,
+  "late": 389,
+  "oldest": 710,
+  "last": "2026-12-17"
+ },
+ "f9b.csv": {
+  "issued": 564,
+  "mid": 12.5,
+  "p90": 72,
+  "pct": 74,
+  "open": 411,
+  "late": 389,
+  "oldest": 710,
+  "last": "2026-12-17"
+ },
+ "f10.csv": {
+  "issued": 138,
+  "mid": 14.0,
+  "p90": 88,
+  "pct": 70,
+  "open": 22,
+  "late": 18,
+  "oldest": 661,
+  "last": "2026-12-14"
+ },
+ "f11.csv": {
+  "issued": 174,
+  "mid": 21.0,
+  "p90": 64,
+  "pct": 64,
+  "open": 24,
+  "late": 15,
+  "oldest": 562,
+  "last": "2026-12-16"
+ },
+ "f12.tsv": {
+  "issued": 75,
+  "mid": 11,
+  "p90": 62,
+  "pct": 73,
+  "open": 5,
+  "late": 2,
+  "oldest": 105,
+  "last": "2026-12-14"
+ }
+}

@@ -3,7 +3,7 @@ with tab('permit-report-card') as g:
     T=lambda i:g.inner_text(i)
     g.select_option('#oW','w');print([x for x in T('#rc').split('\n') if 'oldest' in x or 'Middle wait by' in x]);g.click('#bC');g.wait_for_timeout(80);print([x for x in g.clip().split('\n') if 'day' in x][:5])
     g.click('#bP');g.fill('#pT','Permit\tAddress\tApplied\tIssued\n1\t"5 Oak, Elm"\t1/5/2026\t1/9/2026\n2\t6 Oak, Elm\t1/6/2026\t1/19/2026\n3\t7 Oak\t1/7/2026\t');g.click('#bG');print('pasted:',T('#rc h2'),'|',T('#rc .hd p >> nth=0'),'|',g.input_value('#oN'))
-    g.set_input_files('#fI','/tmp/ut2/locked.xlsx');g.wait_for_timeout(500);print('locked:',T('#tkM'),g.is_visible('#gR'));g.is_visible('#gC')
+    g.set_input_files('#fI','/home/claude/redesign/tests/locked.xlsx');g.wait_for_timeout(500);print('locked:',T('#tkM'),g.is_visible('#gR'));g.is_visible('#gC')
 with tab('permit-email-templates') as g:
     T=lambda i:g.inner_text(i)
     for k,v in{'tkN':'Pat','tkK':'fence','tkI':'F-1','tkD':'May 2','tkP':'Elm Falls','tkS':'Kay','tkF':'555-0142'}.items():g.fill('#'+k,v)
