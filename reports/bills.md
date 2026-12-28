@@ -45,5 +45,5 @@ None.
 
 ## Set aside
 
-52 more bills use one of our phrases in their full text but not in the title or summary: New Hampshire 12, Montana 9, Ohio 8, Oklahoma 5, Indiana 4, Utah 4, Washington 3, Michigan 2, Texas 2, Arizona 1, New York 1, Wyoming 1.
+53 more bills use one of our phrases in their full text but not in the title or summary: New Hampshire 12, Montana 9, Ohio 8, Oklahoma 5, Indiana 4, Utah 4, Washington 3, Michigan 2, Texas 2, Wyoming 2, Arizona 1, New York 1.
 
