@@ -85,3 +85,20 @@ A GitHub job checks every link on the live site on Wednesdays and writes `report
 ## State bills
 
 A GitHub job lists state bills on permits and licensing on Sundays and writes `reports/bills.md` on this branch. It needs a free Open States key, saved in GitHub as the secret `OPENSTATES_API_KEY`. Without it the job does nothing, so the file may not exist yet. Check the date at the top. The list is a lead, not proof: read the signed act or the state's own page before using a fact. The job is in `.github/workflows/bills.yml` on `main`.
+
+## Photo openers and company pages (December 28, 2026)
+
+Every page except the games and the "page not found" page opens with a realistic picture. The pictures are drawn in Blender from the homepage film's town, plus an office set inside the brick building.
+
+1. `film/tex.py` draws the paper props. `film/office.py` builds the office. `film/shots.py` places the props and camera for each of the 17 pictures.
+2. `cd film && python3 office.py NAMES 1440 810 36 f` draws them, about 4 minutes each on 2 cores. Use `480 270 12 q` for a quick look.
+3. `python3 pgrade.py NAMES` colors them and writes `g3c-photo-NAME.webp` and `g3c-photo-NAME-depth.webp`. The shot `about` becomes `stamps` and `contact` becomes `letter`.
+4. `redesign/shell.py`: `PH` says which page gets which picture, `PHX` where to look on a computer and on a phone, `TOON` which pages keep the cartoons. Run it to write `header.html`, then save that in all five header parts.
+5. `pages/company.py` writes Services, About, Contact and Schedule a chat. It reads the saved live copies (`files/before-dec-28/live_*.html`, expected in /home/claude).
+6. `redesign/p3d.js` moves the pictures with the depth maps on those four pages. It turns itself off on slow computers, with reduced motion and with data saver. Convert with `node build/plain.mjs p3d.js p3d.min.js`, then run company.py again.
+7. `redesign/share.py` draws the 1200x630 share pictures for those pages.
+
+A new page gets the town picture until its page ID is added to `PH`. New briefs get the book stack by themselves.
+
+Tests: `t_op.py` (every opener), `t_co.py` (scroll photos), `t_fit.py` (words fit), `t_con2.py` (word contrast), `t_pace.py` (smoothness), `t_fall.py` (fallbacks), then `sweep.py` and `axe.py`.
+

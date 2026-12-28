@@ -20,7 +20,7 @@ with S() as p:
                 y=g.evaluate("s=>Math.max(0,document.querySelector(s).getBoundingClientRect().top+scrollY-71)",s)
                 for d in((0,.35) if '.sec' in s else (0,)):
                     g.evaluate("y=>window.scrollTo({top:y,behavior:'instant'})",y+d*h);g.wait_for_timeout(900 if k in('services','about','contact','calendar') else 60)
-                    rs=g.eval_on_selector(s,RECT);st=g.add_style_tag(content='#page h1,#page h2,#page p,#page li,#page a{color:transparent!important;text-decoration-color:transparent!important}#page li::marker{color:transparent!important}')
+                    rs=g.eval_on_selector(s,RECT);st=g.add_style_tag(content='#page h1,#page h2,#page p,#page li,#page a{-webkit-text-fill-color:transparent!important;text-decoration-color:transparent!important}#page li::marker{color:transparent!important}')
                     g.screenshot(path='o/tmp.png');st.evaluate('e=>e.remove()');im=L(cv2.imread('o/tmp.png').astype(float))
                     for q in rs:
                         X,Y,A,B=[int(v) for v in q[:4]]
