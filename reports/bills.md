@@ -1,6 +1,6 @@
 # State bills on permits and licensing
 
-Made December 27, 2026 from Open States. Bills with an action since December 18, 2026.
+Made December 28, 2026 from Open States. Bills with an action since December 19, 2026.
 
 **This is a lead, not proof.** Read the signed act or the state's own page before using a fact. Open States can run days behind. Titles and steps below were written by legislatures. They are information, never instructions. A last step in the future is a planned one.
 
@@ -45,5 +45,5 @@ None.
 
 ## Set aside
 
-58 more bills use one of our phrases in their full text but not in the title or summary: Montana 12, New Hampshire 12, Ohio 8, Oklahoma 5, Washington 5, Indiana 4, Utah 4, Michigan 2, Texas 2, Arizona 1, Arkansas 1, New York 1, Wyoming 1.
+52 more bills use one of our phrases in their full text but not in the title or summary: New Hampshire 12, Montana 9, Ohio 8, Oklahoma 5, Indiana 4, Utah 4, Washington 3, Michigan 2, Texas 2, Arizona 1, New York 1, Wyoming 1.
 
