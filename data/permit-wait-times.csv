@@ -1,0 +1,15 @@
+﻿place,state,middle_wait_days,fastest_quarter_days_or_less,slowest_tenth_more_than_days,permits_counted,note,source
+Kansas City,MO,4,1,30,498,Older data: permits issued May 2024 to May 2025.,https://data.kcmo.org/d/ntw8-aacc
+Baton Rouge,LA,15,9,103,507,City-parish permits for new residential buildings.,https://data.brla.gov/d/7fq7-8j7r
+Mesa,AZ,17,12,168,642,"Permits marked ""new residential.""",https://data.mesaaz.gov/d/dzpk-hxfb
+Austin,TX,49,24,240,2141,"Permits coded ""Single Family Houses.""",https://data.austintexas.gov/d/3syk-w9eu
+Norfolk,VA,49,20,215,285,"Includes two-family homes, because the city groups them.",https://data.norfolk.gov/d/fahm-yuh4
+New Orleans,LA,64,34,256,232,"New construction, single family.",https://data.nola.gov/d/rcm3-fn58
+Cincinnati,OH,64,53,294,145,New building permits under the residential code.,https://data.cincinnati-oh.gov/d/uhjb-xac9
+Montgomery County,MD,69,40,237,351,New single-family houses. Townhouses are left out.,https://data.montgomerycountymd.gov/d/m88u-pqki
+Chicago,IL,69,45,184,244,"New construction permits that say ""single family.""",https://data.cityofchicago.org/d/ydr8-5enu
+Seattle,WA,167,119,382,1212,"Includes duplexes, because the city groups them.",https://data.seattle.gov/d/76t5-zqzr
+Los Angeles,CA,265,138,378,652,"Leaves out 1,002 wildfire rebuilds, which had a middle wait of 118 days.",https://data.lacity.org/d/pi9x-tg5x
+Honolulu,HI,326,155,908,675,Older data: permits issued July 2024 to June 2025.,https://data.honolulu.gov/d/4vab-c87q
+San Francisco,CA,356,192,939,22,"Only 22 permits, so one slow project can move the number.",https://data.sf.gov/d/i98e-djp9
+New York City,NY,448,226,329,26,Only 26 permits. Counted from first filing to first permit.,https://data.cityofnewyork.us/d/w9ak-ipjd
