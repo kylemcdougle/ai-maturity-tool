@@ -6,7 +6,7 @@ The files that build g3c.io pages. The live site is on WordPress.com (site 26000
 
 ```bash
 git clone -b site-files https://github.com/kylemcdougle/ai-maturity-tool /home/claude/ai-maturity-tool
-cp -r /home/claude/ai-maturity-tool/site-src/{build,pages,redesign,kit,map} /home/claude/
+cp -r /home/claude/ai-maturity-tool/site-src/{build,pages,redesign,kit,map,film} /home/claude/
 cd /home/claude/build && npm i
 cd /home/claude/redesign && npm i @fontsource/dela-gothic-one @fontsource-variable/public-sans && npm i --save-exact axe-core@4.14.1
 pip install playwright openpyxl --break-system-packages
@@ -47,9 +47,20 @@ Shared parts: `build/base.js` (number reading, saving, sample warnings, Word and
 
 The menu lives in five saved header parts. Update all five with the same `header.html`: header-53de97adeb14, header, header-04c2472bbedd, header-8ade1eeba289, header-008066f1bc16. Then `footer`.
 
+## The home page and its film
+
+Since December 28, 2026 the home page plays a film as you scroll: an empty lot becomes a finished building, and the last picture is Permit 412 on the door. `redesign/home.py` builds the page, `redesign/film.js` plays the film, `redesign/film.sh` builds both and the test copy. `home_walk.py` and `scene.lines.js` are the old cartoon walk.
+
+- The film is two files on `main`, `media/g3c-film-wide.bin` (6.9 MB, 1280 by 720) and `media/g3c-film-tall.bin` (3.4 MB, 576 by 1024, for phones). Each holds 199 AVIF pictures, rough ones first, so the page can play after about half a megabyte.
+- The still pictures are in `files/film/` and in the media library as g3c-film-NAME.webp. People who ask for less motion or save data, and browsers that cannot play the film, see these instead.
+- To change the film: `pip install bpy OpenEXR brotli --break-system-packages`, make `dela.ttf` and `ps.ttf` from the font packages with fontTools, then `film/still.py 0.5 640 360 12` for a test picture. `film/run.sh` renders everything: about 2.5 hours on two processors. `film.py l 100 87` and `film.py p 100 87` add the last in-between pictures. `build.py l 46` and `build.py p 44` make the two files.
+- Everything in the film was modeled for G3C. No stock pictures, no AI video and no outside logos.
+- Test with `t_film2.py` (scrolling, saving, no film, no JavaScript, less motion) and `t_con.py 390 780` (contrast of the words over the film; keep it at 4.5 or more).
+- A new film needs a new file name, because browsers keep the old one for a while.
+
 ## Rules for the code
 
-- The brand red is `#d9342a` since December 27, 2026. White text on the old `#e23b2e` was too faint (4.28, and 4.5 is the minimum). Some live pages still use the old red for button hover. Take the new red from these files when you rebuild a page. It is not a sign that the live page is newer. The home page has not changed yet.
+- The brand red is `#d9342a` since December 27, 2026. White text on the old `#e23b2e` was too faint (4.28, and 4.5 is the minimum). Some live pages still use the old red for button hover. Take the new red from these files when you rebuild a page. It is not a sign that the live page is newer.
 - Write normal JavaScript in `build/`. `plain.mjs` turns it into code without `&` or `<`, because WordPress changes those.
 - Every number box uses `num()`. It reads 1,200, 250k, 1.2 million and 1.5 hrs. It asks when it cannot tell.
 - Copy, print and Word buttons use `act()`. It warns about sample text and blanks first.
