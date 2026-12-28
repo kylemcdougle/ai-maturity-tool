@@ -1,7 +1,7 @@
 from kit import *
 import subprocess,json,re
 CSS2='''#tk .st8{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;background:#ffa9c9;border-radius:6px;padding:12px 14px 12px 18px;font:700 17px/1.35 var(--ps);margin:0 0 26px}#tk .st8.k{background:#c4e6d5}#tk .st8 button{margin:0;min-height:46px;padding:10px 16px;font-size:16px}
-#tk .er{display:block;color:#b92a1f;font:700 15px/1.35 var(--ps);margin:6px 0 0}#tk [aria-invalid=true]{background:#fff!important;border-color:#e23b2e!important}
+#tk .er{display:block;color:#b92a1f;font:700 15px/1.35 var(--ps);margin:6px 0 0}#tk [aria-invalid=true]{background:#fff!important;border-color:#d9342a!important}
 #tk input[type=date]{display:block;width:100%;margin-top:6px;font:500 17px/1.35 var(--ps);color:#1d2170;background:#ffe14d;border:3px solid #1d2170;border-radius:6px;padding:9px 12px;min-height:50px;-webkit-appearance:none;appearance:none}
 #tk .gt{background:#ffa9c9;border-radius:6px;padding:18px 20px 10px;margin:4px 0 18px;font-size:17px;line-height:1.45}#tk .gt b{font:800 19px/1.3 var(--ps)}#tk .gt p{margin:6px 0 10px}#tk .gt:focus{outline:4px solid #1d2170;outline-offset:2px}
 #tk .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}#tk .big{font:400 clamp(24px,2.7vw,37px)/1.1 var(--dela);margin:0 0 14px}#tk .hint{font-size:16px;line-height:1.45;margin:-4px 0 14px;font-weight:500}#tk .pg{font:700 16px/1.4 var(--ps);margin:0 0 14px}

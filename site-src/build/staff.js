@@ -8,7 +8,7 @@ draw=function(){var t=[],sum=0;all('tbody tr').forEach(function(x){var c=x.query
  var one=function(x){return fix(x,1)+(Number(x.toFixed(1))>1?' people':' of a person')};
  head(!need?'Add your numbers.':gap>.15?'You are short about '+one(gap)+'.':gap<-.15?'You have enough people, with about '+one(-gap)+' to spare.':'You have just enough people.');
  $('tkWh').textContent=!need?'':door?'Keeping the door open takes more people than the paperwork does. Lead with that.':'The work itself sets the number.';
- var e=$('tkE');e.textContent='';var n=Math.min(24,Math.ceil(Math.max(need,have)-.05));for(var i=0;i<n;i++){var l=el('li',have>=i+1?'ok':have>i?'pt':'no');l.appendChild(el('i'));e.appendChild(l)}e.setAttribute('aria-label',fix(have,1)+' people now, '+fix(need,1)+' needed');
+ var e=$('tkE');e.textContent='';var n=Math.min(24,Math.ceil(Math.max(need,have)-.05));for(var i=0;i<n;i++){var l=el('b',have>=i+1?'ok':have>i?'pt':'no');l.appendChild(el('i'));e.appendChild(l)}e.setAttribute('aria-label',fix(have,1)+' people now, '+fix(need,1)+' needed');
  if(!need){out='';$('tkO').textContent='Your text will show up here.';return}
  var a=['PERMIT STAFF: WHAT IT TAKES',P,'','THE SHORT ANSWER','We need about '+fix(need,1)+' full-time people. We have '+fix(have,1)+'.'+(gap>.15?' We are short about '+fix(gap,1)+'.':''),
   'The paperwork, inspections and calls take about '+fix(work,1)+'.'+(desk?' Keeping the counter open while someone is out on inspections takes about '+fix(desk,1)+'. We need whichever is higher.':'')];

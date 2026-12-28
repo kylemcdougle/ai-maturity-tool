@@ -1,0 +1,12 @@
+(function(){var D=document,C=String.fromCharCode,NL=C(13,10),u=location.origin+location.pathname,t=D.title.split(' | ')[0]||'G3C',m=D.getElementById('g3w');
+D.getElementById('g3e').href='mailto:?subject='+encodeURIComponent(t)+C(38)+'body='+encodeURIComponent('This may help with our permit and license work:'+NL+NL+t+NL+u+NL+NL+'It is free, and there is no sign-up.');
+D.getElementById('g3s').addEventListener('click',function(){if(navigator.share?matchMedia('(pointer:coarse)').matches:false){navigator.share({title:t,url:u}).catch(function(){});return}
+var no=function(){m.textContent='Copy this: '+u};if(navigator.clipboard)navigator.clipboard.writeText(u).then(function(){m.textContent='Copied. Now paste it to someone who would use it.'},no);else no()});
+var tx=function(c){var w=D.createTreeWalker(c,4),a=[],n=w.nextNode();while(n){var v=n.nodeValue.replace(/[ \t\r\n]+/g,' ').trim();if(v)a.push(v);n=w.nextNode()}return a.join(' ')};
+var cell=function(v){return '"'+v.replace(/"/g,'""')+'"'};var L=function(x){return Array.prototype.slice.call(x)};
+L(D.querySelectorAll('#page table')).forEach(function(x){var get=function(){return L(x.querySelectorAll('tbody tr')).filter(function(r){return !r.classList.contains('me')})};var n=get().length;if(10>n)return;
+var b=D.createElement('button');b.type='button';b.className='g3dl';b.textContent='Download all '+n+' rows for Excel';
+b.addEventListener('click',function(){var hd=L(x.querySelectorAll('thead th')).map(tx),R=get().map(function(r){var a=r.querySelector('a[href^="http"]');return L(r.cells).map(tx).concat(a?a.href:'')});
+var o=[hd.concat('Link')].concat(R).map(function(r){return r.map(cell).join(',')});o.push('',cell('Source: G3C, '+u+', downloaded '+new Date().toLocaleDateString('en-US')));
+var h=URL.createObjectURL(new Blob([C(65279)+o.join(NL)],{type:'text/csv;charset=utf-8'})),a=D.createElement('a');a.href=h;a.download=(location.pathname.split('/').filter(Boolean).pop()||'g3c')+'.csv';D.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(h)},4000)});
+var box=x.closest('figure')||x.parentNode;var k=box.nextElementSibling;if(k?k.tagName==='BUTTON'||k.querySelector('button'):false)box=k;box.parentNode.insertBefore(b,box.nextSibling)})})();
