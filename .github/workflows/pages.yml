@@ -1,0 +1,60 @@
+# Reads every page of g3c.io the way a search engine gets it: titles, descriptions, headings, links in the text.
+# The result goes to reports/pages.md on the site-files branch. It changes nothing on the site.
+# To stop it: GitHub, Actions, "Weekly page check", then Disable workflow.
+name: Weekly page check
+
+on:
+  schedule:
+    - cron: '7 18 * * 3'   # Wednesdays 18:07 UTC, before the Thursday site check-up
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/pages.yml', '.github/seo.py']
+
+permissions: {}
+
+concurrency:
+  group: pages-check
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: read
+    outputs:
+      report: ${{ steps.report.outputs.report }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: List the pages
+        run: python3 .github/links.py pages > pages.txt && wc -l pages.txt
+      - name: Read them and write the report
+        id: report
+        run: |
+          python3 .github/seo.py pages.txt > report.md
+          cat report.md >> "$GITHUB_STEP_SUMMARY"
+          mark="END_$(openssl rand -hex 16)"
+          { echo "report<<$mark"; cat report.md; echo "$mark"; } >> "$GITHUB_OUTPUT"
+
+  save:
+    needs: check
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: site-files
+      - name: Save the report on site-files
+        env:
+          REPORT: ${{ needs.check.outputs.report }}
+        run: |
+          test -n "$REPORT"
+          mkdir -p reports && printf '%s\n' "$REPORT" > reports/pages.md
+          git add reports/pages.md
+          git diff --cached --quiet && exit 0
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm 'Weekly page check'
+          git push origin HEAD:site-files || { git pull --rebase origin site-files && git push origin HEAD:site-files; }
