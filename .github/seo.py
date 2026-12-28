@@ -38,20 +38,20 @@ def main(file):
     for u in urls:
         t = get(u)
         time.sleep(0.4)
-        body = one(r'(<main\b.*?</main>)', t)
-        raw = re.search(r'<main\b.*?</main>', t, re.S | re.I)
+        clean = re.sub(r'<(script|style)\b.*?</\1>', ' ', t, flags=re.S | re.I)  # scripts can hold the words </main>
+        raw = re.search(r'<main\b.*</main>', clean, re.S | re.I)
         raw = raw.group(0) if raw else ''
         p = path(u)
         r = rows[p] = dict(
             title=one(r'<title[^>]*>(.*?)</title>', t),
             desc=one(r'<meta[^>]+name=["\']description["\'][^>]+content="([^"]*)"', t),
-            h1=[text(x) for x in re.findall(r'<h1\b[^>]*>(.*?)</h1>', t, re.S | re.I)],
+            h1=[text(x) for x in re.findall(r'<h1\b[^>]*>(.*?)</h1>', clean, re.S | re.I)],
             words=len(text(raw).split()),
             canon=one(r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\']([^"\']+)', t),
             robots=one(r'<meta[^>]+name=["\']robots["\'][^>]+content=["\']([^"\']+)', t),
             pic=bool(re.search(r'property=["\']og:image["\']', t)),
             alt=len([x for x in re.findall(r'<img\b[^>]*>', raw) if not re.search(r'\balt=', x)]),
-            red='#e23b2e' in raw.lower(), fail='<!--failed' in t[:40], ld=sorted(set(re.findall(r'"@type":\s*"([A-Za-z]+)"', t))))
+            red='#e23b2e' in t.lower(), fail='<!--failed' in t[:40], ld=sorted(set(re.findall(r'"@type":\s*"([A-Za-z]+)"', t))))
         for h in re.findall(r'<a\b[^>]+href=["\']([^"\']+)', raw):
             h = html.unescape(h)
             if h.startswith('/') and not h.startswith('//'):
