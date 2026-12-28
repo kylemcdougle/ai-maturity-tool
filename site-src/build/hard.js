@@ -1,0 +1,14 @@
+var plan='',at=0,G=[],K=[];EX={get:function(){return{a:at,g:G,k:K}},set:function(x){if(x){at=x.a||0;G=x.g||[];K=x.k||[]}},wipe:function(){at=0;G=[];K=[]}};
+var kn=function(v){return Q8.filter(function(q,i){return K[i]===v}).length};
+draw=function(){var n=Q8.length,done=at>=n,q=Q8[Math.min(at,n-1)],seen=!done&&G[at]!=null;
+ $('hq').hidden=done;$('he').hidden=!done;
+ var dots=$('hd');dots.textContent='';Q8.forEach(function(x,i){var b=el('i',K[i]===1?'y':K[i]===0?'n':i===at?'c':'');dots.appendChild(b)});dots.setAttribute('aria-label',done?'All '+n+' done':'Question '+(at+1)+' of '+n);
+ if(!done){$('ht').textContent=(at+1)+' of '+n+': '+q.t;$('hp').textContent=q.q;var c=$('hc');c.textContent='';q.c.forEach(function(x,i){var b=el('button','',x);b.type='button';if(seen){b.disabled=true;b.className=i===q.a?'ok':i===G[at]?'no':'dim';if(i===q.a)b.setAttribute('aria-label',x+', the real answer')}b.addEventListener('click',function(){G[at]=i;keep();draw();$('hr').focus()});c.appendChild(b)});
+  $('hr').hidden=!seen;if(seen){$('hv').textContent=G[at]===q.a?'You got it.':q.r||'It was '+q.c[q.a].charAt(0).toLowerCase()+q.c[q.a].slice(1)+'.';$('hf').textContent=q.f;$('hl').textContent=q.l;var s=$('hs');s.textContent='';var a=el('a','',q.s);a.href=q.u;s.appendChild(document.createTextNode('Source: '));s.appendChild(a);$('hy').textContent=q.y}}
+ var right=Q8.filter(function(x,i){return G[i]===x.a}).length,un=Q8.filter(function(x,i){return K[i]===0});
+ if(done){$('h1').textContent=right+' of '+n;$('h2').textContent=kn(1)+' of '+n;$('hh').textContent=un.length===0?'You know your own numbers. Help the town next door.':un.length===1?'One question to answer this week.':un.length+' questions to answer. Start with the first one.';var u=$('hu');u.textContent='';un.forEach(function(x){var li=el('li');li.appendChild(el('strong','',x.y));li.appendChild(document.createTextNode(' '+x.d+' '));var a=el('a','',x.n[0]);a.href=x.n[1];li.appendChild(a);u.appendChild(li)})}
+ var o=['QUESTIONS WE CANNOT ANSWER YET',nice(new Date()),''];if(!un.length)o=['We can answer all '+n+' questions. Next check: [date]'];un.forEach(function(x,i){o.push((i+1)+'. '+x.y,'   First step: '+x.d,'   Who: ______________   By: ______________','')});o.push('From g3c.io/permit-office-hard-questions');plan=o.join(NL)};
+[['hY',1],['hN',0]].forEach(function(p){$(p[0]).addEventListener('click',function(){K[at]=p[1];at++;keep();draw();var f=at>=Q8.length?$('hh'):$('ht');f.focus({preventScroll:true});$(at>=Q8.length?'he':'hd').scrollIntoView({block:at>=Q8.length?'start':'center'})})});
+$('hA').addEventListener('click',function(){at=0;G=[];K=[];keep();draw();$('ht').focus()});
+var S0=get(SAVE);if(S0&&S0.x)EX.set(S0.x);
+$('tkX').addEventListener('click',function(){copy(plan,$('hu'))});$('tkR').addEventListener('click',function(){word(plan,'questions-to-answer')});$('tkZ').addEventListener('click',function(){printText(plan,'Questions to answer')});draw();

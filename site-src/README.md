@@ -28,6 +28,9 @@ Paths in the scripts start with /home/claude, so keep them there.
 | permit-system-outage-plan | 390 | `python3 content19.py down` | build/down.js |
 | permit-software-rfp-builder | 391 | `python3 content19.py bid` | build/bid.js, pages/bidtopics.py |
 | permit-system-lessons-learned | 427 | `python3 content20.py lessons` | build/lessons.js |
+| permit-technician-training-plan | 449 | `python3 content21.py hire` | build/hire.js |
+| permit-data | 450 | `python3 content21.py data`, which also writes the CSV files in `data/` on `main` | none |
+| permit-office-hard-questions | 451 | `python3 content21.py hard` | build/hard.js |
 | permit-bills-to-watch-2027 | 426 | `python3 content20.py bills` | none, text only |
 | permitting-software-total-cost | 88 | `python3 content18.py cost` | build/cost.js |
 | permit-report-card | 376 | `python3 content17.py` | build/card.js |
