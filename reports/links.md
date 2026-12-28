@@ -1,17 +1,14 @@
 # Links on g3c.io
 
-Checked December 27, 2026 by the weekly link check. 52 pages, 786 different links.
+Checked December 28, 2026 by the weekly link check. 52 pages, 793 different links.
 
-## Broken: 4
+## Broken: 1
 
 | Link | Answer | Found on |
 |---|---|---|
-| `https://www.accela.com/?p=1995` | 404 | /permit-software-companies/ |
-| `https://www.hemetca.gov/m/newsflash/Home/Detail/1122` | 404 | /permit-software-companies/, /permit-software-map/ |
-| `https://www.maumelle.gov/m/newsflash/home/detail/513` | 404 | /permit-software-map/ |
-| `https://www.polkcityia.gov/community-development/pages/other-permit-applications` | 404 | /permit-software-map/ |
+| `https://www.polkcityia.gov/community-development` | 404 | /permit-software-map/ |
 
-## Could not tell: 50
+## Could not tell: 46
 
 The site refused a script, was slow, or had an error of its own. Open these by hand before changing anything.
 
@@ -19,10 +16,8 @@ The site refused a script, was slow, or had an error of its own. Open these by h
 |---|---|---|
 | `https://access.okc.gov/` | SSL certificate error. Check certificate validity | /permit-software-map/ |
 | `https://bouldercolorado.gov/plan-develop/building-permits` | 403 | /permit-software-map/ |
-| `https://cityview.augustaga.gov/cityviewportal` | 403 | /permit-software-map/ |
 | `https://data.census.gov/` | 403 | /business-friendly-states-map/ |
 | `https://empower.tylertech.com/community-development.html` | 400 | /permit-software-companies/ |
-| `https://g3c.io/wp-comments-post.php` | 405 | /forum/buying-software/, /forum/office-stories/, /forum/permit-rules-and-deadlines/, /forum/running-a-project/ and 1 more |
 | `https://guides.18f.gov/assets/derisking-government-tech/dist/18f-derisking-guide.pdf` | Connection failed. Check network connectivity and firewall settings | /permitting-software-total-cost/, /score-permitting-software-demo/, /software-contract-checklist-government/ |
 | `https://ij.org/report/license-to-work-3/report/results/ranking-burdens-by-state/` | 403 | /business-friendly-states-map/ |
 | `https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1621` | 403 | /permit-shot-clock-laws/ |
@@ -42,7 +37,6 @@ The site refused a script, was slow, or had an error of its own. Open these by h
 | `https://www.durhamnc.gov/DocumentCenter/View/47584/City-of-Durham-RFP-23-0010-for-an-Inspection-and-Planning-Solution` | 403 | /permit-software-rfp-builder/ |
 | `https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_03172026-2137` | 403 | /permit-staffing-calculator/ |
 | `https://www.hanover-ma.gov/opengov` | 403 | /permit-software-map/ |
-| `https://www.instagram.com/g3c.io/` | 429 | /, /about/, /ai-maturity-assessment-tool/, /briefs/ and 36 more |
 | `https://www.jeffparish.gov/m/newsflash/Archive/Item/212?arcId=345` | 403 | /permit-software-map/ |
 | `https://www.kcmo.gov/city-hall/departments/city-planning-development` | 403 | /permit-system-outage-plan/ |
 | `https://www.kentwa.gov/departments/econ-community-dev/city-planning-copy` | 403 | /permit-software-map/ |
@@ -66,5 +60,4 @@ The site refused a script, was slow, or had an error of its own. Open these by h
 | `https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/supplier-information/request-for-proposals--rfp--opportunities1.html` | 403 | /government-rfp-finder/ |
 | `https://www.tredyffrin.gov/News-articles/New-Online-Permitting-System-Launching-January-13-2025` | 403 | /permit-software-map/ |
 | `https://www.walnutcreekca.gov/Home/Components/RFP/RFP/168` | 403 | /government-rfp-finder/ |
-| `https://x.com/G3Cio` | 403 | /, /about/, /ai-maturity-assessment-tool/, /briefs/ and 36 more |
 
