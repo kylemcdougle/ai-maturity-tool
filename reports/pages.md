@@ -2,7 +2,7 @@
 
 Read December 28, 2026. 52 pages. Menu and footer links are not counted as links in the text.
 
-## To look at: 36
+## To look at: 33
 
 - `/`: old red #e23b2e
 - `/about/`: 0 pages link to it from their text
@@ -10,7 +10,6 @@ Read December 28, 2026. 52 pages. Menu and footer links are not counted as links
 - `/ai-terms-government/`: old red #e23b2e
 - `/briefs/`: only 91 words
 - `/briefs/tennessee-plan-review-clock/`: 1 pages link to it from their text
-- `/business-friendly-states-map/`: old red #e23b2e
 - `/calendar/`: only 93 words
 - `/certificate-permit-modernization/`: 1 pages link to it from their text; old red #e23b2e
 - `/certificate-responsible-ai/`: old red #e23b2e
@@ -24,9 +23,7 @@ Read December 28, 2026. 52 pages. Menu and footer links are not counted as links
 - `/permit-email-templates/`: old red #e23b2e
 - `/permit-office-quiz/`: only 133 words
 - `/permit-report-card/`: old red #e23b2e
-- `/permit-software-companies/`: old red #e23b2e
 - `/permit-software-rfp-builder/`: old red #e23b2e
-- `/permit-staffing-calculator/`: old red #e23b2e
 - `/permit-system-outage-plan/`: old red #e23b2e
 - `/permit-wait-times/`: old red #e23b2e
 - `/permitting-software-total-cost/`: old red #e23b2e
@@ -45,7 +42,7 @@ Read December 28, 2026. 52 pages. Menu and footer links are not counted as links
 
 | Page | Title | Description | Words | Links in |
 |---|---|---|---|---|
-| `/` | G3C / Permitting and licensing help for government | Free Excel tools, courses, readiness checks and games for city, county and state permit and license teams, plus advice for your next system project. | 808 | 0 |
+| `/` | G3C / Permitting and licensing help for government | Free Excel tools, courses, readiness checks and games for city, county and state permit and license teams, plus advice for your next system project. | 859 | 0 |
 | `/about/` | About G3C: licensing and permitting advisors | G3C advises city, county and state agencies that are replacing or improving the systems behind licenses and permits. | 251 | 0 |
 | `/ai-governance-checklist-government/` | AI governance checklist for local government: 90 days / G3C | A plain 90-day AI governance plan for city, county and state offices: list your tools, set rules, name owners, test and plan for mistakes. | 596 | 4 |
 | `/ai-maturity-assessment-tool/` | Free AI maturity assessment for government / G3C | A free tool that rates how ready your government agency is to use AI across six areas. | 426 | 3 |
@@ -66,7 +63,7 @@ Read December 28, 2026. 52 pages. Menu and footer links are not counted as links
 | `/forum/permit-rules-and-deadlines/` | Permit rules and deadlines: questions and answers / G3C | Ask a question or share an answer about permit rules and deadlines in a permit or license office. No account needed. | 202 | 2 |
 | `/forum/running-a-project/` | Running a project: questions and answers for permit teams / G3C | Ask a question or share an answer about running a project in a permit or license office. No account needed. | 198 | 2 |
 | `/forum/using-ai-at-work/` | Using AI at work: questions and answers for permit teams / G3C | Ask a question or share an answer about using AI at work in a permit or license office. No account needed. | 204 | 1 |
-| `/free-tools/` | Free permitting tools, templates and Excel workbooks / G3C | Free tools for permit and license teams: council memo, applicant checklist, staffing count, due dates and five Excel workbooks. No sign-up. | 658 | 5 |
+| `/free-tools/` | Free permitting tools, templates and Excel workbooks / G3C | Free tools for permit and license teams: council memo, applicant checklist, staffing count, due dates and five Excel workbooks. No sign-up. | 697 | 5 |
 | `/games/` | Free permit office games and quiz / G3C | Five free browser games about permits: walk a giant desk, survive the counter, sort forms, decode letters and find your office type. | 156 | 1 |
 | `/games/say-it-like-a-person/` | Say it like a person: a plain language game / G3C | A two-minute plain language game. Read ten permit office letters and pick what each one is trying to say. Free, no sign-up. | 87 | 2 |
 | `/government-rfp-finder/` | Free government RFP finder: permits, IT, planning / G3C | Type what your company does and see open city, county and state bids that may fit. Each due date is checked on a government bid page. | 1607 | 4 |
@@ -79,7 +76,7 @@ Read December 28, 2026. 52 pages. Menu and footer links are not counted as links
 | `/permit-report-card/` | Permit turnaround report from your own data, free / G3C | Turn a permit export into a one-page turnaround report: middle wait, slow permit types and open applications. Free, and your file stays with you. | 686 | 3 |
 | `/permit-shot-clock-laws/` | Permit shot clock laws by state: map and calculator / G3C | What happens when a permit office misses its deadline? See 19 state laws on a map, with links to each one, and count your own due date. | 1985 | 14 |
 | `/permit-software-companies/` | Permit software companies: products, owners and news / G3C | Twenty permit and license software products, who owns them, who installs them and what changed lately. Sourced news, no rankings and no ads. | 1070 | 2 |
-| `/permit-software-map/` | Permit software map: which cities and counties use what / G3C | See which permit software 124 cities, counties and states use. Search the map by product or state. Every entry links to an official government page. | 1485 | 6 |
+| `/permit-software-map/` | Permit software map: which cities and counties use what / G3C | See which permit software 124 cities, counties and states use. Search the map by product or state. Every entry links to an official government page. | 1486 | 6 |
 | `/permit-software-rfp-builder/` | Permit software RFP template and builder, free / G3C | Build a permit software RFP in plain words. Pick requirements, add your numbers and download it for Word, with a seller answer sheet and demo script. | 1128 | 3 |
 | `/permit-staffing-calculator/` | Building department staffing calculator (free) / G3C | Free building department staffing calculator. Turn permits, inspections and calls into the number of people you need, plus a request to copy. | 503 | 5 |
 | `/permit-system-outage-plan/` | Permit system outage plan and paper forms, free / G3C | Permit system down? Print a door sign, a one-page plan, a paper permit, an inspection report and a log with your office's name on them. Free. | 730 | 3 |
@@ -93,7 +90,7 @@ Read December 28, 2026. 52 pages. Menu and footer links are not counted as links
 | `/software-project-terms-government/` | Software project terms for government leaders / G3C | UAT, sprint, cutover, scope creep and more. Eighteen software project terms in plain words, with the question to ask about each one. | 459 | 2 |
 | `/software-reference-check-questions/` | Software reference check questions for government / G3C | 19 software reference check questions for cities, counties and states. Tap an answer, take notes and leave with a list to ask the seller. | 632 | 7 |
 | `/stamp-or-send-back/` | Stamp or send back? A 45-second permit game / G3C | Sort real-looking permit forms before time runs out. A quick free game about missing drawings, unpaid fees and one suspicious raccoon. | 133 | 3 |
-| `/start-here/` | Start here: free permit and license tools by job / G3C | Free tools for permit directors, IT leads, counter staff, licensing boards and council members. Pick your job and start with four things. | 572 | 1 |
+| `/start-here/` | Start here: free permit and license tools by job / G3C | Free tools for permit directors, IT leads, counter staff, licensing boards and council members. Pick your job and see what to do first. | 572 | 1 |
 | `/subscribe/` | Sign up: free permitting tools and games / G3C | One short email when G3C has a new free tool, guide or game for permit and license teams. | 100 | 1 |
 | `/using-ai-at-work-government/` | How government staff can use AI at work safely / G3C | Six safe habits, a simple prompt recipe and a 60-second check before you send. For city, county and state staff. | 494 | 5 |
 | `/videos/` | Permit office videos: funny, short and useful / G3C | Three short pixel-art videos about permit deadlines, a giant desk and one long day at the permit counter. | 131 | 2 |
