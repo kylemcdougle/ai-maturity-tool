@@ -21,6 +21,7 @@ CSS=f'''.home #page{{position:relative}}
 @media(max-width:899px){{#tourbg::after{{background:{G2}}}#tour .stop{{display:flex;flex-direction:column;justify-content:flex-end;padding:0 20px}}#tour .slip{{position:sticky;top:auto;bottom:0;min-height:0;width:100%;max-width:560px;margin:0 auto;padding:22px 0 26px}}
 #tour h1{{font-size:clamp(34px,10vw,56px);margin-bottom:12px}}#tour h2{{font-size:clamp(32px,9.2vw,50px);margin-bottom:10px}}#tour p{{font-size:17px;line-height:1.42;margin-bottom:14px}}#tour .rd{{min-height:52px;margin-bottom:16px;font-size:17px}}#tour .rd b{{font-size:clamp(32px,9.6vw,46px)}}#tour input{{max-width:none;margin-bottom:10px;min-height:54px;font-size:20px;padding:11px 14px}}#tour .b{{min-height:52px;padding:13px 18px;font-size:17px}}
 #tour.flat .stop{{background:{G2},var(--q) 50% 30%/cover}}#tour.flat .slip{{min-height:max(92vh,600px);justify-content:flex-end;bottom:auto}}}}
+@media(max-width:1000px) and (max-height:560px){{#tourbg::after{{background:linear-gradient(0deg,rgba(6,7,24,.92) 0,rgba(6,7,24,.72) 60%,rgba(6,7,24,.62) 100%)}}}}
 @media(max-aspect-ratio:86/100){{#tourcv{{background:url({U}hero-tall.webp) 50% 30%/cover}}}}
 #mail{{position:relative;z-index:2}}
 /* the full set: five colored copies, stacked like a carbon form */

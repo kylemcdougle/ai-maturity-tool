@@ -36,7 +36,7 @@ if(still||con.saveData||!cv.getContext||!window.createImageBitmap||!window.Reada
 var STOPS=[].slice.call(T.querySelectorAll('.stop')),TT=[0,.10,.27,.43,.57,.70,.80,1],Y=[],W=0,H=0,tall=null,X=cv.getContext('2d'),dpr=1;
 function size(){
   var cw=cv.clientWidth,ch=cv.clientHeight;if(cw!==W||ch!==H){W=cw;H=ch;dpr=Math.min(devicePixelRatio||1,W>900?1.5:2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
-  var o=T.getBoundingClientRect().top+scrollY;Y=STOPS.map(function(s){return s.offsetTop+o-71});Y[0]=o-71;Y.push(o+T.offsetHeight-innerHeight);dirty=true;
+  var o=T.getBoundingClientRect().top+scrollY;Y=STOPS.map(function(s){return s.offsetTop+o-71});Y[0]=o-71;Y.push(o+T.offsetHeight-innerHeight);dirty=true;sy=-1;
   var n=W/H<.86;if(tall!==n){tall=n;load()}
 }
 function want(){var y=scrollY,i=0;while(i<Y.length-2&&y>=Y[i+1])i++;return TT[i]+(TT[i+1]-TT[i])*cl((y-Y[i])/Math.max(1,Y[i+1]-Y[i]))}
@@ -70,12 +70,13 @@ function fade(){var vh=innerHeight;SL.forEach(function(e,i){var r=e.getBoundingC
   else{var d2=71-r.top;if(d2>40)o=1-(d2-40)/260;else if(d2<-40&&i>0)o=1-(-d2-40)/(vh*.72)}
   o=Math.round(cl(o)*50)/50;if(e.dataset.o!==String(o)){e.dataset.o=o;e.style.opacity=o}})}
 function draw(now){
-  requestAnimationFrame(draw);if(!seen||!P||d.hidden)return;
+  requestAnimationFrame(draw);if(!seen||d.hidden)return;
+  if(scrollY!==sy){sy=scrollY;fade()}
+  if(!P)return;
   var dt=Math.min(60,now-last||16);last=now;var g=Math.round(want()*(P.h.n-1))/(P.h.n-1);if(cur<0)cur=g;var pv=cur;cur+=(g-cur)*(1-Math.exp(-dt/110));if(Math.abs(g-cur)<.00025)cur=g;vel=cur-pv;
   var goal=cur>.985?1:0,ps=st;st=goal?Math.min(1,st+dt/190):Math.max(0,st-dt/140);
   if(goal&&!took&&t0){took=time(now-t0);put('#took',took,'from application to approval.')}
   if(!t0&&scrollY>30)t0=now;
-  if(scrollY!==sy){sy=scrollY;fade()}
   if(vel===0&&!dirty&&ps===st)return;
   dirty=false;var f=cur*(P.h.n-1),i=Math.floor(f),a=f-i,A=near(i),B=near(Math.min(P.h.n-1,i+1)),dir=vel<0?-1:1,ia=get(A,true),ib=a>.02?get(B,true):null;
   for(var k=1;k<7;k++){var j=near(Math.min(P.h.n-1,Math.max(0,i+dir*k+(dir>0?1:0))));get(j,false)}
