@@ -4,7 +4,7 @@
 """
 from content18 import *
 import bidtopics
-X='https://g3c.io/wp-content/uploads/2026/12/G3C-vendor-scorecard.xlsx'
+X='https://g3c.io/wp-content/uploads/2026/12/G3C-demo-scorecard.xlsx'
 K='score-permitting-software-demo'
 # default weight for permits and for licenses: 2 counts double, 1 counts once, 0 skip. None means the task is not on that list.
 WT={'apply':(2,2),'status':(1,1),'pay':(1,1),'find':(0,1),'review':(2,0),'plans':(0,None),'clock':(2,1),'inspect':(2,0),'code':(0,2),'license':(0,2),'files':(0,0),'gis':(1,None),'money':(0,0),'parcel':(0,None),'report':(1,1),'self':(2,2),'access':(2,2),'secure':(0,0),'ai':(0,0)}
