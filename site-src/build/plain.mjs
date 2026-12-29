@@ -9,6 +9,8 @@ const plug=()=>({visitor:{
  RegExpLiteral(p){if(/[<&]/.test(p.node.pattern))p.node.pattern=p.node.pattern.replace(/</g,'\\x3c').replace(/&/g,'\\x26')},
  TemplateElement(p){if(/[<&]/.test(p.node.value.raw))throw p.buildCodeFrameError('use a plain string here')}
 }});
-const out=babel.transformSync(src,{plugins:[plug],compact:true,comments:false,configFile:false,babelrc:false,parserOpts:{allowReturnOutsideFunction:true}}).code;
+let out=babel.transformSync(src,{plugins:[plug],compact:true,comments:false,configFile:false,babelrc:false,parserOpts:{allowReturnOutsideFunction:true}}).code;
+// WordPress turns ]]> into ]]&gt; when it shows a page, which breaks the script. a[b[0]]>1 makes that by accident.
+out=out.replace(/\]\]>/g,']] >');
 if(/[<&]/.test(out)){const i=out.search(/[<&]/);console.error('left over:',out.slice(Math.max(0,i-60),i+20));process.exit(1)}
 new Function(out);fs.writeFileSync(process.argv[3],out);console.log('plain js',out.length);

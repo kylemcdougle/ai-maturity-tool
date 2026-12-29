@@ -33,11 +33,14 @@ Paths in the scripts start with /home/claude, so keep them there.
 | permit-office-hard-questions | 451 | `python3 content21.py hard` | build/hard.js |
 | permit-bills-to-watch-2027 | 426 | `python3 content20.py bills` | none, text only |
 | permitting-software-total-cost | 88 | `python3 content18.py cost` | build/cost.js |
+| score-permitting-software-demo | 86 | `python3 content22.py demo` | build/demo.js, pages/bidtopics.py |
 | permit-report-card | 376 | `python3 content17.py` | build/card.js |
 | permit-shot-clock-laws | 83 | `python3 content13.py` | in content13.py |
 | start-here | 338 | `python3 content10.py` | in content10.py |
 | free-tools | 90 | `python3 content15.py && python3 content9.py`, then publish `q_free-tools.html` | in content15.py |
 | games | 113 | `python3 content9.py`, then publish `q_games.html` | in content9.py |
+
+`content22.py`, and any script that loads `content18.py`, also rewrites `p_free-tools.html` and `p_games.html`. Copy those two back from this folder before you run `pack.sh`, unless you meant to change them.
 
 Each command writes `pages/p_SLUG.html` and prints its size and SHA-256. Send that file as the page's content. Keep it under 65,000 bytes.
 
@@ -62,6 +65,8 @@ Since December 28, 2026 the home page plays a film as you scroll: an empty lot b
 
 - The brand red is `#d9342a` since December 27, 2026. White text on the old `#e23b2e` was too faint (4.28, and 4.5 is the minimum). Some live pages still use the old red for button hover. Take the new red from these files when you rebuild a page. It is not a sign that the live page is newer.
 - Write normal JavaScript in `build/`. `plain.mjs` turns it into code without `&` or `<`, because WordPress changes those.
+- WordPress also turns `]]>` into `]]&gt;` when it shows a page, even inside a script. The saved copy looks fine, so it is easy to miss. `a[b[0]]>1` makes it by accident. On December 28, 2026 it broke the demo scorecard for about three minutes. `plain.mjs` now adds a space, and `loc.py` makes the same change WordPress does, so `sweep.py` catches it.
+- Open the live page and use the tool after every publish. A clean local test is not enough.
 - Every number box uses `num()`. It reads 1,200, 250k, 1.2 million and 1.5 hrs. It asks when it cannot tell.
 - Copy, print and Word buttons use `act()`. It warns about sample text and blanks first.
 - Words stay in the reader's browser. Nothing is sent.
@@ -71,7 +76,7 @@ Since December 28, 2026 the home page plays a film as you scroll: an empty lot b
 ```bash
 cd /home/claude/redesign && mkdir -p loc o && python3 -m http.server 8131 &
 cd /home/claude/redesign && python3 loc.py && python3 sweep.py SLUG && python3 axe.py SLUG
-python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and messages, t18e calls, t18f board, t18g contract, t18h readiness, t18i outage, t18j RFP, t18k five-year cost, t20 cross-tool fixes, t21 project checkup, t17 report card
+python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and messages, t18e calls, t18f board, t18g contract, t18h readiness, t18i outage, t18j RFP, t18k five-year cost, t20 cross-tool fixes, t21 project checkup, t25 demo scorecard, t17 report card
 ```
 
 `sweep.py` checks phone and desktop width, small buttons, missing labels and script errors.

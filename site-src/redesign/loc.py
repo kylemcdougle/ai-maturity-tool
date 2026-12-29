@@ -21,6 +21,7 @@ for f in glob.glob('/home/claude/pages/p_*.html'):
     t=open(f).read()
     t=re.sub(r'<!-- wp:template-part \{"slug":"header[^>]*-->',lambda m:shell.HEADER,t);t=re.sub(r'<!-- wp:template-part \{"slug":"footer[^>]*-->',lambda m:shell.FOOTER,t)
     t=re.sub(r'<!-- wp:jetpack/subscriptions[^>]*/-->','<div class="wp-block-jetpack-subscriptions"><form><p><input type="email" placeholder="Your work email" style="width:100%"></p><p><button>Sign me up</button></p></form></div>',t)
+    t=t.replace(']]>',']]&gt;')  # WordPress does this when it shows a page, so the tests must see it too
     b,css=conv(t)
     open(f'loc/{k}.html','w').write(f'<!DOCTYPE html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><style>{CORE}{css}</style><body class="page page-id-{ID[k]}{PARENT.get(k,"")}">{FIX(b)}')
 print(len(os.listdir('loc')))
