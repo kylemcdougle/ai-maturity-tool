@@ -19,7 +19,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Responsible AI for Permit and License Teams</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Public+Sans:wght@500;600;700;800&display=swap">
 <style>
-:root{color-scheme:light;--ink:#1d2170;--paper:#fff;--red:#e23b2e;--pink:#ffc9dc;--mint:#c4e6d5;--mut:#4a4f8f;--can:#ffe14d;--d:"Dela Gothic One","Arial Black",Impact,sans-serif;--p:"Public Sans",Arial,sans-serif}
+:root{color-scheme:light;--ink:#1d2170;--paper:#fff;--red:#d9342a;--pink:#ffc9dc;--mint:#c4e6d5;--mut:#4a4f8f;--can:#ffe14d;--d:"Dela Gothic One","Arial Black",Impact,sans-serif;--p:"Public Sans",Arial,sans-serif}
 *{box-sizing:border-box;min-width:0}html,body{margin:0}
 body{background:var(--ink);color:var(--ink);font:500 18px/1.55 var(--p);-webkit-tap-highlight-color:transparent}
 main{max-width:760px;margin:0 auto;padding:44px 16px 48px}
@@ -70,7 +70,7 @@ const fitT=(t,f,s,w)=>{do{g.font=f(s);s-=3}while(g.measureText(t).width>w&&s>20)
 g.textAlign='left';g.fillStyle=I;g.font=A(32);g.fillText('Awarded to',120,320);fitT(nm,J,96,1340);g.fillText(nm,120,430);g.fillRect(120,466,1360,6);
 g.font=A(32);g.fillText('who finished the course and passed the test for',120,550);fitT(C.t,J,62,1340);g.fillText(C.t,120,640);
 const d=new Date(S.pass.d+'T12:00').toLocaleDateString('en-US',{year:'numeric',month:'long',day:'numeric'});g.font=A(32);g.fillText(`${S.pass.n} of ${C.n} correct on ${d}`,120,716);g.font=A(25);g.fillStyle='#4a4f8f';['A certificate of completion from an open-book online test.','It is not a license, a professional certification or course credit.',C.u.replace('https://','').replace(/\/$/,'')].forEach((t,i)=>g.fillText(t,120,900+i*42));
-g.save();g.translate(1250,880);g.rotate(-.16);g.strokeStyle=g.fillStyle='#e23b2e';g.lineWidth=14;g.strokeRect(-230,-78,460,156);g.textAlign='center';g.font=J(66);g.fillText('Approved',0,24);g.restore();return c.toDataURL('image/png')}
+g.save();g.translate(1250,880);g.rotate(-.16);g.strokeStyle=g.fillStyle='#d9342a';g.lineWidth=14;g.strokeRect(-230,-78,460,156);g.textAlign='center';g.font=J(66);g.fillText('Approved',0,24);g.restore();return c.toDataURL('image/png')}
 home()}
 cert();
 <\/script></body></html></script>

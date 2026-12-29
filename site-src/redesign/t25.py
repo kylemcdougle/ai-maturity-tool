@@ -66,6 +66,15 @@ with tab(K) as g:
     g.evaluate("window.__p=[];HTMLIFrameElement.prototype.__x=1");g.click('#dPr');g.wait_for_timeout(500);fr=[f for f in g.frames if f!=g.main_frame and f.name!=''or f.parent_frame];html=fr[-1].content() if fr else '';open('o/sheet.html','w').write(html);ck('one blank sheet for each seller',html.count('<section')==2,html[:200])
     g.click('#tkZ');g.wait_for_timeout(500);fr=[f for f in g.frames if f.parent_frame];html=fr[-1].content();open('o/scores.html','w').write(html);ck('print has the table','SIDE BY SIDE' in html and '<table' in html)
     print('script errors on the page:',g.er)
+    # reader test, December 28, 2026: a split must-have, a lead who only collects, hours typed as minutes, a lost tap, long names
+    g.evaluate("localStorage.clear()");g.go();g.wait_for_timeout(200);g.fill('#dN0','Alder');g.fill('#dN1','Birch');g.fill('#dMe','Lead');ks=keys(g)
+    for who,ans in(('Pat','Yes'),('Sam','Yes'),('Ana','No')):
+        g.fill('#dPa',code(dict(v=1,y='me',k='p',me=who,n=['Alder','Birch',''],a=[dict(m=[ans]+['Yes']*4,t={k:5 for k in ks},n={}),dict(m=['Yes']*5,t={k:3 for k in ks},n={}),{}])));g.click('#dAd')
+    ck('a split must-have is not a miss',T(g,'#tkB')=='Settle the must-haves first.' and '1 of 3 people said no' in T(g,'#dWh') and '(1 of 3 said no)' in T(g,'#tkO'),(T(g,'#tkB'),T(g,'#dWh')));ck('lead is not listed as a scorer','Scored by Pat, Sam and Ana.' in T(g,'#tkO'),T(g,'#tkO')[:120])
+    g.fill('#dMin','1.5 hrs');ck('hours are read as hours','About 7 minutes' in T(g,'#dNt'),T(g,'#dNt'))
+    g.go('council-memo-permit-software');g.wait_for_timeout(200);ck('memo waits while people are split',g.locator('#cmPull button',has_text='demo scores').count()==0);g.go();g.wait_for_timeout(200);g.locator('#dMt li button').last.click()
+    g.go('council-memo-permit-software');g.wait_for_timeout(200);b=g.locator('#cmPull button',has_text='demo scores');b.click();ck('memo gets the demo','Two people scored them' in T(g,'#tkO') and 'The top score was 100 out of 100. The next was 60.' in T(g,'#tkO') and 'Alder' not in T(g,'#tkO'),g.input_value('#cmDm'));print('   ',g.input_value('#cmDm'))
+    g.evaluate("localStorage.clear()");g.go();g.wait_for_timeout(200);g.fill('#dN0','Alder');g.click('.dt summary');g.locator('#dc0').click();g.keyboard.type('Print a sign');b=g.locator('input[name="d_apply"][value="5"]');b.scroll_into_view_if_needed();x=b.bounding_box();g.mouse.move(x['x']+8,x['y']+8);g.mouse.down();g.wait_for_timeout(60);g.mouse.up();ck('first tap after typing a task counts',g.locator('input[name="d_apply"][value="5"]').is_checked())
     # RFP hand-off
     g.evaluate("localStorage.clear()");g.go('permit-software-rfp-builder');g.wait_for_timeout(300);g.fill('#bP','Pine County');must=g.evaluate("[...document.querySelectorAll('input[name^=t_]:checked')].filter(x=>x.value==='m').map(x=>x.name.slice(2))");g.go(K);g.wait_for_timeout(300);ck('RFP button shows',g.locator('#dRf').is_visible());g.click('#dRf');ck('RFP tasks come over',sorted(keys(g))==sorted(must),(keys(g),must))
     g.go();g.wait_for_timeout(200);g.evaluate("document.querySelector('#tk').scrollIntoView()");g.wait_for_timeout(200)
@@ -74,6 +83,7 @@ with tab(K) as g:
     for i in(0,1):pick(g,i);score(g,{k:PTS[(j*(i+2)+i)%4] for j,k in enumerate(ks)})
     g.screenshot(path='o/demo_full.png',full_page=True);g.evaluate("document.querySelector('#dR').scrollIntoView();window.scrollBy(0,-160)");g.wait_for_timeout(300);g.screenshot(path='o/demo_d.png')
 with tab(K,390,844,True) as g:
+    g.fill('#dN0','A very long company name '*4);g.fill('#dN1','Nospaces'*9);ck('long names fit a phone',g.evaluate('document.documentElement.scrollWidth-innerWidth')<=0)
     g.fill('#dN0','Seller One');g.fill('#dN1','Seller Two');ks=keys(g)
     for i in(0,1):pick(g,i);score(g,{k:PTS[(j*(i+2)+i)%4] for j,k in enumerate(ks)})
     g.add_style_tag(content='html{scroll-behavior:auto!important}');g.evaluate("document.querySelector('#tk').scrollIntoView()");g.wait_for_timeout(300);g.screenshot(path='o/demo_m1.png');g.evaluate("document.querySelector('#dTb').scrollIntoView();window.scrollBy(0,-80)");g.wait_for_timeout(300);g.screenshot(path='o/demo_m2.png');g.evaluate("document.querySelector('.ou').scrollIntoView();window.scrollBy(0,-80)");g.wait_for_timeout(300);g.screenshot(path='o/demo_m3.png');g.click('.dt summary');g.evaluate("document.querySelector('.dt').scrollIntoView();window.scrollBy(0,-80)");g.wait_for_timeout(300);g.screenshot(path='o/demo_m4.png')
