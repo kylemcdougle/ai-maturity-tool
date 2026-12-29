@@ -1,7 +1,9 @@
 # share pictures (1200x630) for the company pages: the page's photo, its words and the G3C tag
 from playwright.sync_api import sync_playwright as S
 import base64,os
-P={'services':('services','We help agencies plan, buy and oversee new permit systems.','66% 60%'),'about':('stamps','Obsessed with licensing and permitting. Somebody should be.','70% 60%'),'contact':('letter','Let’s connect.','62% 72%'),'calendar':('calendar','Let’s set up a chat.','62% 66%')}
+P={'services':('services','We help agencies plan, buy and oversee new permit systems.','66% 60%'),'about':('stamps','Obsessed with licensing and permitting. Somebody should be.','70% 60%'),'contact':('letter','Let’s connect.','62% 72%'),'calendar':('calendar','Let’s set up a chat.','62% 66%'),'clock':('calendar','Which permits are due this week?','62% 66%'),'demo':('bids','Score the demo. Not the sales pitch.','62% 60%')}
+import sys
+if sys.argv[1:]:P={k:P[k] for k in sys.argv[1:]}
 f=lambda p:base64.b64encode(open(p,'rb').read()).decode()
 D='/home/claude/redesign/node_modules/@fontsource/dela-gothic-one/files/dela-gothic-one-latin-400-normal.woff2'
 with S() as p:

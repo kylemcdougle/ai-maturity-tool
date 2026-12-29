@@ -13,11 +13,13 @@ OK=' data-ok'
 dt=lambda i,l,v='',x='':f'<label>{l}<input type="date" id="{i}" value="{v}"{x}></label>'
 def smp(t,b):return f'<fieldset data-smp><legend>{t}</legend>{b}</fieldset>'
 def btn(i,t,o=True):return f'<button type="button" id="{i}"{" class=" + chr(34) + "o" + chr(34) if o else ""}>{t}</button>'
-def plain(js,name):
+def plain(js,name,mini=False):
     a=f'/home/claude/build/{name}.full.js';b=f'/home/claude/build/{name}.out.js';open(a,'w').write(js)
+    if mini:
+        m=f'/home/claude/build/{name}.min.js';q=subprocess.run(['node','/home/claude/build/mini.mjs',a,m],capture_output=True,text=True);assert q.returncode==0,q.stderr[-900:];a=m
     r_=subprocess.run(['node','/home/claude/build/plain.mjs',a,b],capture_output=True,text=True);assert r_.returncode==0,r_.stderr[-900:]
     return open(b).read()
-def app(slug,inner,js,css='',data={}):
+def app(slug,inner,js,css='',data={},mini=False):
     base=open('/home/claude/build/base.js').read()
     full='var PAGE='+json.dumps(slug)+';'+base+''.join(f'var {k}={json.dumps(v)};' for k,v in data.items())+js
-    return '<!-- wp:html -->\n<style>'+CSS+CSS2+css+'</style>\n<div id="tk">'+inner+'</div>\n<script>(function(){'+plain(full,slug)+'})();</script>\n<!-- /wp:html -->'
+    return '<!-- wp:html -->\n<style>'+CSS+CSS2+css+'</style>\n<div id="tk">'+inner+'</div>\n<script>(function(){'+plain(full,slug,mini)+'})();</script>\n<!-- /wp:html -->'
