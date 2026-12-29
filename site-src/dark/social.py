@@ -23,7 +23,7 @@ P=[
  'It passed inspection eight days before the fire. Boston, 1942. The fire at the Cocoanut Grove killed 492 people. An exit door is held shut with a chain and padlock, with a stamp that says Satisfactory.'),
 ('wheeling','2027-03-05','wheeling-doctor-license-shooting',
  "In 1891, two West Virginia doctors met on a busy street. One shot the other.\n\nThey had been like father and son. They fell out over medical licensing.\n\nA denial letter is never just paperwork to the person who gets it.",
- "Two doctors met on a busy street in Wheeling, West Virginia, in March 1891. One shot and killed the other. They had fallen out over medical licensing.\n\nThe older man had paid for the younger one’s medical school. Then their state passed one of the first license laws that worked, and they split over it.\n\nRead your last denial letter as if it had your name on it. Does it say how to fix the problem?",
+ "Two doctors met on a busy street in Wheeling, West Virginia, in March 1891. One shot and killed the other. They had fallen out over medical licensing.\n\nThe older man had paid for the younger one’s medical school. Their state had passed one of the first license laws that worked. They split over licensing.\n\nRead your last denial letter as if it had your name on it. Does it say how to fix the problem?",
  '#licensing #history #westvirginia #stategovernment #plainlanguage',
  'The license fight that ended in a shooting. Wheeling, West Virginia, 1891. Two doctors, once like father and son. A license to practice is torn in two.'),
 ('dam','2027-03-12','st-francis-dam-state-review',
