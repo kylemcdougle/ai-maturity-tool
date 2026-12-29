@@ -7,10 +7,10 @@ def hol(y):
     return {d-D.timedelta(1) if d.weekday()==5 else d+D.timedelta(1) if d.weekday()==6 else d for d in L}
 def due(s,n,w):
     d=s
-    if not w:return d+D.timedelta(n)
+    if w=='c':return d+D.timedelta(n)
     while n:
         d+=D.timedelta(1)
-        if d.weekday()<5 and d not in hol(d.year):n-=1
+        if (w=='h' or d.weekday()<5) and d not in hol(d.year):n-=1
     return d
 with S() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
@@ -24,13 +24,16 @@ with S() as p:
         g.click(f'button.st[data-s={s[0]}]')
         for i,(l,n,w) in enumerate(json.loads(s[1])):
             g.select_option('#tkL',str(i))
-            for st in('2026-12-20','2027-06-10','2027-11-01','2028-02-28'):
-                g.fill('#tkF',st);e=due(D.date.fromisoformat(st),n,w=='w');e=f'{e:%A, %B} {e.day}, {e.year}';t+=1
+            for st in('2026-12-20','2027-05-10','2027-06-10','2027-10-25','2027-11-01','2028-02-28'):
+                g.fill('#tkF',st);e=due(D.date.fromisoformat(st),n,w);e=f'{e:%A, %B} {e.day}, {e.year}';t+=1
                 if tx('#tkD')!=e:bad+=1;print('BAD',s[0],l,st,tx('#tkD'),e)
     print('due dates checked',t,'bad',bad)
     g.click('button.st[data-s=UT]');g.fill('#tkF','2026-12-18');g.fill('#tkP','3');print(tx('#tkD'),'|',tx('#tkE'));g.click('#tkX');g.wait_for_timeout(100);print(g.evaluate('navigator.clipboard.readText()'))
     with g.expect_download() as d:g.click('#tkI')
     print(open(d.value.path()).read())
+    g.click('button.st[data-s=KS]');g.fill('#tkP','0');g.fill('#tkF','2027-05-10');print('KS',tx('#tkD'),'|',tx('#tkE'));g.click('#tkX');g.wait_for_timeout(100);print(g.evaluate('navigator.clipboard.readText()'));g.fill('#tkF','2027-03-01');print('KS none',tx('#tkD'),'|',tx('#tkE'))
+    for k in('HI','ID','IN','KS','MA','VT'):
+        g.click(f'#tkMap path[data-s={k}]',force=True);print(k,'|',tx('#tkN'),'|',g.get_attribute('#d5 a','href')[:70])
     g.click('button.st[data-s=AZ]');print('AZ',g.eval_on_selector('#tkL','e=>e.selectedOptions[0].textContent'),g.input_value('#tkA'))
     g.fill('#tkF','');print(tx('#tkD'));g.fill('#tkF','2027-01-04');g.fill('#tkA','');print(tx('#tkD'))
     g.goto(U);g.click('#tkMap path[data-s=TX]');print('map click',tx('#tkN'));print('errors',er)

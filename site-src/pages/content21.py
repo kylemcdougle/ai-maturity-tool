@@ -2,7 +2,7 @@
 from kit2 import *
 import csv,io,os
 from bs4 import BeautifulSoup as BS
-D='December 27, 2026';OUT='/home/claude/mainwt/data/';U='https://kylemcdougle.github.io/ai-maturity-tool/data/'
+D='December 28, 2026';OUT='/home/claude/mainwt/data/';U='https://kylemcdougle.github.io/ai-maturity-tool/data/'
 tx1=lambda e:re.sub(r'\s+',' ',e.get_text(' ')).replace(' .','.').replace(' ,',',').strip()
 def wr(name,head,rows):
     f=io.StringIO();w=csv.writer(f);w.writerow(head);w.writerows(rows)
@@ -10,7 +10,7 @@ def wr(name,head,rows):
     os.makedirs(OUT,exist_ok=True);open(OUT+name,'w',encoding='utf-8-sig',newline='').write(f.getvalue());print(name,len(rows),'rows');return len(rows)
 def tbl(slug,n):return max(BS(open(f'/home/claude/pages/p_{slug}.html').read(),'lxml').find_all('table'),key=lambda t:len(t.find_all('tr'))).find('tbody').find_all('tr')
 def days(t):
-    m=re.search(r'(\d+) days?( or less)?',t);return int(m[1])
+    m=re.search(r'(\d[\d,]*) days?( or less)?',t);return int(m[1].replace(',',''))  # 1,378 days, not 378
 def csvs():
     R=[]
     for r in tbl('permit-wait-times',14):
@@ -18,7 +18,7 @@ def csvs():
         R.append([city,st,int(r['data-d']),days(tx1(c[3])),days(tx1(c[4])),int(tx1(c[5]).replace(',','')),tx1(sm),a])
     n1=wr('permit-wait-times.csv',['place','state','middle_wait_days','fastest_quarter_days_or_less','slowest_tenth_more_than_days','permits_counted','note','source'],R);tot=sum(r[5] for r in R)
     R=[]
-    for r in tbl('permit-shot-clock-laws',19):
+    for r in tbl('permit-shot-clock-laws',25):
         c=r.find_all(['td','th']);R.append([tx1(x) for x in c]+[c[-1].a['href']])
     n2=wr('permit-deadline-laws.csv',['state','covers','deadline','clock_starts','if_late','law','source'],R)
     R=[]
@@ -39,11 +39,11 @@ def csvs():
     n4=wr('permit-project-reviews.csv',['place','state_or_country','record','year','what_it_says','source'],R)
     return n1,n2,n3,n4,tot
 def data():
-    n1,n2,n3,n4,tot=csvs();assert (n1,n2,n3,n4)==(14,19,124,9) and tot==7632,(n1,n2,n3,n4,tot)
+    n1,n2,n3,n4,tot=csvs();assert (n1,n2,n3,n4)==(14,25,124,9) and tot==7632,(n1,n2,n3,n4,tot)
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
         'Small sample. New York City has only 26 permits in it. Kansas City\'s records run from May 2024 to May 2025. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
-       ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. Each law was read twice.',
+       ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. We read 19 of the laws twice, and the six we added on December 28, 2026 once.',
         ['Who and what the law covers','How many days, and what starts the clock','What happens on a miss, with a link to the law'],
         'A state that is not in the file was not checked. That does not mean it has no law. Laws change, so open the link before you rely on a row.','/permit-shot-clock-laws/','See the map'),
        ('software','Which government uses which software','permit-software-by-government.csv',n3,f'{n3} cities, counties and states, and the permit software each one names on its own page or record.',
@@ -52,7 +52,7 @@ def data():
        ('reviews','What official reviews found','permit-project-reviews.csv',n4,f'{n4} public reviews of permit and license projects, from 2015 to 2026.',
         ['Place, record and year','One or two facts on cost, time or results','A link to the record'],
         'Auditors look for problems, and most reports describe a past moment. Nine records are not a study.','/permit-system-lessons-learned/','Read the lessons')]
-    ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2026-12-27','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
+    ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2026-12-28','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
     ld=json.dumps(ld);assert '<' not in ld and '&' not in ld
     B=page('Permit data you can use',"Four free files on wait times, deadline laws, software and past projects. Put them in your report, your council memo or your class.",sc('market')+'\n\n<!-- wp:html -->\n<script type="application/ld+json">'+ld+'</script>\n<!-- /wp:html -->\n\n'+
      '\n\n'.join(grp(h(t,anchor=i)+'\n\n'+p(d)+'\n\n'+ls(cols_)+'\n\n'+p('<strong>Know the limits:</strong> '+w)+'\n\n'+btns([(f'Download {n} rows',U+f),(lt,lu)]),bg='secondary' if k%2 else 'accent-2') for k,(i,t,f,n,d,cols_,w,lu,lt) in enumerate(S))+'\n\n'+
