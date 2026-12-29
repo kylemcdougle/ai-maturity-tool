@@ -111,3 +111,18 @@ A new page gets the town picture until its page ID is added to `PH`. New briefs 
 
 Tests: `t_op.py` (every opener), `t_co.py` (scroll photos), `t_fit.py` (words fit), `t_con2.py` (word contrast), `t_pace.py` (smoothness), `t_fall.py` (fallbacks), then `sweep.py` and `axe.py`.
 
+
+
+## Adding a state to the deadline laws
+
+1. Add the row in pages/content13.py and change the counts in its assert line.
+2. Change the number of states in content15.py, content20.py, content21.py, content23.py and redesign/shell.py.
+3. Build: `python3 content13.py`, `content23.py clock`, `content20.py bills`, `content21.py data`, then content15.py and content9.py for the free tools page.
+4. Test with redesign/t13.py. It checks every due date against a separate count.
+5. Publish pages 83, 90, 426, 450 and 558 and all five header parts. Push `data/` to `main` (use a second worktree at /home/claude/mainwt).
+
+The page is built with mini.mjs and is about 63.6 KB. The limit is 65 KB, so the next few states will need shorter text.
+
+## Before you publish a rebuilt page
+
+Compare it with the live copy first. Some pages were fixed by hand after they were built, and a rebuild can undo that. On December 28, 2026 this nearly undid a fix on the staffing calculator.
