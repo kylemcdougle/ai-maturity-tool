@@ -9,7 +9,7 @@ Cincinnati,OH,64,53,294,145,New building permits under the residential code.,htt
 Montgomery County,MD,69,40,237,351,New single-family houses. Townhouses are left out.,https://data.montgomerycountymd.gov/d/m88u-pqki
 Chicago,IL,69,45,184,244,"New construction permits that say ""single family.""",https://data.cityofchicago.org/d/ydr8-5enu
 Seattle,WA,167,119,382,1212,"Includes duplexes, because the city groups them.",https://data.seattle.gov/d/76t5-zqzr
-Los Angeles,CA,265,138,378,652,"Leaves out 1,002 wildfire rebuilds, which had a middle wait of 118 days.",https://data.lacity.org/d/pi9x-tg5x
+Los Angeles,CA,265,138,1378,652,"Leaves out 1,002 wildfire rebuilds, which had a middle wait of 118 days.",https://data.lacity.org/d/pi9x-tg5x
 Honolulu,HI,326,155,908,675,Older data: permits issued July 2024 to June 2025.,https://data.honolulu.gov/d/4vab-c87q
-San Francisco,CA,356,192,939,22,"Only 22 permits, so one slow project can move the number.",https://data.sf.gov/d/i98e-djp9
-New York City,NY,448,226,329,26,Only 26 permits. Counted from first filing to first permit.,https://data.cityofnewyork.us/d/w9ak-ipjd
+San Francisco,CA,356,192,1939,22,"Only 22 permits, so one slow project can move the number.",https://data.sf.gov/d/i98e-djp9
+New York City,NY,448,226,1329,26,Only 26 permits. Counted from first filing to first permit.,https://data.cityofnewyork.us/d/w9ak-ipjd
