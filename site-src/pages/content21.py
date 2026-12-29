@@ -43,7 +43,7 @@ def data():
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
         'Small sample. New York City has only 26 permits in it. Kansas City\'s records run from May 2024 to May 2025. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
-       ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. We read 19 of the laws twice, and the six we added on December 28, 2026 once.',
+       ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. We read 22 of the laws twice. We read Hawaii, Idaho and Massachusetts once.',
         ['Who and what the law covers','How many days, and what starts the clock','What happens on a miss, with a link to the law'],
         'A state that is not in the file was not checked. That does not mean it has no law. Laws change, so open the link before you rely on a row.','/permit-shot-clock-laws/','See the map'),
        ('software','Which government uses which software','permit-software-by-government.csv',n3,f'{n3} cities, counties and states, and the permit software each one names on its own page or record.',
