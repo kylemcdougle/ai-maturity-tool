@@ -37,6 +37,7 @@ Paths in the scripts start with /home/claude, so keep them there.
 | permit-deadline-tracker | 558 | `python3 content23.py clock` | build/clock.js, plus the file reading in build/card.js |
 | permit-report-card | 376 | `python3 content17.py` | build/card.js |
 | permit-shot-clock-laws | 83 | `python3 content13.py` | in content13.py |
+| dark history hub and eight stories | 616, 618 to 625 | `python3 content24.py` writes p_dark-NAME.html. Pictures: `PYTHONPATH=/home/claude/dark python3 /home/claude/dark/art.py` after copying `site-src/dark` to /home/claude/dark | none, text only |
 | start-here | 338 | `python3 content10.py` | in content10.py |
 | free-tools | 90 | `python3 content15.py && python3 content9.py`, then publish `q_free-tools.html` | in content15.py |
 | games | 113 | `python3 content9.py`, then publish `q_games.html` | in content9.py |

@@ -88,7 +88,7 @@ dict(k='st-francis-dam-state-review',art='dam',h1='The dam the state did not hav
   L('History of California Dam Safety','https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History')+', California Department of Water Resources. The commission’s finding and the 1929 program. Counts of the dead run from about 425 to more than 450.'],
  q='Who outside the team can say stop on the projects we build ourselves?',gap='A 1917 safety law existed. This dam was exempt.',chg='A state dam safety program, set up in August 1929.',yr='1928',pl='Southern California'),
 dict(k='new-london-school-explosion-license',art='gas',h1='The gas line that no one could smell',
- seo='New London school explosion: why gas smells | G3C',desc='A 1937 school explosion in Texas led to a law that gas must smell and a law to license engineers. It started with a small change to save money.',
+ seo='New London explosion: the law that made gas smell | G3C',desc='A 1937 school explosion in Texas led to a law that gas must smell and a law to license engineers. It started with a small change to save money.',
  ex='A school changed its gas line to save $300 a month. Two Texas laws came after.',
  open='On March 18, 1937, a shop teacher in New London, Texas, switched on a sander. Gas had filled the space under the school. It had no smell, so no one knew. Close to 300 students and teachers died.',
  core=['The school had changed its gas two months before. Until January, it bought gas from a utility. Then plumbers tapped a waste gas line from a gasoline company. It saved about $300 a month.',
@@ -155,4 +155,4 @@ if __name__=='__main__':
         fk=grade(t);ok=25<=a<=40 and 120<=b<=160 and 25<=c<=50 and fk<=8 and len(s['desc'])<=155 and len(s['seo'])<=62
         bad+=not ok;print('OK ' if ok else 'BAD',s['k'],a,b,c,'grade',round(fk,1),'desc',len(s['desc']),'title',len(s['seo']))
         save('dark-'+s['art'],story(s))
-    save('dark-hub',hub(int(sys.argv[1]) if len(sys.argv)>1 else 0));print('bad',bad)
+    save('dark-hub',hub(int(sys.argv[1]) if len(sys.argv)>1 else 616));print('bad',bad)
