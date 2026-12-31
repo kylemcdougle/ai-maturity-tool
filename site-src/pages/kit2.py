@@ -23,3 +23,32 @@ def app(slug,inner,js,css='',data={},mini=False):
     base=open('/home/claude/build/base.js').read()
     full='var PAGE='+json.dumps(slug)+';'+base+''.join(f'var {k}={json.dumps(v)};' for k,v in data.items())+js
     return '<!-- wp:html -->\n<style>'+CSS+CSS2+css+'</style>\n<div id="tk">'+inner+'</div>\n<script>(function(){'+plain(full,slug,mini)+'})();</script>\n<!-- /wp:html -->'
+
+def purge(css,used):
+    """Drops style rules whose class or id is nowhere on the page or in its code."""
+    out='';i=0
+    while i<len(css):
+        j=css.find('{',i)
+        if j<0:break
+        n=1;k=j+1
+        while n:n+=(css[k]=='{')-(css[k]=='}');k+=1
+        sel,body=css[i:j].strip(),css[j+1:k-1];i=k
+        if sel.startswith('@media'):
+            b=purge(body,used);out+=sel+'{'+b+'}' if b else '';continue
+        if sel.startswith('@'):out+=sel+'{'+body+'}';continue
+        keep=[x for x in re.split(r',(?![^(]*\))',sel) if all(re.search(r'(?<![\w-])'+re.escape(w)+r'(?![\w-])',used) for w in re.findall(r'[.#]([a-zA-Z][\w-]*)',re.sub(r':(?:is|not|where)\([^)]*\)','',x)))]
+        if keep:out+=','.join(keep)+'{'+body+'}'
+    return out
+def slim(B):
+    """Saves 4 to 5 KB on a page that is close to the 65,000 byte limit. Runs of plain headings, paragraphs and lists become one HTML block, their shared size moves to the tool's own style, and style rules the page never uses are dropped. The page looks the same."""
+    P=r'<!-- wp:(?:paragraph|heading|list)(?: [^\n]*?)? -->\n(?:<p[ >]|<h[23][ >]|<[uo]l[ >])(?:(?!<!-- /?wp:(?!list-item)).)*?<!-- /wp:(?:paragraph|heading|list) -->'
+    H=' style="font-size:clamp(26px, 3.6vw, 38px);line-height:1.2"';i=B.index('</script>');T=B[i:]
+    def one(m):
+        t=re.sub(r'<!-- /?wp:[^\n]*?-->\n?','',m.group(0));t=re.sub(r'\n\s*\n+','\n',t).replace(' style="font-size:18px;line-height:1.6"','').replace(H,'').strip()
+        return '<!-- wp:html -->\n'+t+'\n<!-- /wp:html -->'
+    T=re.sub(P+r'(?:\s*'+P+')*',one,T,flags=re.S);B=B[:i]+T
+    a=B.index('<style>')+7;b=B.index('</style>',a);css='#tk~.wp-block-group :is(p,ul,ol){font-size:18px;line-height:1.6}#tk~.wp-block-group h2{font-size:clamp(26px,3.6vw,38px);line-height:1.2}'+purge(B[a:b],'tk '+B[b:])
+    # the date box repeats the look of the text box, so let them share it
+    d='display:block;width:100%;margin-top:6px;font:500 17px/1.35 var(--ps);color:#1d2170;background:#ffe14d;border:3px solid #1d2170;border-radius:6px;'
+    if '#tk input[type=date]{'+d in css and '#tk input[type=text],' in css:css=css.replace('#tk input[type=date]{'+d+'padding:9px 12px;min-height:50px;','#tk input[type=date]{padding:9px 12px;').replace('#tk input[type=text],','#tk input[type=text],#tk input[type=date],',1)
+    return B[:a]+css+B[b:]

@@ -43,7 +43,7 @@ with S() as p:
     for q in('**/g3c.io/**','**/fonts.g*/**'):g.route(q,lambda r:r.abort())
     U='http://localhost:8131/loc/permit-report-card.html';g.goto(U)
     def got():
-        t=g.eval_on_selector_all('#rc .tl div','a=>a.map(x=>[x.firstChild.textContent,x.lastChild.textContent])');n=int(re.search(r'([\d,]+) permits',g.inner_text('#rc .hd p')).group(1).replace(',',''))
+        t=g.eval_on_selector_all('#rc .tl div','a=>a.map(x=>[x.firstChild.textContent,x.lastChild.textContent])');n=int(re.search(r'([\d,]+) permits',g.inner_text('#rc .hd h2+p')).group(1).replace(',',''))
         f=lambda s:float(s.replace(',','').replace('%',''));l=re.search(r'([\d,]+) past',t[3][1]);return dict(n=n,m=f(t[0][0]),p=f(t[1][0]),pc=f(t[2][0]),o=f(t[3][0]),l=int(l.group(1).replace(',','')) if l else 0)
     print('sample',got(),g.inner_text('#tkM'));print(g.inner_text('#rc')[:900])
     for f,o in(('us.csv',o1),('iso.csv',o2),('eu.csv',o3),('long.tsv',o4),('x.xlsx',o1),('big.csv',o5)):

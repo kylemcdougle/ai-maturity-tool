@@ -126,6 +126,10 @@ python3 t18a.py   # staffing. t18b memo, t18c due dates, t18d checklist and mess
 
 `axe.py` checks accessibility with axe-core, a free tool by Deque. Leave out SLUG to check every page, about 2 minutes. It prints what is wrong and where, and saves the details in `a11y/report.json`. It cannot replace a person with a screen reader, so do not say a page "meets WCAG" because it passed.
 
+`t26.py` and `t27.py` test the permit clock. The first compares 1,050 due dates with a separate count. The second brings in a real list of open permits, says who has the next move, and does it again the next Monday. It needs a CSV file: `python3 t27.py FILE`. We used 900 open permits from Seattle (data.seattle.gov/resource/76t5-zqzr.csv, statuses Reviews In Process, Corrections Required, Awaiting Information and Additional Info Requested, applied after June 1, 2026).
+
+When a page is close to 65,000 bytes, wrap it in `slim()` from `pages/kit2.py` before you save it. It cut about 4,000 bytes from the permit clock and the page looks the same. The live site hides the browser's own arrow on sections that open and close, so `shell.py` draws one.
+
 ## Broken links
 
 A GitHub job checks every link on the live site on Wednesdays and writes `reports/links.md` on this branch. Read it before the Thursday check-up. "Broken" means the page is gone. "Could not tell" means the site turned a script away or was slow, so open those by hand. The job is in `.github/workflows/links.yml` on `main`.

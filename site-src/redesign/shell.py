@@ -34,6 +34,7 @@ body{{background:#fff;color:#1d2170;font-family:var(--ps);-webkit-font-smoothing
 #page a:not([class]){{color:inherit;text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-color:#d9342a}}#page a:not([class]):hover{{background:#ffe14d}}
 #page :is(p,.wp-block-list li,td,h3) a:not([class]){{text-decoration-line:underline!important}}
 #page :focus-visible{{outline:4px solid #d9342a;outline-offset:3px}}
+#page summary{{list-style:none}}#page summary::-webkit-details-marker{{display:none}}#page summary::before{{content:"";display:inline-block;border:solid transparent;border-width:7px 0 7px 11px;border-left-color:currentColor;margin-right:10px;vertical-align:-1px;transition:transform .15s}}#page details[open]>summary::before{{transform:rotate(90deg)}}
 #page .wp-block-button__link{{border-radius:6px!important;font-weight:800;background:#1d2170;color:#fff;border:0;transition:transform .08s}}#page .wp-block-button__link:hover{{background:#d9342a!important;color:#fff!important}}#page .wp-block-button__link:active{{transform:translateY(3px)}}
 #page .wp-block-image img{{border-radius:8px!important}}
 #page .wp-block-table table{{border-collapse:collapse;border:0}}#page .wp-block-table th{{text-align:left;border:0;border-bottom:3px solid #1d2170;padding:10px 12px 10px 0;font-weight:800}}#page .wp-block-table td{{border:0;border-bottom:1px solid #b9c0e4;padding:12px 12px 12px 0;vertical-align:top}}
