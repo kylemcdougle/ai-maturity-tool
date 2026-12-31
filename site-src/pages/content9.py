@@ -42,7 +42,7 @@ B1=fill(brief,dict(SCENE='deadline',TITLE='Tennessee puts plan reviews on a cloc
 OUT={'briefs':hub,'tpl_brief':brief,'tpl_workbook':work,'tpl_game':game,'brief_tn':B1}
 # hub sections that fill themselves
 def addlist(slug,parent,title,empty):
-    t=open(f'p_{slug}.html').read();s=grp(h(title)+'\n\n'+qlist(parent,empty,parent),size='1100px',bg='secondary');m=subband();assert t.count(m)==1,(slug,t.count(m));return t.replace(m,s+'\n\n'+m)
+    t=open(f'p_{slug}.html').read();s=grp(h(title)+'\n\n'+qlist(parent,empty,parent),size='1100px',bg='secondary');m=subband();t=t.replace(m.replace(',"anchor":"mail"}','}').replace(' id="mail"',''),m);assert t.count(m)==1,(slug,t.count(m));return t.replace(m,s+'\n\n'+m)
 OUT['free-tools']=addlist('free-tools',90,'New every month','We add a new workbook each month. It will show up right here.')
 OUT['games']=addlist('games',113,'New every month','We add a new game each month. It will show up right here.')
 for k,t in OUT.items():open(f'q_{k}.html','w').write(t);print(k,len(t.encode()),hashlib.sha256(t.encode()).hexdigest())

@@ -1,0 +1,8 @@
+# share picture (1200x630) for the portfolio page: the finished building from the film, frame .82
+from playwright.sync_api import sync_playwright as S
+import base64
+f=lambda p:base64.b64encode(open(p,'rb').read()).decode()
+D='/home/claude/redesign/node_modules/@fontsource/dela-gothic-one/files/dela-gothic-one-latin-400-normal.woff2';P='/home/claude/redesign/node_modules/@fontsource-variable/public-sans/files/public-sans-latin-wght-normal.woff2'
+with S() as p:
+    b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page(viewport={'width':1200,'height':630})
+    g.set_content(f'''<style>@font-face{{font-family:D;src:url(data:font/woff2;base64,{f(D)})}}@font-face{{font-family:Q;font-weight:100 900;src:url(data:font/woff2;base64,{f(P)})}}body{{margin:0;width:1200px;height:630px;position:relative;background:url(data:image/png;base64,{f('/home/claude/redesign/o/film082.png')}) 50% 46%/cover;overflow:hidden}}i{{position:absolute;inset:0;background:linear-gradient(90deg,rgba(6,7,24,.93),rgba(6,7,24,.86) 30%,rgba(6,7,24,.52) 50%,rgba(6,7,24,.06) 70%,rgba(6,7,24,0) 80%)}}h1{{position:absolute;left:64px;bottom:132px;width:620px;margin:0;color:#fff;font:400 64px/1.08 D}}p{{position:absolute;left:64px;bottom:58px;margin:0;color:#ffe14d;font:800 26px/1.3 Q}}b{{position:absolute;left:64px;top:60px;background:#1d2170;color:#ffe14d;font:400 40px/1 D;padding:14px 20px;border-radius:8px}}</style><i></i><b>G3C</b><h1>Kyle McDougle:<br>things I<br>have built</h1><p>Government tech and AI tools you can try</p>''');g.wait_for_timeout(600);g.screenshot(path='/home/claude/redesign/o/g3c-share-portfolio.jpg',type='jpeg',quality=88);b.close()

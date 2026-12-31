@@ -6,7 +6,7 @@ The files that build g3c.io pages. The live site is on WordPress.com (site 26000
 
 ```bash
 git clone -b site-files https://github.com/kylemcdougle/ai-maturity-tool /home/claude/ai-maturity-tool
-cp -r /home/claude/ai-maturity-tool/site-src/{build,pages,redesign,kit,map,film} /home/claude/
+cp -r /home/claude/ai-maturity-tool/site-src/{build,pages,redesign,kit,map,film,dark,podcast} /home/claude/
 cd /home/claude/build && npm i
 cd /home/claude/redesign && npm i @fontsource/dela-gothic-one @fontsource-variable/public-sans && npm i --save-exact axe-core@4.14.1
 pip install playwright openpyxl --break-system-packages
@@ -46,22 +46,36 @@ Paths in the scripts start with /home/claude, so keep them there.
 
 Each command writes `pages/p_SLUG.html` and prints its size and SHA-256. Send that file as the page's content. Keep it under 65,000 bytes.
 
-`pack.sh` copies changed files from /home/claude back into this folder. Run it, then commit and push to site-files.
+`bash pack.sh /path/to/site-files/site-src` copies the working folders from /home/claude back into this folder. Run it, look at `git status`, then commit and push to site-files.
 
-Shared parts: `build/base.js` (number reading, saving, sample warnings, Word and print), `pages/kit2.py` (styles and form pieces), `redesign/shell.py` (menu, colors, footer), `redesign/home.py` (home page).
+Shared parts: `build/base.js` (number reading, saving, sample warnings, Word and print), `pages/kit2.py` (styles and form pieces), `redesign/shell.py` (menu, colors, footer), `redesign/home.py` (home page), `pages/portfolio.py` (portfolio).
 
 The menu lives in five saved header parts. Update all five with the same `header.html`: header-53de97adeb14, header, header-04c2472bbedd, header-8ade1eeba289, header-008066f1bc16. Then `footer`.
 
-## The home page and its film
+## The home page: the permit walk
 
-Since December 28, 2026 the home page plays a film as you scroll: an empty lot becomes a finished building, and the last picture is Permit 412 on the door. `redesign/home.py` builds the page, `redesign/film.js` plays the film, `redesign/film.sh` builds both and the test copy. `home_walk.py` and `scene.lines.js` are the old cartoon walk.
+Kyle likes Permit 412 better than the building, so since December 31, 2026 the home page is the cartoon walk again. A town goes on the permit, and the permit walks through seven stops as you scroll.
 
+- `redesign/home.py` builds the page and writes `home.html`. `redesign/scene.lines.js` is the 3D scene. It loads three.js 0.160.1 from jsdelivr and sits in a `text/plain` script, so WordPress leaves its `<` and `&` alone.
+- On phones the camera measures the free space above each card, so the whole permit shows. `FO` holds that space, `CF` how much room each stop needs.
+- People whose browser has no 3D graphics, or cannot reach jsdelivr, see still pictures (`g3c-walk-NAME.webp`). The class `flat` on `#tour` means the pictures are showing.
+- Claude's cloud browser has no 3D graphics, so it always shows the pictures. To check the live page, fetch the served HTML, turn it into a file with `served.py`, then run `t_served.py FILE PREFIX`. That runs the live code in a browser that has 3D.
+- Tests: `t_walk.py` (every stop), `t_walk2.py` (scrolling, saving, tapping the permit, less motion, no library, no JavaScript), `t_walk3.py W H FROM TO N` (frames between stops), `t_hero.py` (first screen on six sizes). They need `npm i --no-save three@0.160.1`.
+
+## The portfolio page and the building film
+
+`pages/portfolio.py` builds page 636 and writes `p_portfolio.html`. An empty lot becomes a finished building while the page says how things get built. The last picture is Permit 412, issued to the name in `data-name`.
+
+- `redesign/film.js` plays the film, `redesign/film.sh` builds the player, the page and the test copy. `TT` in film.js says which part of the film belongs to which stop.
 - The film is two files on `main`, `media/g3c-film-wide.bin` (6.9 MB, 1280 by 720) and `media/g3c-film-tall.bin` (3.4 MB, 576 by 1024, for phones). Each holds 199 AVIF pictures, rough ones first, so the page can play after about half a megabyte.
 - The still pictures are in `files/film/` and in the media library as g3c-film-NAME.webp. People who ask for less motion or save data, and browsers that cannot play the film, see these instead.
 - To change the film: `pip install bpy OpenEXR brotli --break-system-packages`, make `dela.ttf` and `ps.ttf` from the font packages with fontTools, then `film/still.py 0.5 640 360 12` for a test picture. `film/run.sh` renders everything: about 2.5 hours on two processors. `film.py l 100 87` and `film.py p 100 87` add the last in-between pictures. `build.py l 46` and `build.py p 44` make the two files.
 - Everything in the film was modeled for G3C. No stock pictures, no AI video and no outside logos.
-- Test with `t_film2.py` (scrolling, saving, no film, no JavaScript, less motion) and `t_con.py 390 780` (contrast of the words over the film; keep it at 4.5 or more).
+- Test with `t_pf.py` (every stop, scrolling, less motion, no film, no JavaScript, print) and `t_con.py 1440 810 portfolio` (contrast of the words over the film; keep it at 4.5 or more).
 - A new film needs a new file name, because browsers keep the old one for a while.
+- Facts about Kyle on this page are only the ones he approved. The words on the ten project cards are in `S`.
+- The WordPress tool refused to send `p_portfolio.html` as a file on December 31, 2026, because its scanner took something in it for a password. Nothing in it is secret. Paste the text into the call instead, then compare the saved page with the file.
+- The home page as it was with the film: WordPress revision 655 of page 21, and commit aff7bc2 of this branch.
 
 ## Rules for the code
 
@@ -104,8 +118,8 @@ Every page except the games and the "page not found" page opens with a realistic
 2. `cd film && python3 office.py NAMES 1440 810 36 f` draws them, about 4 minutes each on 2 cores. Use `480 270 12 q` for a quick look.
 3. `python3 pgrade.py NAMES` colors them and writes `g3c-photo-NAME.webp` and `g3c-photo-NAME-depth.webp`. The shot `about` becomes `stamps` and `contact` becomes `letter`.
 4. `redesign/shell.py`: `PH` says which page gets which picture, `PHX` where to look on a computer and on a phone, `TOON` which pages keep the cartoons. Run it to write `header.html`, then save that in all five header parts.
-5. `pages/company.py` writes Services, About, Contact and Schedule a chat. It reads the saved live copies (`files/before-dec-28/live_*.html`, expected in /home/claude).
-6. `redesign/p3d.js` moves the pictures with the depth maps on those four pages. It turns itself off on slow computers, with reduced motion and with data saver. Convert with `node build/plain.mjs p3d.js p3d.min.js`, then run company.py again.
+5. Services, About, Contact and Schedule a chat: edit `pages/p_services.html`, `p_about.html`, `p_contact.html` and `p_calendar.html` by hand. The words changed on the live site on December 31, 2026. `pages/company.py` made the first version and would bring the old words back, so it stops unless you add `--old`.
+6. `redesign/p3d.js` moves the pictures with the depth maps on those four pages. It turns itself off on slow computers, with reduced motion and with data saver. Convert with `node build/plain.mjs p3d.js p3d.min.js`, then paste the new code into those four pages.
 7. `redesign/share.py` draws the 1200x630 share pictures for those pages.
 
 A new page gets the town picture until its page ID is added to `PH`. New briefs get the book stack by themselves.

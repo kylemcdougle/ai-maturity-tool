@@ -1,5 +1,6 @@
 # Services, About, Contact and Schedule a chat: realistic pictures that stack as you scroll
-import hashlib,re
+import hashlib,re,sys
+if '--old' not in sys.argv:sys.exit('STOP: the words on these four pages changed on the live site on December 31, 2026. Edit p_about.html, p_services.html, p_contact.html and p_calendar.html by hand. This script would bring back the older words. Add --old only to see how they were built.')
 U='/wp-content/uploads/2026/12/g3c-photo-'
 P3D=open('/home/claude/redesign/p3d.min.js').read()
 assert '<' not in P3D and '&' not in P3D

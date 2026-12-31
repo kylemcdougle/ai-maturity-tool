@@ -43,7 +43,7 @@ def det(q,a):
     return h(q,3,'21px','1.3')+'\n\n'+p(a)
 SUBF='<!-- wp:jetpack/subscriptions {"subscribePlaceholder":"Your work email","showSubscribersTotal":false,"buttonOnNewLine":true,"submitButtonText":"Sign me up","buttonBackgroundColor":"contrast","textColor":"secondary","borderRadius":30,"padding":16} /-->'
 def subband(line='Get the next free tool, guide or game first.'):
-    return grp(h(line,size='clamp(28px, 4.2vw, 46px)',lh='1.15')+'\n\n'+p('One short email when there is something new. It is free, and you can leave any time.')+'\n\n'+SUBF,bg='base',top='64px',bot='80px')
+    return grp(h(line,size='clamp(28px, 4.2vw, 46px)',lh='1.15',anchor='mail')+'\n\n'+p('One short email when there is something new. It is free, and you can leave any time.')+'\n\n'+SUBF,bg='base',top='64px',bot='80px')
 def page(h1,lead,body,image=None,after='',hero='primary',sub=True,herobtn=''):
     head='<!-- wp:template-part {"slug":"header-53de97adeb14","area":"header","tagName":"div","className":"www-g3c-io-template-part","theme":"www-g3c-io"} /-->'
     foot='<!-- wp:template-part {"slug":"footer","area":"footer","tagName":"div","className":"www-g3c-io-template-part","theme":"www-g3c-io"} /-->'

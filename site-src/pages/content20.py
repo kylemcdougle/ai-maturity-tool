@@ -63,7 +63,7 @@ def bills():
     save('permit-bills-to-watch-2027',B)
 
 # ---------------- lessons learned
-CAA='https://information.auditor.ca.gov/reports/summary/2014-116';SDA='https://www.sandiego.gov/sites/default/files/19-011_accela.pdf';MCA='https://www.montgomerycountymd.gov/OIG/Resources/Files/PDF/IGActivity/FY2024/OIG_24-02.pdf'
+CAA='https://information.auditor.ca.gov/reports/summary/2014-116';SDA='https://www.sandiego.gov/sites/default/files/19-011_accela.pdf';MCA='https://assets.montgomerycountymd.gov/files/OIG_24-02.pdf'
 NVA='https://filetransfer.nashville.gov/Portals/0/SiteContent/InternalAudit/docs/FY2016/20150831CityworksInterimFinalReportIII.pdf';FWA='https://www.fortworthtexas.gov/files/assets/public/internal-audit/documents/archived/2017-02-03-planning-development-software-audit.pdf'
 HIA='https://data.capitol.hawaii.gov/CommitteeFiles/Special/STF/Document/County%20of%20Hawaii%20DPW%20Building%20Permit%20Process.pdf';MNA='https://www.auditor.leg.state.mn.us/sreview/mnlarsfactors.pdf';VAN='https://vancouver.ca/files/cov/internal-audit-posse-implementation-follow-up.pdf'
 BAL='https://www.baltimorecity.gov/dhcd/building-permits-help-center/resolved-issues';F18='https://guides.18f.org/derisking/state-field-guide/budgeting-tech/'

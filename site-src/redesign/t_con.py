@@ -1,13 +1,13 @@
-# worst contrast of the words over the film. usage: t_con.py W H
+# worst contrast of the words over the film. usage: t_con.py W H [slug]
 import sys,io,numpy as np
 from PIL import Image
 from playwright.sync_api import sync_playwright as S
-w,h=int(sys.argv[1]),int(sys.argv[2]);lin=lambda c:np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4)
+w,h=int(sys.argv[1]),int(sys.argv[2]);slug=sys.argv[3] if len(sys.argv)>3 else 'portfolio';lin=lambda c:np.where(c<=.04045,c/12.92,((c+.055)/1.055)**2.4)
 lum=lambda a:(lin(a/255.)@np.array([.2126,.7152,.0722]))
 with S() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox']);g=b.new_page(viewport={'width':w,'height':h})
     for q in('**/g3c.io/**','**/fonts.g*/**'):g.route(q,lambda r:r.abort())
-    g.goto('http://localhost:8131/loc/home.html');g.wait_for_timeout(2500)
+    g.goto(f'http://localhost:8131/loc/{slug}.html');g.wait_for_timeout(2500)
     H=g.evaluate("(()=>{var o=[...document.querySelectorAll('#tour .stop')].map(s=>s.offsetTop);o.push(document.querySelector('#tour').offsetHeight-innerHeight+71);return o})()")
     g.add_style_tag(content='.hid #tour .stop{opacity:0}');worst={}
     for k in range(7):
