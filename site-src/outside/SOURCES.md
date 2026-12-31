@@ -72,3 +72,25 @@ TX 247.003 (as changed in 2025): the office may not charge a review or inspectio
 FL (5): notice on the state commission's form, unchanged; at application, or by 2 p.m. two business days before the first inspection. (8)(b): office checks forms for completeness only. (22): the four parts of the audit steps are purpose and scope; criteria; processes and objections; detailed findings of noncompliance.
 GA (13)(A): report within 5 days of completion, with affidavit and fees. (22): may decline a provider with several bad reports.
 TN (k)(3)(B)(i): once an outside inspector is used, use one for the later inspections of that structure. No insurance amount in the act. Report within 10 business days after the inspection.
+IN (updated the same evening): Open States gives the text of the state's own PDFs. HEA 1005 of 2025, enrolled: https://iga.in.gov/pdf-documents/124/2025/house/bills/HB1005/HB1005.05.ENRS.pdf (chapter 2.5 read in full). HEA 1001 of 2026, enrolled: https://iga.in.gov/pdf-documents/124/2026/house/bills/HB1001/HB1001.06.ENRS.pdf (sections 18 to 20 read).
+  Sec. 13: the office must give applicants a schedule: plan reviews and inspections needed, that they may use a private provider, the timeline, fees, papers. Sec. 18: the "complete" notice must say if you can review in 7 business days and inspect within 3 business days of a written request. Sec. 25: sworn affidavit. Sec. 30: report within 5 days. Sec. 34: office immune. Sec. 35: no stricter rules.
+  2026: IC 36-7-2.5-23.5, since July 1, 2026: miss a deadline in this chapter and you forfeit and refund the regulatory fees, unless the delay was outside your control or the applicant's fault.
+  Other local permits: IC 36-7-4-1109(r): 12 business days for ministerial permits and improvement location permits; 1109(s), after December 31, 2026: a complete application that meets the rules in effect on the filing date must be granted. 1109.4: 30 days to list defects (else it counts as complete), 90 days to decide.
+
+# Nine more deadline laws, read December 31, 2026, evening (page 83, now 35 states)
+
+| State | Law | Address we read | What it says |
+|---|---|---|---|
+| AR | Fast-Track Permits Act, 14-1-504 and -505 | see above | 60 days, then approved and all fees back |
+| ME | 30-A M.R.S. 4101, 4103 | https://legislature.maine.gov/statutes/30-A/title30-Asec4103.html | 30 days from filing; no written answer is a refusal; appeal to municipal officers or board. Not zoning |
+| NY | Town Law 276(5), (6), (8) | https://www.nysenate.gov/legislation/laws/TWN/276 | Plats: hearing in 62 days, decision 62 days after it closes; matching final plat 62 days; late = approved, clerk's certificate on demand. City and village laws not read |
+| SC | 6-29-1150(A) | https://www.scstatehouse.gov/code/t06c029.php | Development plans and plats: 60 days with all documents; late = approved, letter to proceed |
+| IA | 354.8 | https://www.legis.iowa.gov/docs/code/354.8.pdf | Final plats: 60 days; no penalty in that section |
+| MO | 89.420 | https://revisor.mo.gov/main/OneSection.aspx?section=89.420 | Plats before the commission: 60 days; late = approved |
+| MT | 76-3-604 | https://archive.legmt.gov/bills/mca/title_0760/chapter_0030/part_0060/section_0040/0760-0030-0060-0040.html | Subdivisions: 5, 15, then 60 or 80 working days; late = $50 per lot per month up to the review fee |
+| ND | 40-48-21 | https://ndlegis.gov/cencode/t40c48.pdf | Plats: 30 days, hearing first; late = approved |
+| WV | 8A-5-8 | https://code.wvlegislature.gov/8A-5-8/ | Major plans: hearing in 45 days (or next meeting within 60), vote within 14 days after, hold up to 45; no penalty in that section |
+| WI | 236.11 | https://docs.legis.wisconsin.gov/document/statutes/236.11 | Plats: 90 days preliminary, 60 final; late = approved, final only if no open objection |
+
+Leads for the 15 states still gray: Alabama 11-52-32 says 30 days then approved, but we only saw a copy with a note about a later version. Louisiana R.S. 33:113, Oklahoma 11 O.S. 45-104, Kentucky KRS 100.281, New Mexico 3-20-7, Alaska AS 29.40.110 and South Dakota 11-6 may have plat clocks. None was opened. Wisconsin's home permit rule (SPS 320.09) loaded, but the part we could read names no number of days.
+Tip: the Apify fetch tool opens most state law sites. Wisconsin needs /document/statutes/NUMBER, not the long address.

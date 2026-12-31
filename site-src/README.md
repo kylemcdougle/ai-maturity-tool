@@ -176,6 +176,6 @@ Compare it with the live copy first. Some pages were fixed by hand after they we
 - `outside/SOURCES.md` lists each law, the address we read it at and the lines that matter. `outside/lsb.py` turns saved Open States searches into a short list and marks the bills that became law. That is how we found Arkansas, Arizona and New Hampshire.
 - In `outside_data.py`, "you" is the permit office. The policy turns "you" into "we". The notice for applicants also turns "they" into "you". So write whole sentences there. `<i>you</i>` marks "you" as the person something is done to, which becomes "us".
 - Tests: `t28.py` prints every paper for every state, `t28b.py` checks 144 due dates against a separate count and reads every paper for stray words, `t28c.py` makes the Word file.
-- `laws28.py` added Arkansas to page 83 by editing the finished page. Run it only once. The page has 26 states now, and `content21.py` stops if the count is not 26.
+- `laws28.py` added ten states to page 83 by editing the finished page: Arkansas, Maine, New York, South Carolina, Iowa, Missouri, Montana, North Dakota, West Virginia and Wisconsin. Each step skips itself if it is already done. The page has 35 states now, and `content21.py` stops if the count is not 35. A star on a state button means plats or development plans only. `simple_map()` makes the map outlines lighter.
 - `base.js`: a line with only `***` starts a new page in a Word file.
 - The homepage has its own list of tools, made from the menu in `shell.py`. When the menu changes, run `home.py` and publish page 21 too.
