@@ -56,6 +56,7 @@ def data():
        ('reviews','What official reviews found','permit-project-reviews.csv',n4,f'{n4} public reviews of permit and license projects, from 2015 to 2026.',
         ['Place, record and year','One or two facts on cost, time or results','A link to the record'],
         'Auditors look for problems, and most reports describe a past moment. Nine records are not a study.','/permit-system-lessons-learned/','Read the lessons')]
+    import repo_docs;repo_docs.write(S,OUT,U,D)
     ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2026-12-31','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
     ld=json.dumps(ld);assert '<' not in ld and '&' not in ld
     B=page('Permit data you can use',"Five free files on wait times, deadline laws, late-permit penalties, software and past projects. Put them in your report, your council memo or your class.",sc('market')+'\n\n<!-- wp:html -->\n<script type="application/ld+json">'+ld+'</script>\n<!-- /wp:html -->\n\n'+
