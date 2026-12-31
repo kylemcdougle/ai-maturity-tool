@@ -25,7 +25,7 @@ The files open in Excel, Google Sheets or any spreadsheet. Text is saved as UTF-
 
 ## State permit deadline laws
 
-**[permit-deadline-laws.csv](permit-deadline-laws.csv)**, 25 rows. What 25 states say about late permits. We read each law twice.
+**[permit-deadline-laws.csv](permit-deadline-laws.csv)**, 26 rows. What 26 states say about late permits. We read each law twice.
 
 | Column | What it means |
 |---|---|

@@ -7,7 +7,7 @@
 | What | File | Rows | About it |
 |---|---|---|---|
 | [How long permits take](https://g3c.io/permit-wait-times/) | [permit-wait-times.csv](data/permit-wait-times.csv) | 30 | The middle wait for a new-home permit in 30 places. It is our own math from 27,131 public permit records. |
-| [State permit deadline laws](https://g3c.io/permit-shot-clock-laws/) | [permit-deadline-laws.csv](data/permit-deadline-laws.csv) | 25 | What 25 states say about late permits. We read each law twice. |
+| [State permit deadline laws](https://g3c.io/permit-shot-clock-laws/) | [permit-deadline-laws.csv](data/permit-deadline-laws.csv) | 26 | What 26 states say about late permits. We read each law twice. |
 | [Late-permit penalties, before and after](https://g3c.io/do-penalties-make-permits-faster/) | [permit-penalty-study.csv](data/permit-penalty-study.csv) | 38 | The middle wait for a new-home permit, the year before and the year after three states added a penalty. Ten places had the penalty. The other rows are places that did not, in the same months. |
 | [Which government uses which software](https://g3c.io/permit-software-map/) | [permit-software-by-government.csv](data/permit-software-by-government.csv) | 124 | 124 cities, counties and states, and the permit software each one names on its own page or record. |
 | [What official reviews found](https://g3c.io/permit-system-lessons-learned/) | [permit-project-reviews.csv](data/permit-project-reviews.csv) | 9 | 9 public reviews of permit and license projects, from 2015 to 2026. |
