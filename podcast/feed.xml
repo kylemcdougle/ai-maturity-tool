@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+<channel>
+  <title>Dark History of Permits</title>
+  <link>https://g3c.io/briefs/dark-history-of-permits/</link>
+  <atom:link href="https://kylemcdougle.github.io/ai-maturity-tool/podcast/feed.xml" rel="self" type="application/rss+xml"/>
+  <language>en-us</language>
+  <copyright>2026 G3C</copyright>
+  <description>True stories behind the rules on your desk. A tank of molasses, a doctor with goats, a dam that nobody outside could question. Each episode is about four minutes long and ends with one thing to check in your own office. It is made for people who run permit, license and inspection offices in cities, counties and states. The voices are made by AI, and the scripts are written with help from AI and checked against the sources in the notes. General information, not legal advice.</description>
+  <itunes:author>G3C</itunes:author>
+  <itunes:owner>
+    <itunes:name>G3C</itunes:name>
+    <itunes:email>g3c@g3c.io</itunes:email>
+  </itunes:owner>
+  <itunes:image href="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-cover.jpg"/>
+  <image><url>https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-cover.jpg</url><title>Dark History of Permits</title><link>https://g3c.io/briefs/dark-history-of-permits/</link></image>
+  <itunes:category text="History"/>
+  <itunes:category text="Government"/>
+  <itunes:type>episodic</itunes:type>
+  <itunes:explicit>false</itunes:explicit>
+  <item>
+    <title>The dam the state did not have to check</title>
+    <itunes:title>The dam the state did not have to check</itunes:title>
+    <description><![CDATA[<p>The St. Francis Dam broke in 1928 and killed more than 400 people. California had a dam safety law. This dam was exempt from it.</p><p><a href="https://g3c.io/briefs/dark-history-of-permits/st-francis-dam-state-review/">Read the story and check the sources</a></p><p>Sources: <a href="https://damfailures.org/case-study/st-francis-dam-california-1928">Association of State Dam Safety Officials</a>, <a href="https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History">California Department of Water Resources</a>.</p><p>The voices in this episode are made by AI, and the script was written with help from AI. The facts were checked against the sources above. This is general information, not legal advice.</p>]]></description>
+    <link>https://g3c.io/briefs/dark-history-of-permits/st-francis-dam-state-review/</link>
+    <guid isPermaLink="false">g3c-dark-history-03</guid>
+    <pubDate>Thu, 31 Dec 2026 07:34:00 -0800</pubDate>
+    <enclosure url="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-03-st-francis-dam.mp3" length="3572318" type="audio/mpeg"/>
+    <itunes:duration>219</itunes:duration>
+    <itunes:episode>3</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:transcript url="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-03-st-francis-dam.vtt" type="text/vtt" language="en"/>
+  </item>
+  <item>
+    <title>He lost his license, so he ran for governor</title>
+    <itunes:title>He lost his license, so he ran for governor</itunes:title>
+    <description><![CDATA[<p>In 1930 Kansas took a medical license from John Brinkley, the goat gland doctor. Three days later he ran for governor. A true story about who checks a license from another state.</p><p><a href="https://g3c.io/briefs/dark-history-of-permits/goat-gland-doctor-license/">Read the story and check the sources</a></p><p>Sources: <a href="https://www.kansashistory.gov/kansapedia/john-r-brinkley/11988">Kansas Historical Society</a>, <a href="https://plainshumanities.unl.edu/encyclopedia/doc/egp.med.006.html">Encyclopedia of the Great Plains</a>, <a href="https://www.kcur.org/politics-elections-and-government/2018-08-09/the-last-time-a-kansas-gubernatorial-election-was-this-close-it-involved-goat-glands">KCUR</a>.</p><p>The voices in this episode are made by AI, and the script was written with help from AI. The facts were checked against the sources above. This is general information, not legal advice.</p>]]></description>
+    <link>https://g3c.io/briefs/dark-history-of-permits/goat-gland-doctor-license/</link>
+    <guid isPermaLink="false">g3c-dark-history-02</guid>
+    <pubDate>Thu, 31 Dec 2026 07:32:00 -0800</pubDate>
+    <enclosure url="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-02-goat-gland-doctor.mp3" length="3697710" type="audio/mpeg"/>
+    <itunes:duration>227</itunes:duration>
+    <itunes:episode>2</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:transcript url="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-02-goat-gland-doctor.vtt" type="text/vtt" language="en"/>
+  </item>
+  <item>
+    <title>The tank that was not a building</title>
+    <itunes:title>The tank that was not a building</itunes:title>
+    <description><![CDATA[<p>In 1919 a steel tank burst in Boston and killed 21 people. The city had a building department. It did not count the tank as a building.</p><p><a href="https://g3c.io/briefs/dark-history-of-permits/boston-molasses-flood-permit/">Read the story and check the sources</a></p><p>Sources: <a href="https://www.nbcnews.com/news/us-news/great-boston-molasses-flood-1919-killed-21-after-2-million-n958326">NBC News, 2019</a>, <a href="https://greatdisasters.co.uk/the-boston-molasses-flood/">Great Disasters</a>.</p><p>The voices in this episode are made by AI, and the script was written with help from AI. The facts were checked against the sources above. This is general information, not legal advice.</p>]]></description>
+    <link>https://g3c.io/briefs/dark-history-of-permits/boston-molasses-flood-permit/</link>
+    <guid isPermaLink="false">g3c-dark-history-01</guid>
+    <pubDate>Thu, 31 Dec 2026 07:30:00 -0800</pubDate>
+    <enclosure url="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-01-molasses-tank.mp3" length="4050038" type="audio/mpeg"/>
+    <itunes:duration>249</itunes:duration>
+    <itunes:episode>1</itunes:episode>
+    <itunes:season>1</itunes:season>
+    <itunes:episodeType>full</itunes:episodeType>
+    <itunes:explicit>false</itunes:explicit>
+    <podcast:transcript url="https://kylemcdougle.github.io/ai-maturity-tool/podcast/dark-history-01-molasses-tank.vtt" type="text/vtt" language="en"/>
+  </item>
+</channel>
+</rss>
