@@ -1,5 +1,5 @@
-// The building film: plays as the page scrolls. Since December 31, 2026 it opens the portfolio page (pages/portfolio.py).
-// Frames come in one file, sorted so a rough version works first. data-name is written on the permit in the last picture.
+// The building film: plays as the page scrolls. Since December 31, 2026 it opens What I do (pages/services.py).
+// Frames come in one file, sorted so a rough version works first. data-name is written on the permit in the last picture. data-t says where each stop starts in the film.
 (function(){
 var d=document,q=function(s){return d.querySelector(s)},T=q('#tour'),cv=q('#tourcv'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 var con=navigator.connection||{},flat=function(){T.classList.add('flat')};
@@ -15,7 +15,7 @@ function paper(x,K,w,h,st){
 }
 if(still||con.saveData||!cv.getContext||!window.createImageBitmap||!window.ReadableStream){flat();return}
 // ---- where each part of the page sits in the film
-var STOPS=[].slice.call(T.querySelectorAll('.stop')),TT=[0,.10,.27,.43,.57,.75,.88,1],Y=[],W=0,H=0,tall=null,X=cv.getContext('2d'),dpr=1;
+var STOPS=[].slice.call(T.querySelectorAll('.stop')),TT=(T.dataset.t||'0,1').split(',').map(Number),Y=[],W=0,H=0,tall=null,X=cv.getContext('2d'),dpr=1;
 function size(){
   var cw=cv.clientWidth,ch=cv.clientHeight;if(cw!==W||ch!==H){W=cw;H=ch;dpr=Math.min(devicePixelRatio||1,W>900?1.5:2);cv.width=Math.round(W*dpr);cv.height=Math.round(H*dpr)}
   var o=T.getBoundingClientRect().top+scrollY;Y=STOPS.map(function(s){return s.offsetTop+o-71});Y[0]=o-71;Y.push(o+T.offsetHeight-innerHeight);dirty=true;sy=-1;

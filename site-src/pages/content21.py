@@ -2,7 +2,7 @@
 from kit2 import *
 import csv,io,os
 from bs4 import BeautifulSoup as BS
-D='December 28, 2026';OUT='/home/claude/mainwt/data/';U='https://kylemcdougle.github.io/ai-maturity-tool/data/'
+D='December 31, 2026';OUT=next(d for d in('/home/claude/mainwt/data/','/home/claude/ai-maturity-tool/data/') if os.path.isdir(os.path.dirname(d.rstrip('/'))+'/.git') or os.path.isfile(os.path.dirname(d.rstrip('/'))+'/.git'));U='https://kylemcdougle.github.io/ai-maturity-tool/data/'
 tx1=lambda e:re.sub(r'\s+',' ',e.get_text(' ')).replace(' .','.').replace(' ,',',').strip()
 def wr(name,head,rows):
     f=io.StringIO();w=csv.writer(f);w.writerow(head);w.writerows(rows)
@@ -19,7 +19,8 @@ def csvs():
     n1=wr('permit-wait-times.csv',['place','state','middle_wait_days','fastest_quarter_days_or_less','slowest_tenth_more_than_days','permits_counted','note','source'],R);tot=sum(r[5] for r in R)
     R=[]
     for r in tbl('permit-shot-clock-laws',25):
-        c=r.find_all(['td','th']);R.append([tx1(x) for x in c]+[c[-1].a['href']])
+        for x in r.select('a[href^="/briefs/"]'):x.decompose()  # links to our own briefs make no sense in a spreadsheet
+        c=r.find_all(['td','th']);R.append([re.sub(r'\.\s*\.$','.',tx1(x)) for x in c]+[c[-1].a['href']])
     n2=wr('permit-deadline-laws.csv',['state','covers','deadline','clock_starts','if_late','law','source'],R)
     R=[]
     for r in tbl('permit-software-map',124):
@@ -43,7 +44,7 @@ def data():
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
         'Small sample. New York City has only 26 permits in it. Kansas City\'s records run from May 2024 to May 2025. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
-       ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. We read 22 of the laws twice. We read Hawaii, Idaho and Massachusetts once.',
+       ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. We read each law twice.',
         ['Who and what the law covers','How many days, and what starts the clock','What happens on a miss, with a link to the law'],
         'A state that is not in the file was not checked. That does not mean it has no law. Laws change, so open the link before you rely on a row.','/permit-shot-clock-laws/','See the map'),
        ('software','Which government uses which software','permit-software-by-government.csv',n3,f'{n3} cities, counties and states, and the permit software each one names on its own page or record.',
@@ -52,7 +53,7 @@ def data():
        ('reviews','What official reviews found','permit-project-reviews.csv',n4,f'{n4} public reviews of permit and license projects, from 2015 to 2026.',
         ['Place, record and year','One or two facts on cost, time or results','A link to the record'],
         'Auditors look for problems, and most reports describe a past moment. Nine records are not a study.','/permit-system-lessons-learned/','Read the lessons')]
-    ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2026-12-28','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
+    ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2026-12-31','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
     ld=json.dumps(ld);assert '<' not in ld and '&' not in ld
     B=page('Permit data you can use',"Four free files on wait times, deadline laws, software and past projects. Put them in your report, your council memo or your class.",sc('market')+'\n\n<!-- wp:html -->\n<script type="application/ld+json">'+ld+'</script>\n<!-- /wp:html -->\n\n'+
      '\n\n'.join(grp(h(t,anchor=i)+'\n\n'+p(d)+'\n\n'+ls(cols_)+'\n\n'+p('<strong>Know the limits:</strong> '+w)+'\n\n'+btns([(f'Download {n} rows',U+f),(lt,lu)]),bg='secondary' if k%2 else 'accent-2') for k,(i,t,f,n,d,cols_,w,lu,lt) in enumerate(S))+'\n\n'+
