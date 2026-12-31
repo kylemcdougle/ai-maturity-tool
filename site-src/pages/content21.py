@@ -40,7 +40,7 @@ def csvs():
     n4=wr('permit-project-reviews.csv',['place','state_or_country','record','year','what_it_says','source'],R)
     return n1,n2,n3,n4,tot
 def data():
-    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n3,n4)==(30,25,124,9) and tot==27131,(n1,n2,n3,n4,tot)
+    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n3,n4)==(30,26,124,9) and tot==27131,(n1,n2,n3,n4,tot)
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
         'Some samples are small. San Francisco has only 22 permits in it and New York City has 26. The Kansas City and Honolulu records are older. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),

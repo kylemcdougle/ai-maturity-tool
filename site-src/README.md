@@ -37,6 +37,7 @@ Paths in the scripts start with /home/claude, so keep them there.
 | permit-deadline-tracker | 558 | `python3 content23.py clock` | build/clock.js, plus the file reading in build/card.js |
 | permit-report-card | 376 | `python3 content17.py` | build/card.js |
 | permit-shot-clock-laws | 83 | `python3 content13.py` | in content13.py |
+| outside plan checkers | 724 | `python3 content28.py`. Facts for the 13 states are in `outside_data.py`, one copy for the cards, the policy and the notice | build/outside.js |
 | dark history hub and eight stories | 616, 618 to 625 | `python3 content24.py` writes p_dark-NAME.html. Pictures: `PYTHONPATH=/home/claude/dark python3 /home/claude/dark/art.py` after copying `site-src/dark` to /home/claude/dark | none, text only |
 | start-here | 338 | `python3 content10.py` | in content10.py |
 | free-tools | 90 | `python3 content15.py && python3 content9.py`, then publish `q_free-tools.html` | in content15.py |
@@ -169,3 +170,12 @@ The page is built with mini.mjs and is about 63.6 KB. The limit is 65 KB, so the
 ## Before you publish a rebuilt page
 
 Compare it with the live copy first. Some pages were fixed by hand after they were built, and a rebuild can undo that. On December 28, 2026 this nearly undid a fix on the staffing calculator.
+
+## Outside plan checkers and the deadline laws (December 31, 2026, evening)
+
+- `outside/SOURCES.md` lists each law, the address we read it at and the lines that matter. `outside/lsb.py` turns saved Open States searches into a short list and marks the bills that became law. That is how we found Arkansas, Arizona and New Hampshire.
+- In `outside_data.py`, "you" is the permit office. The policy turns "you" into "we". The notice for applicants also turns "they" into "you". So write whole sentences there. `<i>you</i>` marks "you" as the person something is done to, which becomes "us".
+- Tests: `t28.py` prints every paper for every state, `t28b.py` checks 144 due dates against a separate count and reads every paper for stray words, `t28c.py` makes the Word file.
+- `laws28.py` added Arkansas to page 83 by editing the finished page. Run it only once. The page has 26 states now, and `content21.py` stops if the count is not 26.
+- `base.js`: a line with only `***` starts a new page in a Word file.
+- The homepage has its own list of tools, made from the menu in `shell.py`. When the menu changes, run `home.py` and publish page 21 too.
