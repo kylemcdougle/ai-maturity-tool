@@ -1,14 +1,15 @@
 # Links on g3c.io
 
-Checked December 28, 2026 by the weekly link check. 52 pages, 793 different links.
+Checked December 31, 2026 by the weekly link check. 69 pages, 1028 different links.
 
-## Broken: 1
+## Broken: 2
 
 | Link | Answer | Found on |
 |---|---|---|
-| `https://www.polkcityia.gov/community-development` | 404 | /permit-software-map/ |
+| `https://bunkerhilltx.gov/latest-news/temporary-service-outage-online-permit-portal` | 404 | /permit-system-outage-plan/ |
+| `https://www.montgomerycountymd.gov/OIG/Resources/Files/PDF/IGActivity/FY2024/OIG_24-02.pdf` | 404 | /permit-system-lessons-learned/ |
 
-## Could not tell: 46
+## Could not tell: 56
 
 The site refused a script, was slow, or had an error of its own. Open these by hand before changing anything.
 
@@ -18,12 +19,17 @@ The site refused a script, was slow, or had an error of its own. Open these by h
 | `https://bouldercolorado.gov/plan-develop/building-permits` | 403 | /permit-software-map/ |
 | `https://data.census.gov/` | 403 | /business-friendly-states-map/ |
 | `https://empower.tylertech.com/community-development.html` | 400 | /permit-software-companies/ |
-| `https://guides.18f.gov/assets/derisking-government-tech/dist/18f-derisking-guide.pdf` | Connection failed. Check network connectivity and firewall settings | /permitting-software-total-cost/, /score-permitting-software-demo/, /software-contract-checklist-government/ |
+| `https://gov.georgia.gov/document/2026-signed-legislation/sb-447/download` | 403 | /permit-shot-clock-laws/ |
 | `https://ij.org/report/license-to-work-3/report/results/ranking-burdens-by-state/` | 403 | /business-friendly-states-map/ |
+| `https://journals.sagepub.com/doi/10.1177/87569728251340590` | 403 | /permit-office-hard-questions/ |
 | `https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1621` | 403 | /permit-shot-clock-laws/ |
 | `https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=65913.3.` | 403 | /permit-shot-clock-laws/ |
 | `https://louisvilleky.gov/government/metro-technology-services/accela` | 403 | /permit-software-map/ |
+| `https://procurement.opengov.com/portal/orlando/projects/310913/document?section=2964094` | 403 | /government-rfp-finder/ |
 | `https://raleighnc.gov/permits/services/residential-solar-photovoltaic-pv-system` | 403 | /permit-application-checklist-maker/ |
+| `https://scispace.com/papers/do-70-per-cent-of-all-organizational-change-initiatives-203owu49tn` | 403 | /permit-office-hard-questions/ |
+| `https://vancouver.ca/files/cov/internal-audit-posse-implementation-follow-up.pdf` | 403 | /permit-system-lessons-learned/ |
+| `https://water.ca.gov/Programs/All-Programs/Division-of-Safety-of-Dams/History` | 403 | /briefs/dark-history-of-permits/st-francis-dam-state-review/ |
 | `https://www.bernco.gov/planning/accela-citizen-access-portal/` | 403 | /permit-software-map/ |
 | `https://www.bls.gov/cps/cpsaat53.htm` | 403 | /licensing-board-system-plan/ |
 | `https://www.businesswire.com/news/home/20250131658671/en/Tyler-Technologies-Acquires-MyGov` | HTTP/2 protocol error. Server may not support HTTP/2 properly | /permit-software-companies/ |
@@ -35,15 +41,19 @@ The site refused a script, was slow, or had an error of its own. Open these by h
 | `https://www.chulavistaca.gov/departments/development-services/permit-information/electronic-permit` | 403 | /permit-software-map/ |
 | `https://www.clevelandheights.gov/1415/Online-Portal` | Request timed out | /permit-software-map/ |
 | `https://www.durhamnc.gov/DocumentCenter/View/47584/City-of-Durham-RFP-23-0010-for-an-Inspection-and-Planning-Solution` | 403 | /permit-software-rfp-builder/ |
+| `https://www.fortworthtexas.gov/files/assets/public/internal-audit/documents/archived/2017-02-03-planning-development-software-audit.pdf` | 403 | /permit-office-hard-questions/, /permit-system-lessons-learned/ |
 | `https://www.fredericksburgva.gov/AgendaCenter/ViewFile/Minutes/_03172026-2137` | 403 | /permit-staffing-calculator/ |
+| `https://www.gorhammaine.gov/sites/g/files/vyhlif4456/f/news/rfp_-_inspection_software_final_-_blf_revisions_92922.pdf` | 406 | /permit-software-rfp-builder/ |
 | `https://www.hanover-ma.gov/opengov` | 403 | /permit-software-map/ |
 | `https://www.jeffparish.gov/m/newsflash/Archive/Item/212?arcId=345` | 403 | /permit-software-map/ |
 | `https://www.kcmo.gov/city-hall/departments/city-planning-development` | 403 | /permit-system-outage-plan/ |
 | `https://www.kentwa.gov/departments/econ-community-dev/city-planning-copy` | 403 | /permit-software-map/ |
 | `https://www.littletonco.gov/Building-Development/eTRAKiT-Online-System` | 403 | /permit-software-map/ |
 | `https://www.marincounty.gov/contracting-opportunities` | 403 | /government-rfp-finder/ |
+| `https://www.mass.gov/doc/10th-edition-chapter-1-scope-and-administration-of-amendments/download` | 403 | /permit-shot-clock-laws/ |
 | `https://www.mass.gov/doc/commbuys-home-page-bid-count/download` | 403 | /government-rfp-finder/ |
 | `https://www.mercatus.org/regsnapshots24` | 403 | /business-friendly-states-map/ |
+| `https://www.mtas.tennessee.edu/system/files/mrln/books/main/PC_1044_FAQ.pdf` | Connection failed. Check network connectivity and firewall settings | /briefs/tennessee-plan-review-clock/, /permit-shot-clock-laws/ |
 | `https://www.murfreesborotn.gov/2808/Cityworks-Project-Portal` | 403 | /permit-software-map/ |
 | `https://www.oecd.org/en/topics/ai-principles.html` | 403 | /ai-maturity-assessment-tool/ |
 | `https://www.palmdesert.gov/Home/Components/News/News/287/168` | 403 | /permit-software-map/ |
@@ -59,5 +69,6 @@ The site refused a script, was slow, or had an error of its own. Open these by h
 | `https://www.sussexwi.gov/Home/Components/RFP/RFP/96` | 403 | /government-rfp-finder/ |
 | `https://www.tn.gov/generalservices/procurement/central-procurement-office--cpo-/supplier-information/request-for-proposals--rfp--opportunities1.html` | 403 | /government-rfp-finder/ |
 | `https://www.tredyffrin.gov/News-articles/New-Online-Permitting-System-Launching-January-13-2025` | 403 | /permit-software-map/ |
+| `https://www.tshaonline.org/handbook/entries/new-london-school-explosion` | 403 | /briefs/dark-history-of-permits/new-london-school-explosion-license/ |
 | `https://www.walnutcreekca.gov/Home/Components/RFP/RFP/168` | 403 | /government-rfp-finder/ |
 
