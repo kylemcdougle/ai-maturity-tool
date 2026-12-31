@@ -56,6 +56,19 @@ The menu lives in five saved header parts. Update all five with the same `header
 
 `study/` holds the numbers behind /do-penalties-make-permits-faster/. `study/SOURCES.md` lists the address of every file we downloaded. Run `study.py`, `robust.py`, `count.py` and `check.py` in that order, then `pages/content26.py data` for the page and the data file. The words on the page lean on the numbers, so `content26.py` stops if a number changes. The raw files are not kept here.
 
+## The wait-time ranking and the house plan brief
+
+`waits/` holds the numbers behind /permit-wait-times/ and /briefs/approve-house-plans-once/. `waits/SOURCES.md` has the address and the filter for each of the 30 places, and the places we left out and why.
+
+1. Download the records again into `waits/raw/` (they are not in this repository).
+2. `python3 waits.py`, then `python3 final.py` for the ranking and `python3 plans.py` for the house plans.
+3. In `pages/`, run `python3 content27.py waits plans`. It stops if a number in the text no longer matches the data. Then run `python3 content21.py data`, which remakes the CSV file, the data page and the guide on the `main` branch (`pages/repo_docs.py`).
+4. Push `main`, publish pages 132, 703 and 450, and check the numbers on the homepage, the Portfolio page and the menu.
+
+## Short videos from data
+
+`reel/` makes the 21-second video of the house plan numbers. `reel.html` draws one frame for a given time, `render.py` films it and makes the sound, and `peek.py` saves a few frames to look at first. Serve the folder on port 8132 before you run them. The two fonts, `D.woff2` (Dela Gothic One) and `P.woff2` (Public Sans), are not in the folder. Get them from npm: @fontsource/dela-gothic-one and @fontsource-variable/public-sans.
+
 ## The home page: the permit walk
 
 Kyle likes Permit 412 better than the building, so since December 31, 2026 the home page is the cartoon walk again. A town goes on the permit, and the permit walks through seven stops as you scroll.
