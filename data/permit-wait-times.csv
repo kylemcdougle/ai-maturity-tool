@@ -1,15 +1,31 @@
 ﻿place,state,middle_wait_days,fastest_quarter_days_or_less,slowest_tenth_more_than_days,permits_counted,note,source
-Kansas City,MO,4,1,30,498,Older data: permits issued May 2024 to May 2025.,https://data.kcmo.org/d/ntw8-aacc
+Kansas City,MO,4,1,30,498,Permits issued May 2024 to May 2025.,https://data.kcmo.org/d/ntw8-aacc
+Sioux Falls,SD,5,2,21,395,"Permits marked ""New, Single Family.""",https://www.arcgis.com/home/item.html?id=73b11d64ccc44fdd84d4ac7446676813
+San Antonio,TX,9,6,84,3524,"Permits marked ""Res New Building Permit.""",https://data.sanantonio.gov/dataset/building-permits
+Alachua County,FL,14,8,50,214,Homes outside the cities. We picked them by the work description.,https://www.arcgis.com/home/item.html?id=897058ec94ff4f9cb548ca666174cf49
 Baton Rouge,LA,15,9,103,507,City-parish permits for new residential buildings.,https://data.brla.gov/d/7fq7-8j7r
 Mesa,AZ,17,12,168,642,"Permits marked ""new residential.""",https://data.mesaaz.gov/d/dzpk-hxfb
-Austin,TX,49,24,240,2141,"Permits coded ""Single Family Houses.""",https://data.austintexas.gov/d/3syk-w9eu
+Olathe,KS,18,10,69,514,"Permits marked ""Single Family.""",https://www.arcgis.com/home/item.html?id=3365b09f6c844d48a8a4e75b998e8fb9
+Wake County,NC,19,13,57,3453,Places where the county gives the permit. Includes two-family homes.,https://www.arcgis.com/home/item.html?id=5d02034e91384142b7c431901d6919a2
+Greensboro,NC,20,15,55,534,"New construction, one-family homes.",https://www.arcgis.com/home/item.html?id=7ab0dba8aaa2495c8c6b0e3a85831ca7
+Leon County,FL,21,14,62,156,Houses outside Tallahassee.,https://www.arcgis.com/home/item.html?id=2df272b3de2f4f8bbd2267c1c8d947a0
+San Marcos,TX,23,20,62,548,New single-family permits.,https://www.arcgis.com/home/item.html?id=7ed311dfe4874258a8610b3b10f41ad4
+Nashville,TN,34,19,129,1686,"Permits marked ""Single Family Residence.""",https://www.arcgis.com/home/item.html?id=2576bfb2d74f418b8ba8c4538e4f729f
+Virginia Beach,VA,39,11,232,128,"Single-family homes, picked by the work description.",https://www.arcgis.com/home/item.html?id=15292e05ab3a42d5984e6033b2f6a6d4
 Norfolk,VA,49,20,215,285,"Includes two-family homes, because the city groups them.",https://data.norfolk.gov/d/fahm-yuh4
+Austin,TX,49,24,240,2141,"Permits coded ""Single Family Houses.""",https://data.austintexas.gov/d/3syk-w9eu
+Detroit,MI,49,39,245,64,"Only 64 permits, for new one-family homes.",https://data.detroitmi.gov/datasets/building-permits
+Raleigh,NC,50,33,166,701,"Permits marked ""New Residential Dwelling.""",https://www.arcgis.com/home/item.html?id=bdfad82b15344d37beb28d7f90b6c4be
+Cape Coral,FL,53,27,203,1724,"Permits marked ""Single Family.""",https://www.arcgis.com/home/item.html?id=9d9934d4e3a24bc786eb44d4f1dd9c68
+Orlando,FL,55,34,239,893,"New building permits marked ""Residential 1/2."" Includes two-family homes.",https://data.cityoforlando.net/d/ryhf-m453
+Maricopa County,AZ,62,23,313,4383,Homes outside the cities.,https://www.arcgis.com/home/item.html?id=86909eb1ea9149308abaadba377f388f
 New Orleans,LA,64,34,256,232,"New construction, single family.",https://data.nola.gov/d/rcm3-fn58
 Cincinnati,OH,64,53,294,145,New building permits under the residential code.,https://data.cincinnati-oh.gov/d/uhjb-xac9
 Montgomery County,MD,69,40,237,351,New single-family houses. Townhouses are left out.,https://data.montgomerycountymd.gov/d/m88u-pqki
 Chicago,IL,69,45,184,244,"New construction permits that say ""single family.""",https://data.cityofchicago.org/d/ydr8-5enu
+Miami-Dade County,FL,135,70,534,582,Main permits only. Includes duplexes and townhouses.,https://www.arcgis.com/home/item.html?id=6db5f56e886446df88313ca279e59120
 Seattle,WA,167,119,382,1212,"Includes duplexes, because the city groups them.",https://data.seattle.gov/d/76t5-zqzr
 Los Angeles,CA,265,138,1378,652,"Leaves out 1,002 wildfire rebuilds, which had a middle wait of 118 days.",https://data.lacity.org/d/pi9x-tg5x
-Honolulu,HI,326,155,908,675,Older data: permits issued July 2024 to June 2025.,https://data.honolulu.gov/d/4vab-c87q
+Honolulu,HI,326,155,908,675,Permits issued July 2024 to June 2025.,https://data.honolulu.gov/d/4vab-c87q
 San Francisco,CA,356,192,1939,22,"Only 22 permits, so one slow project can move the number.",https://data.sf.gov/d/i98e-djp9
 New York City,NY,448,226,1329,26,Only 26 permits. Counted from first filing to first permit.,https://data.cityofnewyork.us/d/w9ak-ipjd
