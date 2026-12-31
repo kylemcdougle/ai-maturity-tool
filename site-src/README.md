@@ -48,9 +48,13 @@ Each command writes `pages/p_SLUG.html` and prints its size and SHA-256. Send th
 
 `bash pack.sh /path/to/site-files/site-src` copies the working folders from /home/claude back into this folder. Run it, look at `git status`, then commit and push to site-files.
 
-Shared parts: `build/base.js` (number reading, saving, sample warnings, Word and print), `pages/kit2.py` (styles and form pieces), `redesign/shell.py` (menu, colors, footer), `redesign/home.py` (home page), `pages/services.py` (What I do), `pages/content25.py` (law briefs).
+Shared parts: `build/base.js` (number reading, saving, sample warnings, Word and print), `pages/kit2.py` (styles and form pieces), `redesign/shell.py` (menu, colors, footer), `redesign/home.py` (home page), `pages/services.py` (What I do), `pages/content25.py` (law briefs), `pages/content26.py` (the penalty study).
 
 The menu lives in five saved header parts. Update all five with the same `header.html`: header-53de97adeb14, header, header-04c2472bbedd, header-8ade1eeba289, header-008066f1bc16. Then `footer`.
+
+## The penalty study
+
+`study/` holds the numbers behind /do-penalties-make-permits-faster/. `study/SOURCES.md` lists the address of every file we downloaded. Run `study.py`, `robust.py`, `count.py` and `check.py` in that order, then `pages/content26.py data` for the page and the data file. The words on the page lean on the numbers, so `content26.py` stops if a number changes. The raw files are not kept here.
 
 ## The home page: the permit walk
 

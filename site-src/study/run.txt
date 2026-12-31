@@ -1,0 +1,55 @@
+!! cut short /home/claude/study/raw/sanmarcos_2021.txt 1000
+!! cut short /home/claude/study/raw/wake_2020a.txt 2000
+!! cut short /home/claude/study/raw/raleigh_b.txt 2000
+
+===== Florida (2021, 10) share within 45 days
+  law  Orlando, FL             46d n940   in45:50% p90 106 |  51d n778   in45:44% p90 129 |  51d n893   in45:41% p90 142 |  55d n1122  in45:39% p90 163 | change +0 (-6 to +7)
+  law  Alachua County, FL      31d n346   in45:88% p90 50 |  39d n471   in45:68% p90 69 |  44d n548   in45:52% p90 73 | -- | change +5 (-5 to +10)
+  law  Leon County, FL         28d n389   in45:76% p90 69 |  28d n589   in45:78% p90 67 |  29d n285   in45:73% p90 79 | -- | change +1 (-5 to +5)
+  law  Gainesville, FL         55d n160   in45:41% p90 127 |  49d n152   in45:46% p90 112 |  91d n145   in45:15% p90 198 |  47d n28    in45:46% p90 85 | change +42 (+22 to +71)
+  none Baton Rouge, LA         24d n961   in45:75% p90 78 |  21d n1081  in45:80% p90 88 |  30d n1417  in45:69% p90 100 |  23d n896   in45:76% p90 77 | change +9 (+4 to +15)
+  none Chicago, IL             14d n269   in45:68% p90 120 |  13d n311   in45:71% p90 110 |   6d n280   in45:70% p90 128 |  28d n229   in45:60% p90 145 | change -7 (-21 to +6)
+  none Cincinnati, OH          88d n125   in45:21% p90 239 |  83d n180   in45:23% p90 294 |  87d n117   in45:28% p90 303 | 125d n130   in45:13% p90 237 | change +4 (-38 to +33)
+  none Mesa, AZ                14d n2035  in45:87% p90 55 |  16d n1997  in45:87% p90 60 |  15d n1787  in45:87% p90 54 |  15d n631   in45:87% p90 59 | change -1 (-2 to +1)
+  none Montgomery County, MD   63d n501   in45:36% p90 182 |  50d n601   in45:46% p90 149 |  73d n484   in45:30% p90 187 |  62d n415   in45:37% p90 185 | change +23 (+12 to +35)
+  none New Orleans, LA         34d n486   in45:59% p90 182 |  45d n552   in45:51% p90 145 |  68d n454   in45:32% p90 185 |  60d n217   in45:38% p90 227 | change +23 (+15 to +33)
+  none Norfolk, VA             38d n510   in45:57% p90 141 |  47d n357   in45:48% p90 182 |  69d n274   in45:37% p90 252 |  51d n294   in45:44% p90 176 | change +22 (+9 to +36)
+  none Seattle, WA            191d n463   in45:7% p90 314 | 212d n598   in45:11% p90 333 | 185d n669   in45:9% p90 308 | 172d n574   in45:13% p90 279 | change -27 (-40 to -17)
+  none Austin, TX              26d n3369  in45:69% p90 116 |  37d n4073  in45:60% p90 119 |  48d n3050  in45:48% p90 185 |  56d n1274  in45:44% p90 215 | change +11 (+5 to +18)
+  none San Marcos, TX          21d n711   in45:86% p90 57 |  27d n1361  in45:81% p90 56 |  20d n1124  in45:87% p90 56 |  34d n607   in45:71% p90 81 | change -7 (-9 to -2)
+  none Wake County, NC         34d n1944  in45:63% p90 92 |  28d n1989  in45:68% p90 99 |  31d n1866  in45:68% p90 92 |  23d n2160  in45:83% p90 64 | change +3 (-1 to +8)
+  none Raleigh, NC             62d n630   in45:32% p90 133 |  42d n814   in45:54% p90 147 |  42d n907   in45:54% p90 155 |  47d n781   in45:47% p90 124 | change +0 (-8 to +10)
+  none Greensboro, NC           6d n562   in45:89% p90 51 |   7d n421   in45:90% p90 41 |  18d n422   in45:92% p90 43 |  23d n413   in45:75% p90 81 | change +11 (+9 to +13)
+
+===== Texas (2023, 9) share within 60 days
+  law  San Antonio, TX         13d n5551  in60:88% p90 84 |  15d n3529  in60:82% p90 126 |  10d n4908  in60:92% p90 52 |   7d n4221  in60:89% p90 63 | change -5 (-9 to -3)
+  law  Austin, TX              48d n3089  in60:59% p90 182 |  55d n1365  in60:54% p90 221 |  48d n1592  in60:59% p90 156 |  52d n2071  in60:56% p90 190 | change -7 (-20 to +6)
+  law  San Marcos, TX          21d n1180  in60:91% p90 56 |  31d n611   in60:84% p90 81 |  29d n461   in60:85% p90 77 |  22d n725   in60:87% p90 76 | change -2 (-6 to +2)
+  none Baton Rouge, LA         31d n1411  in60:81% p90 106 |  25d n886   in60:84% p90 77 |  14d n1071  in60:93% p90 43 |  19d n438   in60:86% p90 76 | change -11 (-14 to -6)
+  none Chicago, IL              9d n286   in60:75% p90 130 |  23d n228   in60:71% p90 146 |  71d n237   in60:38% p90 182 |  63d n241   in60:48% p90 163 | change +48 (+33 to +68)
+  none Cincinnati, OH          81d n122   in60:39% p90 301 | 127d n135   in60:25% p90 246 |  69d n78    in60:40% p90 176 |  86d n150   in60:34% p90 200 | change -58 (-90 to -30)
+  none Mesa, AZ                15d n1909  in60:93% p90 54 |  15d n607   in60:89% p90 70 |  13d n1075  in60:94% p90 43 |  12d n1105  in60:94% p90 39 | change -2 (-4 to +0)
+  none Montgomery County, MD   75d n501   in60:40% p90 187 |  62d n418   in60:48% p90 189 |  56d n433   in60:53% p90 163 |  64d n344   in60:45% p90 215 | change -6 (-16 to +4)
+  none New Orleans, LA         70d n450   in60:42% p90 186 |  60d n220   in60:50% p90 202 |  62d n177   in60:47% p90 181 |  96d n192   in60:28% p90 266 | change +2 (-10 to +12)
+  none Norfolk, VA             69d n269   in60:47% p90 252 |  54d n307   in60:52% p90 176 |  48d n217   in60:60% p90 138 |  59d n251   in60:52% p90 221 | change -6 (-31 to +7)
+  none Seattle, WA            185d n653   in60:11% p90 309 | 173d n600   in60:13% p90 276 | 157d n597   in60:8% p90 286 | 168d n771   in60:7% p90 273 | change -16 (-30 to -1)
+
+===== North Carolina (2024, 7) share within 30 days
+  law  Wake County, NC         28d n1965  in30:56% p90 77 |  18d n3018  in30:73% p90 59 |  17d n2925  in30:76% p90 86 |  21d n679   in30:68% p90 47 | change -1 (-4 to +1)
+  law  Raleigh, NC             50d n831   in30:14% p90 155 |  43d n713   in30:24% p90 139 |  49d n647   in30:23% p90 148 |  45d n633   in30:23% p90 118 | change +6 (-3 to +14)
+  law  Greensboro, NC          20d n325   in30:75% p90 62 |  25d n401   in30:61% p90 81 |  21d n434   in30:74% p90 46 |  25d n97    in30:59% p90 77 | change -4 (-12 to +0)
+  none Baton Rouge, LA         25d n837   in30:59% p90 77 |  15d n1098  in30:82% p90 48 |  18d n434   in30:70% p90 71 |  15d n511   in30:74% p90 90 | change +3 (-1 to +6)
+  none Chicago, IL             10d n259   in30:61% p90 142 |  70d n235   in30:16% p90 182 |  62d n229   in30:14% p90 173 |  67d n233   in30:8% p90 159 | change -8 (-18 to +2)
+  none Cincinnati, OH         108d n106   in30:10% p90 270 | 100d n112   in30:4% p90 242 |  86d n160   in30:11% p90 229 |  60d n122   in30:10% p90 173 | change -14 (-48 to +22)
+  none Mesa, AZ                17d n685   in30:79% p90 78 |  14d n1090  in30:85% p90 41 |  13d n1031  in30:85% p90 40 |  16d n735   in30:66% p90 161 | change -1 (-3 to +1)
+  none Montgomery County, MD   63d n422   in30:20% p90 189 |  61d n427   in30:20% p90 177 |  65d n350   in30:24% p90 217 |  57d n310   in30:17% p90 147 | change +4 (-1 to +20)
+  none New Orleans, LA         60d n251   in30:24% p90 198 |  61d n167   in30:16% p90 175 |  90d n202   in30:8% p90 266 |  56d n206   in30:23% p90 133 | change +29 (+9 to +93)
+  none Norfolk, VA             60d n297   in30:27% p90 180 |  44d n214   in30:29% p90 140 |  60d n253   in30:24% p90 221 |  37d n255   in30:41% p90 112 | change +16 (+5 to +22)
+
+never issued, share of applications by year of application
+   San Marcos, TX {2019: '1% of 165', 2020: '1% of 805', 2021: '1% of 1432', 2022: '1% of 1003', 2023: '3% of 572', 2024: '2% of 545', 2025: '5% of 546'}
+   Wake County, NC {2019: '8% of 448', 2020: '5% of 2094', 2021: '5% of 2096', 2022: '6% of 1934', 2023: '6% of 2501', 2024: '4% of 3475', 2025: '3% of 3002'}
+   Raleigh, NC {2019: '3% of 152', 2020: '1% of 716', 2021: '2% of 813', 2022: '3% of 917', 2023: '2% of 791', 2024: '4% of 810', 2025: '5% of 666', 2026: '27% of 761'}
+   Greensboro, NC {2019: '0% of 109', 2020: '0% of 543', 2021: '1% of 441', 2022: '1% of 384', 2023: '1% of 427', 2024: '2% of 370', 2025: '4% of 469'}
+   Alachua County, FL {2019: '0% of 73', 2020: '0% of 400', 2021: '0% of 451', 2022: '0% of 446'}
+   Leon County, FL {2019: '0% of 52', 2020: '0% of 454', 2021: '0% of 566', 2022: '1% of 209'}
