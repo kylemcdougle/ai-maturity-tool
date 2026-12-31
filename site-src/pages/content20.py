@@ -13,7 +13,7 @@ def one(i,t,where,body,now):
     return h(t,2,'clamp(24px, 3vw, 34px)',anchor=i)+'\n\n'+p(where,'16px')+'\n\n'+'\n\n'.join(p(b) for b in body)+'\n\n'+p('<strong>What to do now:</strong> '+now)
 def bills():
     row=lambda st,b,i,w,s:[f'<strong>{st}</strong><br><a href="#{i}">{b}</a>',w,s]
-    T=grp(h('Seven bills at a glance')+'\n\n'+p(f'We checked each bill on its state\'s own site on {CHK}. None was marked as signed. These are bills, not laws, and the words can change.')+'\n\n'+table(['Bill','What it would do','Where it stood'],[
+    T=grp(h('Seven bills at a glance')+'\n\n'+p(f'We checked each bill on its state\'s own site on {CHK}. None was marked as signed. These are bills, not laws, and the words can change.')+'\n\n'+p('<strong>Already law:</strong> <a href="/briefs/california-permit-laws-2027/">four California permit laws</a> and <a href="/briefs/tennessee-plan-review-clock/">Tennessee\'s plan review clock</a> start on January 1, 2027.')+'\n\n'+table(['Bill','What it would do','Where it stood'],[
      row('Montana','HB 74','montana','A permit held for a reason outside the building code would need a written reason and the law behind it.','In a House committee'),
      row('New Hampshire','SB 162','new-hampshire','Licensed plumbers, electricians and gas technicians could check work in their own trade.','In a Senate committee'),
      row('Wyoming','HB 30','wyoming-30','Owners could hire a qualified outside inspector for most building inspections.','Bill number assigned'),
