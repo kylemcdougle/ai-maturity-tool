@@ -13,7 +13,7 @@ def days(t):
     m=re.search(r'(\d[\d,]*) days?( or less)?',t);return int(m[1].replace(',',''))  # 1,378 days, not 378
 def csvs():
     R=[]
-    for r in tbl('permit-wait-times',14):
+    for r in tbl('permit-wait-times',30):
         c=r.find_all('td');pl=c[1].b.get_text();sm=c[1].small;a=sm.a['href'];sm.a.extract();city,st=pl.rsplit(', ',1)
         R.append([city,st,int(r['data-d']),days(tx1(c[3])),days(tx1(c[4])),int(tx1(c[5]).replace(',','')),tx1(sm),a])
     n1=wr('permit-wait-times.csv',['place','state','middle_wait_days','fastest_quarter_days_or_less','slowest_tenth_more_than_days','permits_counted','note','source'],R);tot=sum(r[5] for r in R)
@@ -40,10 +40,10 @@ def csvs():
     n4=wr('permit-project-reviews.csv',['place','state_or_country','record','year','what_it_says','source'],R)
     return n1,n2,n3,n4,tot
 def data():
-    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n3,n4)==(14,25,124,9) and tot==7632,(n1,n2,n3,n4,tot)
+    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n3,n4)==(30,25,124,9) and tot==27131,(n1,n2,n3,n4,tot)
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
-        'Small sample. New York City has only 26 permits in it. Kansas City\'s records run from May 2024 to May 2025. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
+        'Some samples are small. San Francisco has only 22 permits in it and New York City has 26. The Kansas City and Honolulu records are older. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
        ('laws','State permit deadline laws','permit-deadline-laws.csv',n2,f'What {n2} states say about late permits. We read each law twice.',
         ['Who and what the law covers','How many days, and what starts the clock','What happens on a miss, with a link to the law'],
         'A state that is not in the file was not checked. That does not mean it has no law. Laws change, so open the link before you rely on a row.','/permit-shot-clock-laws/','See the map'),

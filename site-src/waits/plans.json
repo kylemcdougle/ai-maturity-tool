@@ -1,0 +1,42 @@
+{
+ "Maricopa County, AZ": {
+  "repeat": {
+   "n": 2249,
+   "fast": 21,
+   "mid": 24,
+   "slow": 83,
+   "in30": 67,
+   "label": "Production"
+  },
+  "other": {
+   "n": 2134,
+   "fast": 83,
+   "mid": 135,
+   "slow": 455,
+   "in30": 2,
+   "label": "New Construction"
+  },
+  "months": 12,
+  "months_faster": 12
+ },
+ "Cape Coral, FL": {
+  "repeat": {
+   "n": 138,
+   "fast": 20,
+   "mid": 26,
+   "slow": 63,
+   "in30": 62,
+   "label": "BLD - Single Family Mastered"
+  },
+  "other": {
+   "n": 1586,
+   "fast": 30,
+   "mid": 57,
+   "slow": 214,
+   "in30": 26,
+   "label": "BLD - Single Family"
+  },
+  "months": 11,
+  "months_faster": 10
+ }
+}
