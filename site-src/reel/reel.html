@@ -1,0 +1,35 @@
+<!doctype html><meta charset="utf-8"><style>@font-face{font-family:D;src:url(D.woff2)}@font-face{font-family:P;font-weight:100 900;src:url(P.woff2)}body{margin:0}canvas{display:block}</style><canvas id="c" width="1080" height="1920"></canvas>
+<script>
+const c=document.getElementById('c'),x=c.getContext('2d'),W=1080,H=1920,INK='#1d2170',CAN='#ffe14d',SKY='#bcd4ff',RED='#d9342a',BLU='#2370cd',WH='#fff';let Q;
+const cl=(v,a=0,b=1)=>Math.max(a,Math.min(b,v)),e3=v=>1-Math.pow(1-cl(v),3),back=v=>{v=cl(v);const s=1.7;return 1+(s+1)*Math.pow(v-1,3)+s*Math.pow(v-1,2)};
+function bg(k){x.globalAlpha=1;x.fillStyle=k;x.fillRect(0,0,W,H)}
+function T(s,px,py,sz,o={}){x.save();x.globalAlpha=o.a??1;x.fillStyle=o.c||INK;x.font=`${o.w||400} ${sz}px ${o.f||'D'}`;x.textAlign=o.al||'left';x.textBaseline='alphabetic';x.fillText(s,px,py);x.restore()}
+function mark(k=INK,t=CAN){x.save();x.fillStyle=k;x.beginPath();x.roundRect(72,96,196,92,10);x.fill();x.restore();T('G3C',170,160,50,{c:t,al:'center'})}
+function house(px,py,s,fill,col){x.save();x.translate(px,py);x.lineJoin='round';x.beginPath();x.moveTo(0,s*.46);x.lineTo(s*.5,0);x.lineTo(s,s*.46);x.lineTo(s*.86,s*.46);x.lineTo(s*.86,s);x.lineTo(s*.14,s);x.lineTo(s*.14,s*.46);x.closePath();if(fill>0){x.fillStyle=col;x.globalAlpha=1;x.fill()}else{x.globalAlpha=.42;x.strokeStyle=INK;x.lineWidth=3;x.stroke()}x.restore()}
+const S={};
+// 1. the question
+S.a={d:2.8,f(t){bg(CAN);mark();const b=e3((t-.3)/.35),d=e3((t-.8)/.4);
+ T('24 days?',72,760,172);T('Or 135?',72,966+40*(1-b),172,{a:b});
+ T('Same county. Same year.',72,1140+30*(1-d),58,{f:'P',w:800,a:d});T('Both are permits for a new house.',72,1218+30*(1-d),54,{f:'P',w:600,a:d})}};
+// 2. two groups of 100 houses, one clock
+const A=3.2,B=1.1,C=4.7,E=1.5;
+function day(t){return t<A?24*t/A:t<A+B?24:t<A+B+C?24+111*(t-A-B)/C:135}
+S.b={d:A+B+C+E,f(t){bg(SKY);const d=Math.floor(day(t)+1e-6);T('Day',72,300,70);T(String(d),72,484,206);
+ T('Each house is 1 in 100 permits.',72,566,42,{f:'P',w:700});T('It fills in when the permit is out.',72,618,42,{f:'P',w:700});
+ [['repeat','Plan already','on file',72,INK],['other','Other','new homes',528,BLU]].forEach(([k,l1,l2,X,col])=>{const q=Q[k].q,out=q.filter(v=>v<=d).length,s=34,g=6.4;
+  T(l1,X,724,48,{f:'P',w:900});T(l2,X,778,48,{f:'P',w:900});
+  for(let i=0;i<100;i++){const r=9-Math.floor(i/10),cc=i%10,on=q[i]<=d;house(X+cc*(s+g),816+r*(s+12),s,on?1:0,col)}
+  T(out+'% out',X,1348,74);
+  const h=Q[k].mid,at=h===24?A:A+B+C,u=back((t-at)/.32);if(t>=at){x.save();x.translate(X+200,1462);x.rotate(-.05);x.scale(1.5-.5*u,1.5-.5*u);x.globalAlpha=cl((t-at)/.12);x.fillStyle=WH;x.strokeStyle=RED;x.lineWidth=10;x.beginPath();x.roundRect(-196,-66,392,132,14);x.fill();x.stroke();T('Half out',0,-8,42,{c:RED,al:'center',f:'P',w:900});T('day '+h,0,46,52,{c:RED,al:'center'});x.restore()}});
+ T('Maricopa County, Arizona. New-home permits',72,1602,33,{f:'P',w:600});T('issued December 2025 to November 2026.',72,1646,33,{f:'P',w:600})}};
+// 3. why
+S.c={d:4.6,f(t){bg(INK);mark(CAN,INK);const L=[['The county checks',0],['that house plan',.12],['one time.',.24]],M=[['Then it checks',1.7],['the lot.',1.82]];
+ L.forEach(([s,a],i)=>{const u=e3((t-a)/.4);T(s,72,640+i*108+30*(1-u),84,{c:WH,a:u})});M.forEach(([s,a],i)=>{const u=e3((t-a)/.4);T(s,72,1030+i*108+30*(1-u),84,{c:CAN,a:u})});
+ const u=e3((t-2.6)/.4);T('The plan is not the only reason.',72,1330,48,{f:'P',w:700,c:WH,a:u});T('But the gap held in all 12 months.',72,1394,48,{f:'P',w:700,c:WH,a:u})}};
+// 4. where to go
+S.d={d:3.6,f(t){bg(CAN);mark();const a=e3(t/.35),b=e3((t-.4)/.4),d=e3((t-.9)/.4);
+ T('Want to try it?',72,640+30*(1-a),104,{a:a});T('Copy our one-page',72,800+30*(1-b),66,{f:'P',w:800,a:b});T('notice for builders.',72,880+30*(1-b),66,{f:'P',w:800,a:b});
+ if(d>0){x.save();x.globalAlpha=d;x.fillStyle=INK;x.beginPath();x.roundRect(72,980+30*(1-d),700,190,18);x.fill();x.restore();T('g3c.io',422,1112+30*(1-d),112,{c:CAN,al:'center',a:d});T('Research, then One-minute briefs',72,1260+30*(1-d),48,{f:'P',w:700,a:d})}}};
+window.ready=(async()=>{Q=await(await fetch('days.json')).json();await Promise.all([document.fonts.load('100px D'),document.fonts.load('800 60px P'),document.fonts.load('600 60px P'),document.fonts.load('900 60px P')]);return Object.fromEntries(Object.entries(S).map(([k,v])=>[k,v.d]))})();
+window.draw=(k,t)=>{S[k].f(t)};window.grab=(k,t)=>{S[k].f(t);return c.toDataURL('image/jpeg',.92).slice(23)};
+</script>

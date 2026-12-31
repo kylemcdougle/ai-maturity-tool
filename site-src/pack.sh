@@ -11,4 +11,4 @@ du -sh $S; ls -la $S/redesign/art | head -5; du -sh $S/redesign/art
 
 cp /tmp/README.keep $S/README.md
 cp /tmp/pk.sh $S/pack.sh
-for d in dark podcast study waits; do if [ -d /home/claude/$d ]; then mkdir -p $S/$d; cp -r /home/claude/$d/. $S/$d/; rm -rf $S/$d/raw $S/$d/notused $S/$d/__pycache__ $S/$d/o; fi; done
+for d in dark podcast study waits reel; do if [ -d /home/claude/$d ]; then mkdir -p $S/$d; cp -r /home/claude/$d/. $S/$d/; rm -rf $S/$d/raw $S/$d/notused $S/$d/__pycache__ $S/$d/o $S/$d/*.mp4 $S/$d/*.wav $S/$d/*.jpg $S/$d/*.woff2; fi; done
