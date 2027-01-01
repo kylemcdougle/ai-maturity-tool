@@ -1,125 +1,326 @@
-﻿government,state,kind,software,note,source_year_if_known,source
-Baldwin County,Alabama,County,Citizenserve,,,https://baldwincountyal.gov/citizenserve-portal
-Decatur,Alabama,City,CityView,,,https://cityview.decatur-al.gov/portal
-Madison County,Alabama,County,CityView,,,https://cityview.madisoncountyal.gov/Portal
-Peoria,Arizona,City,Accela,Its permit portal carries the Accela name.,,https://devservices.peoriaaz.gov/
-Sahuarita,Arizona,Town,Accela,,,https://sahuaritaaz.gov/848/Permits-and-Inspections
-Tempe,Arizona,City,Accela,Its permit portal carries the Accela name.,,https://epermits.tempe.gov/CitizenAccess/Default.aspx
-Maumelle,Arkansas,City,OpenGov,,2023,https://www.maumelle.gov/AgendaCenter/ViewFile/Agenda/_12212023-739
-Berkeley,California,City,Clariti,Planned. A contract was on the council agenda in January 2026.,,https://berkeleyca.gov/sites/default/files/2026-01/2026-01-20%20Item%2016%20Contract%20Clariti%20Cloud%20Inc.pdf
-Brisbane,California,City,Clariti,,,https://www.brisbaneca.gov/575/Construction-Permit-Activity
-California City,California,City,iWorQ,,,https://www.californiacity-ca.gov/CC/index.php/building/permit-applications-forms/commercial-permits/building-permit-application
-Chula Vista,California,City,Accela,,,https://www.chulavistaca.gov/departments/development-services/permit-information/electronic-permit
-Corona,California,City,eTRAKiT,,,https://etrakit.coronaca.gov/etrakit/
-Covina,California,City,Clariti,,,https://covinaca.gov/city-departments/community-development/building-safety/building-safety-apply-for-a-permit/
-Fresno,California,City,Accela,,,https://lmsaca.fresno.gov/CitizenAccess/
-Half Moon Bay,California,City,Cloudpermit,,,https://www.halfmoonbay.gov/181/Applying-for-a-Building-Permit
-Hemet,California,City,Tyler EPL (EnerGov),Went live in August 2026. It replaced TRAKiT.,,https://www.hemetca.gov/68/Building-Safety
-Lake County,California,County,OpenGov,,,https://www.lakecountyca.gov/1806/New-Online-Permitting-Software-Guide-for
-Palm Desert,California,City,Clariti,,,https://www.palmdesert.gov/Home/Components/News/News/287/168
-Palo Alto,California,City,Accela,A 2024 report said a new request for proposals was expected in 2026.,2024,https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=83133&dbid=0&repo=PaloAlto
-Sacramento County,California,County,Accela,Its permit portal carries the Accela name.,,https://actonline.saccounty.gov/CitizenAccess/Default.aspx
-San Bruno,California,City,MyGovernmentOnline,The public name is SB Permits.,,https://www.sanbruno.ca.gov/1118/Online-Permits
-San Francisco,California,City,OpenGov,The PermitSF portal opened in February 2026 with the first permit types.,,https://media.api.sf.gov/documents/BLA_OpenGov_061526.pdf
-San Rafael,California,City,OpenGov,Went live in February 2026. It replaced eTRAKiT.,,https://sanrafael.gov/ced-opengov-launch
-Santa Clarita,California,City,Accela,,2025,https://citydocs.santaclarita.gov/WebLink/DocView.aspx?id=2692494&dbid=0&repo=SantaClarita
-South San Francisco,California,City,Clariti,Launched in September 2026.,,https://www.ssfca.gov/News/Clariti-2026
-Boulder,Colorado,City,Tyler EPL (EnerGov),,,https://bouldercolorado.gov/plan-develop/building-permits
-Durango,Colorado,City,OpenGov,,,https://www.durangoco.gov/311/Applying-for-a-Building-Permit
-Littleton,Colorado,City,eTRAKiT,,,https://www.littletonco.gov/Building-Development/eTRAKiT-Online-System
-Westminster,Colorado,City,eTRAKiT,,,https://www.westminsterco.gov/617/Apply-for-a-Permit-Project
-Bolton,Connecticut,Town,OpenGov,Once called ViewPoint.,,https://www.boltonct.gov/departments/building-and-land-use-department
-Selbyville,Delaware,Town,Cloudpermit,Used for rental and business licenses since January 2026.,,https://selbyville.delaware.gov/2026/01/06/online-licensing-now-available-through-cloudpermit/
-Washington,District of Columbia,City,Accela,Its permit portal carries the Accela name.,,https://citizenaccess.dc.gov/dc/Default.aspx
-Coral Springs,Florida,City,eTRAKiT,,,https://etrakit.coralsprings.gov/etrakit/
-Fort Myers Beach,Florida,Town,GovWell,New permits go here. Older ones finish in iWorQ.,,https://www.fortmyersbeachfl.gov/971/Building-Services
-Homestead,Florida,City,Tyler EPL (EnerGov),The first phase was set to go live in October 2025.,,https://www.homesteadfl.gov/m/faq?cat=52
-Indian River County,Florida,County,MyGovernmentOnline,,2025,https://indianriver.gov/Document%20Center/Services/Building%20and%20Facilities%20Services/Building%20Division/MGO-HelpGuide.pdf?t=202509241611160
-Lady Lake,Florida,Town,Citizenserve,,,https://www.ladylakefl.gov/341/Building-Permit
-Panama City,Florida,City,Cloudpermit,,,https://www.panamacity.gov/803/Cloudpermit
-St. Lucie County,Florida,County,Tyler EPL (EnerGov),,,https://www.stlucieco.gov/departments-and-services/planning-and-development-services/energov-online-platform
-Stuart,Florida,City,OpenGov,,,https://www.stuartfl.gov/451/Online-Permit-Applications
-Augusta,Georgia,City,CityView,,,https://cityview.augustaga.gov/cityviewportal
-Cobb County,Georgia,County,Accela,Its permit portal carries the Accela name.,,https://cobbca.cobbcounty.gov/CitizenAccess/default.aspx
-Honolulu,Hawaii,City,Clariti,The public name is HNL Build. It replaced POSSE in August 2025.,,https://hnldoc.ehawaii.gov/hnldoc/document-download?id=26192
-Pocatello,Idaho,City,eTRAKiT,The city said other Idaho cities and the state used it too.,2024,https://pocatello.gov/m/newsflash/Archive/Item/2217?arcId=3959
-Chicago,Illinois,City,Infor Public Sector,The city also still used the older Hansen 7 version.,2026,"https://www.chicago.gov/content/dam/city/depts/dps/SoleSource/NCRB2026/Infor%20Public%20Sector%20Inc.%20(DTI)%20-%20Hansen%20and%20IPS%20Software%20License,%20Helpdesk,%20Maintenance%20and%20Support.pdf"
-Quincy,Illinois,City,iWorQ,,,https://www.quincyil.gov/Government/City-Departments/Inspections/Permits
-Indianapolis,Indiana,City,Accela,,,https://www.indy.gov/activity/apply-for-permits-online
-Johnson County,Iowa,County,Citizenserve,,,https://www.johnsoncountyiowa.gov/pds/building-services
-Polk City,Iowa,City,Citizenserve,,,https://www.polkcityia.gov/187/Building
-Polk County,Iowa,County,OpenGov,Used for air quality permits.,,https://www.polkcountyiowa.gov/public-works/air-quality/construction-permits/
-South Hutchinson,Kansas,City,GovWell,Used for smaller permits.,,https://www.southhutchinson.gov/article/3081045
-Louisville,Kentucky,City,Accela,,,https://louisvilleky.gov/government/metro-technology-services/accela
-Baton Rouge,Louisiana,City,MyGovernmentOnline,Shared with East Baton Rouge Parish.,,https://www.brla.gov/2691/Residential
-Jefferson Parish,Louisiana,County,MyGovernmentOnline,,2024,https://www.jeffparish.gov/m/newsflash/Archive/Item/212?arcId=345
-Plaquemines Parish,Louisiana,County,MyGovernmentOnline,,,https://www.plaqueminesparish.gov/DocumentCenter/View/2232/Plaquemines-Parish-Government-and-the-Parishs-Permits-Department-Introduce-the-New-MGO-Connect-Customer-Portal-
-St. Charles Parish,Louisiana,County,MyGovernmentOnline,,,https://www.stcharlesparish.gov/departments/planning-and-zoning/permits-and-applications
-Cape Elizabeth,Maine,Town,GovWell,Launched in May 2025.,,https://www.capeelizabeth.gov/news_detail_T6_R65.php
-Baltimore,Maryland,City,Accela,Went live in February 2025.,,https://www.baltimorecity.gov/dhcd/building-permits-help-center/resolved-issues
-Cecil County,Maryland,County,OpenGov,Went live in July 2023.,,https://www.cecilcountymd.gov/m/faq?cat=22#question-185
-Rockville,Maryland,City,MyGovernmentOnline,,,https://www.rockvillemd.gov/services/apply-for-a-building-or-trade-permit/
-Framingham,Massachusetts,City,OpenGov,,,https://www.framinghamma.gov/4035/OpenGov
-Hanover,Massachusetts,Town,OpenGov,,,https://www.hanover-ma.gov/opengov
-Somerville,Massachusetts,City,Citizenserve,,,https://www.somervillema.gov/citizenserve
-Delta Township,Michigan,Township,BS&A Online,,,https://www.deltami.gov/departments/building/online_permitting.php
-Macomb Township,Michigan,Township,BS&A Online,,,https://www.macomb-mi.gov/501/Apply-for-Permit-Online
-Michigan licensing department (LARA),Michigan,State,Accela,Used for construction trade licenses.,,https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section
-Tittabawassee Township,Michigan,Township,BS&A Online,,,https://www.tittabawasseetwpmi.gov/news_detail_T5_R103.php
-Elko New Market,Minnesota,City,iWorQ,,,https://elkonewmarketmn.gov/onlinepermitting
-Otsego,Minnesota,City,GovWell,,,https://www.otsegomn.gov/CivicAlerts.aspx?AID=109
-Billings,Montana,City,CityView,,,https://cityview.billingsmt.gov/Portal/
-Lake County,Montana,County,Cloudpermit,,,https://www.lakemt.gov/263/Planning-Department
-Lincoln,Nebraska,City,Accela,Shared with Lancaster County.,,https://permits.lincoln.ne.gov/CitizenAccess/Cap/CapApplyDisclaimer.aspx?TabName=ROW&module=ROW
-Clark County,Nevada,County,Accela,,,https://www.clarkcountynv.gov/government/departments/building___fire_prevention/how-do-i
-Sunapee,New Hampshire,Town,OpenGov,,,https://www.sunapeenh.gov/government-resources/page/permits-and-applications-now-opengov
-Hillsborough,New Jersey,Township,SDL,,,https://hillsboroughnj.gov/news-announcements/1702-hillsborough-building-department-embraces-new-technology
-Millstone,New Jersey,Township,GovPilot,,,https://www.millstonenj.gov/departments/construction-department/
-West Windsor,New Jersey,Township,SDL,,,https://www.westwindsortwp.gov/departments/code_enforcement_construction/index.php
-Bernalillo County,New Mexico,County,Accela,,,https://www.bernco.gov/planning/accela-citizen-access-portal/
-Clifton Park,New York,Town,Citizenserve,,,https://engage.cliftonparkny.gov/citizenserve-onlinepermittingportal
-New York State Canal Corporation,New York,State,Accela,Used for canal land permits.,,https://www.canals.ny.gov/Real-Property-and-Permits/Permits/Accela-Customer-Access-Portal
-Cumberland County,North Carolina,County,Tyler EPL (EnerGov),,2021,https://www.cumberlandcountync.gov/home/2021/07/26/county-offers-new-online-service-for-permit-applications-plans-and-inspections
-High Point,North Carolina,City,Accela,,,https://www.highpointnc.gov/1481/Connections
-Lexington,North Carolina,City,CityView,,,https://cityview.lexingtonnc.gov/CityViewPortal/
-Mecklenburg County,North Carolina,County,Accela,New projects go to AccelaMeck. Older ones finish in the POSSE portal.,,https://code.mecknc.gov/customer-tools/aca
-Bismarck,North Dakota,City,eTRAKiT,,,https://trakitapi.bismarcknd.gov/etrakit/
-Cleveland,Ohio,City,Accela,,,https://data.clevelandohio.gov/
-Cleveland Heights,Ohio,City,Citizenserve,,,https://www.clevelandheights.gov/1415/Online-Portal
-Columbus,Ohio,City,Accela,Its permit portal carries the Accela name.,,https://portal.columbus.gov/permits/Welcome.aspx
-Dublin,Ohio,City,Accela,Uses ProjectDox for plan review.,,https://dublinohiousa.gov/applications-permits/building-permits-applications/
-Hamilton,Ohio,City,Cityworks PLL,,,https://cityworks.hamilton-oh.gov/CustomerPortal/index.html
-Wyoming,Ohio,City,Cloudpermit,,,https://wyomingohio.gov/362/Apply-for-a-Permit
-Oklahoma City,Oklahoma,City,Accela,Its permit portal carries the Accela name.,,https://access.okc.gov/
-Franklin,Pennsylvania,City,Cloudpermit,,,https://franklinpa.gov/permits
-Philadelphia,Pennsylvania,City,POSSE,The public name is eCLIPSE.,2025,https://controller.phila.gov/wp-content/uploads/2025/08/CityController_LI_AuditReport_2025.pdf
-Salisbury Township,Pennsylvania,Township,GovWell,,,https://www.salisburylehighpa.gov/article/2772909/
-Tredyffrin Township,Pennsylvania,Township,Clariti,Launched in January 2025.,,https://www.tredyffrin.gov/News-articles/New-Online-Permitting-System-Launching-January-13-2025
-Goose Creek,South Carolina,City,Tyler EPL (EnerGov),,2020,https://www.goosecreeksc.gov/sites/default/files/PIO/CSS%20User%20Guide%202020.1.pdf
-West Columbia,South Carolina,City,Tyler EPL (EnerGov),,2021,https://westcolumbiasc.gov/wp-content/uploads/2021/08/West-Columbia-EnerGov-Citizen-Self-Service-User-Guide.pdf
-East Ridge,Tennessee,City,OpenGov,,,https://www.eastridgetn.gov/building_codes.html
-Lakeland,Tennessee,City,Cityworks PLL,,,https://www.lakelandtn.gov/120/Permits
-Murfreesboro,Tennessee,City,Cityworks PLL,,,https://www.murfreesborotn.gov/2808/Cityworks-Project-Portal
-White House,Tennessee,City,Tyler EPL (EnerGov),,,https://www.whitehousetn.gov/274/Electronic-Plans-Submittal-and-Permit-Ap
-Austin,Texas,City,Clariti,Planned. Contracts were on the council agenda in September 2026.,,https://www.austintexas.gov/council/2026/20260924-reg
-Cedar Park,Texas,City,MyGovernmentOnline,,,https://www.cedarparktexas.gov/673/MGO-Connect-Customer-Portal
-Celina,Texas,City,MyGovernmentOnline,New home permits moved here in December 2025. The page also lists MyGov.,,https://www.celina-tx.gov/921/Permit-Applications
-Kemah,Texas,City,MyGov,,,https://kemahtx.gov/232/Building-Department---Permits-and-Inspec
-La Porte,Texas,City,Tyler EPL (EnerGov),,,https://www.laportetx.gov/m/newsflash/Home/Detail/356
-Mansfield,Texas,City,MyGov,,,https://www.mansfieldtexas.gov/1315/Online-Permit-Application-Plan-Review
-Pflugerville,Texas,City,Cityworks PLL,,,https://library.pflugervilletx.gov/building-inspections-permits
-Rowlett,Texas,City,MyGov,,,https://www.rowletttx.gov/1815/Online-Permitting
-Salt Lake City,Utah,City,Accela,,2024,https://www.slc.gov/mystreet/wp-content/uploads/sites/19/2024/03/ENG-Permit-Accela-Application-Proccess-1.pdf
-Fairfax County,Virginia,County,Accela,The public name is PLUS.,,https://plus.fairfaxcounty.gov/CitizenAccess/Login.aspx
-Hanover County,Virginia,County,eTRAKiT,,,https://communitydevelopment.hanovercounty.gov/eTRAKiT/
-Roanoke,Virginia,City,eTRAKiT,,,https://trakit.roanokeva.gov/eTrakit/
-Chelan-Douglas Health District,Washington,Regional,SmartGov,Used for environmental health.,,https://www.cdhd.wa.gov/smartgov
-Everett,Washington,City,eTRAKiT,,,https://onlinepermits.everettwa.gov/etrakit/
-Kent,Washington,City,AMANDA,,,https://www.kentwa.gov/departments/econ-community-dev/city-planning-copy
-Kitsap County,Washington,County,SmartGov,Named in a report to the Washington legislature.,2025,https://app.leg.wa.gov/ReportsToTheLegislature/home/GetPDF?fileName=CommerceReports+2024+LGD+Digital+Permitting+FINAL_5309a3bd-829d-4c0e-87b7-8b7e3c542fc7.pdf
-North Bend,Washington,City,Cloudpermit,,,https://www.northbendwa.gov/DocumentCenter/View/11244/CloudPermit_Customer-Guidance
-Seattle,Washington,City,Accela,The public name is Seattle Services Portal.,,https://www.seattle.gov/construction-and-inspections/resources/research-a-project
-Yakima,Washington,City,SmartGov,,2017,https://www.yakimawa.gov/services/planning/files/2017/12/Create-an-Account-SMARTGov-Portal.pdf
-Clarksburg,West Virginia,City,Cloudpermit,,,https://www.clarksburgwv.gov/residents/permits/
-Morgantown,West Virginia,City,Cityworks PLL,,,https://www.morgantownwv.gov/690/PLL-Help
-Fitchburg,Wisconsin,City,OpenGov,,,https://www.fitchburgwi.gov/136/Building-Inspection
+﻿government,state,kind,people_2020_census,software,status,used_before,started,price,note,source,more_sources
+Auburn,Alabama,City,76143,Cityworks PLL,in use,,Used since November 2017,,,https://www.auburnal.gov/openline/2018%20July%20Open%20Line.pdf,
+Baldwin County,Alabama,County,231767,Citizenserve,in use,,,,,https://baldwincountyal.gov/citizenserve-portal,
+Decatur,Alabama,City,57938,CityView,in use,,,,,https://cityview.decatur-al.gov/portal,
+Madison County,Alabama,County,388153,CityView,in use,,,,,https://cityview.madisoncountyal.gov/Portal,
+Maricopa County,Arizona,County,4420568,Tyler EPL (EnerGov),in use,Accela,Live since June 2024. The public name is Permit Center.,,,https://www.maricopa.gov/6003/Maricopa-Countys-Permit-Center,https://records.hawaiicounty.gov/weblink/1/edoc/148363/2025-02%20DPW%20Building%20Permits.pdf
+Mohave County,Arizona,County,213267,SmartGov,in use,,,,,https://www.mohave.gov/departments/development-services/permitting/,
+Peoria,Arizona,City,190985,Accela,in use,,,,Its permit portal carries the Accela name.,https://devservices.peoriaaz.gov/,
+Phoenix,Arizona,City,1608139,SHAPE PHX (maker not checked),in use,KIVA and PDD Online,First part live June 2022. The last part went live in April 2026.,,,https://pddonline.phoenix.gov/,https://azbex.com/local-news/phoenix-streamlines-permits-planning-development-processes/
+Sahuarita,Arizona,Town,34134,Accela,in use,,,,,https://sahuaritaaz.gov/848/Permits-and-Inspections,
+Tempe,Arizona,City,180587,Accela,in use,,,,Its permit portal carries the Accela name.,https://epermits.tempe.gov/CitizenAccess/Default.aspx,
+Yavapai County,Arizona,County,236209,OpenGov,in use,Citizenserve,"Live since July 28, 2026",,,https://www.yavapaiaz.gov/Development-and-Permits/Development-Services/News,
+Fayetteville,Arkansas,City,93949,Tyler EPL (EnerGov),in use,,"Live since July 13, 2020",,,https://www.fayetteville-ar.gov/CivicAlerts.aspx?AID=2119&ARC=3783,
+Maumelle,Arkansas,City,19251,OpenGov,in use,,,,,https://www.maumelle.gov/AgendaCenter/ViewFile/Agenda/_12212023-739,
+Antioch,California,City,115291,Tyler EPL (EnerGov),in use,,"Council approved it on January 26, 2021","Up to $235,000 a year. A September 2026 memo put that budget year at $222,150.",,https://www.antiochca.gov/AgendaCenter/ViewFile/Item/657?fileID=5495,
+Banning,California,City,29505,SmartGov,in use,,"Agreement approved June 28, 2022","Up to $360,477 in all",,https://banningca.gov/DocumentCenter/View/11593/1-Resolution-2022-144-Brightly,
+Berkeley,California,City,124321,Clariti,bought or planned,Accela,"Planned. The contract was on the January 20, 2026 agenda, with 20 months to set up.","Up to $5,359,128, for set-up and five years",,https://berkeleyca.gov/sites/default/files/2026-01/2026-01-20%20Item%2016%20Contract%20Clariti%20Cloud%20Inc.pdf,
+Brisbane,California,City,4851,Clariti,in use,,,,,https://www.brisbaneca.gov/575/Construction-Permit-Activity,
+California City,California,City,14973,iWorQ,in use,,,,,https://www.californiacity-ca.gov/CC/index.php/building/permit-applications-forms/commercial-permits/building-permit-application,
+California Department of Consumer Affairs,California,State,,BreEZe (maker not checked),in use,,First boards went live in October 2013,"$96 million estimate in January 2015, for half of the boards first planned. It began at $28 million.",,https://information.auditor.ca.gov/reports/summary/2014-116,
+Chula Vista,California,City,275487,Accela,in use,,,,,https://www.chulavistaca.gov/departments/development-services/permit-information/electronic-permit,
+Clovis,California,City,120124,Tyler EPL (EnerGov),in use,,,,,https://www.clovisca.gov/services/technology/enterprise_system_catalog.php,
+Corona,California,City,157136,TRAKiT (CentralSquare),in use,,,,,https://etrakit.coronaca.gov/etrakit/,
+Covina,California,City,51268,Clariti,in use,,,,,https://covinaca.gov/city-departments/community-development/building-safety/building-safety-apply-for-a-permit/,
+Fairfield,California,City,119881,Tyler EPL (EnerGov),in use,"TRAKiT, used since 2014","Live since April 22, 2025. The public name is Fairfield BUILD.",,,https://www.fairfield.ca.gov/Home/Components/News/News/1626/14,https://www.fairfield.ca.gov/Home/Components/News/News/1194/
+Fresno,California,City,542107,Accela,in use,,Live since April 2018. The council approved the move to the cloud version in May 2023.,"$5,144,901 for five years, plus $219,100 to move to the cloud",,https://agendas.fresno.gov/en/legislation/id-23-779-16211,https://lmsaca.fresno.gov/CitizenAccess/
+Glendale,California,City,196543,Tyler EPL (EnerGov),in use,,,,,https://www.glendaleca.gov/government/transparency/what-is-sb-272,
+Half Moon Bay,California,City,11795,Cloudpermit,in use,,,,,https://www.halfmoonbay.gov/181/Applying-for-a-Building-Permit,
+Hemet,California,City,89833,Tyler EPL (EnerGov),in use,TRAKiT,"Live since August 11, 2026",,,https://www.hemetca.gov/96/Planning,https://www.hemetca.gov/68/Building-Safety
+La Palma,California,City,15581,OpenGov,in use,Software run by the city's consultant,"In use. The agreement was on the February 6, 2024 agenda.","About $184,000 for two and a half years. $66,808 came first, for set-up and part of a year.",,https://www.lapalmaca.gov/DocumentCenter/View/12944/Item-8_Community-Development-Permit-Software,https://www.lapalmaca.gov/128/Permits-Inspections
+Lake County,California,County,68163,OpenGov,in use,,,,,https://www.lakecountyca.gov/1806/New-Online-Permitting-Software-Guide-for,
+Los Altos,California,City,31625,TRAKiT (CentralSquare),in use,,,,,https://www.losaltosca.gov/DocumentCenter/View/195/SB-272-Enterprise-Systems-Inventory-updated-11-08-2023-PDF,
+Los Angeles County,California,County,10014009,Tyler EPL (EnerGov),in use,,"Public works permits since February 20, 2017. Approved in June 2014. The public name is EPIC-LA.","Up to $18.8 million, June 2026 through 2031, for the move to the vendor’s cloud",,https://file.lacounty.gov/SDSInter/bos/supdocs/210039.pdf,https://file.lacounty.gov/SDSInter/bos/bc/1152695_official_20231206_epicla.pdf
+Los Gatos,California,Town,33529,Accela,in use,,Moved to the cloud version in 2021,"$597,995 for five years",,https://weblink.losgatosca.gov/weblink/0/edoc/1416960/Staff%20Report.Accela%20Services%20with%20attachments.pdf,
+Menlo Park,California,City,33780,Accela,in use,Tidemark,Live since November 2019,"Up to $1,496,598 for five years, to November 2028. That is about $299,320 a year.",,https://www.menlopark.gov/files/sharedassets/public/v/2/agendas-and-minutes/city-council/2025-meetings/20250211/i3-20250211-cc-accela-civic-platform-update.pdf,
+Moreno Valley,California,City,208634,Accela,in use,,,,,http://moval.gov/city_hall/g-tran/SB272-ent-sys0725.pdf,
+Oakland,California,City,440646,Accela,in use,,,,,https://www.oaklandca.gov/services/online-permit-center,
+Palm Desert,California,City,51163,Clariti,in use,,,,,https://www.palmdesert.gov/Home/Components/News/News/287/168,
+Palo Alto,California,City,68572,Accela,in use,,,,A 2024 report said the city expected to ask for new bids in 2026.,https://recordsportal.paloalto.gov/WebLink/DocView.aspx?id=83133&dbid=0&repo=PaloAlto,
+Rohnert Park,California,City,44390,TRAKiT (CentralSquare),in use,,,,,https://rpcity.ca.gov/DocumentCenter/View/993/2026-Enterprise-Systems-Catalog-PDF?bidId=,
+Sacramento,California,City,524943,Accela,in use,,,,,https://www.cityofsacramento.gov/content/dam/portal/cdd/Building/Sacramento-Streamline/Building-Permit-and-Application-User-Guide-Version-4_2-12-2020.pdf,
+Sacramento County,California,County,1585055,Accela,in use,,In use. An upgrade contract was approved in June 2024.,,,https://development.saccounty.gov/content/cd/us/en/building-permits-inspection.html,https://actonline.saccounty.gov/CitizenAccess/Default.aspx
+San Bruno,California,City,43908,MyGovernmentOnline,in use,,,,The public name is SB Permits.,https://www.sanbruno.ca.gov/1118/Online-Permits,
+San Diego,California,City,1386932,Accela,in use,"PTS, a system the city built",The council bought it in September 2015,Up to $10.9 million for the first five years. By 2018 the forecast was $17.7 million. In 2025 the council added up to $5.5 million for three more years.,,https://www.sandiego.gov/sites/default/files/19-011_accela.pdf,https://www.sandiego.gov/sites/default/files/2025-07/7-15-25.pdf
+San Francisco,California,City,873965,OpenGov,in use,"A system the city built, in a 2002 federal survey","Contract signed October 1, 2025. The PermitSF portal opened in February 2026 with the first permit types.","$5.9 million for the first year: $1.9 million to set up and train, $4 million for the software",,https://media.api.sf.gov/documents/BLA_OpenGov_061526.pdf,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf
+San Rafael,California,City,61271,OpenGov,in use,eTRAKiT,"Live since February 23, 2026","Up to $558,902 for three years, February 2024 to January 2027",,https://sanrafael.gov/ced-opengov-launch,https://sanrafael.gov/meetings/city-council-january-16-2024-tuesday
+Santa Ana,California,City,310227,Accela,in use,Paper,"Online portal since July 1, 2026",,,https://santa-ana.gov/accela-launch-going-paperless/,
+Santa Barbara,California,City,88665,Accela,in use,,,,,https://santabarbaraca.gov/sites/default/files/documents/City%20Clerk/SB272/City%20of%20Santa%20Barbara%20Enterprise%20System%20Catalog.pdf,
+Santa Clarita,California,City,228673,Accela,in use,,Live since November 2017,"$2.1 million for the first five years. The 2025 contract is up to $1,524,723 for five more.",,https://citydocs.santaclarita.gov/WebLink/DocView.aspx?id=2692494&dbid=0&repo=SantaClarita,
+Santa Monica,California,City,93076,Clariti,bought or planned,,Approved July 2024,$3.8 million for five years,,https://www.santamonica.gov/press/2024/07/24/economic-growth-cultural-vitality-city-to-implement-improved-permitting-system,
+South San Francisco,California,City,66105,Clariti,in use,,"Live since September 14, 2026",,,https://www.ssfca.gov/News/Clariti-2026,
+Ventura,California,City,110763,Tyler EPL (EnerGov),in use,,Agreement from 2018,"Up to $2,161,192 in all, from 2018 to March 2029",,https://www.cityofventura.ca.gov/AgendaCenter/ViewFile/Minutes/_06232026-3656,
+Boulder,Colorado,City,108250,Tyler EPL (EnerGov),in use,,,,,https://bouldercolorado.gov/plan-develop/building-permits,
+Durango,Colorado,City,19071,OpenGov,in use,,,,,https://www.durangoco.gov/311/Applying-for-a-Building-Permit,
+Littleton,Colorado,City,45652,TRAKiT (CentralSquare),in use,,,,,https://www.littletonco.gov/Building-Development/eTRAKiT-Online-System,
+Mt. Crested Butte,Colorado,Town,941,GovWell,in use,,"Live since July 10, 2025",,,https://mtcb.colorado.gov/news-article/new-online-system-govwell,
+San Miguel County,Colorado,County,8072,SmartGov,in use,,,,,https://www.sanmiguelcountyco.gov/226/Permit-Central,
+Westminster,Colorado,City,116317,TRAKiT (CentralSquare),in use,,,,,https://www.westminsterco.gov/617/Apply-for-a-Permit-Project,
+Bolton,Connecticut,Town,4858,OpenGov,in use,,,,Once called ViewPoint.,https://www.boltonct.gov/departments/building-and-land-use-department,
+Wilton,Connecticut,Town,18503,OpenGov,in use,,"Live since October 15, 2025","$137,055 agreement",,https://www.wiltonct.gov/sites/g/files/vyhlif10026/f/agendas/opengov_req_to_bos_10-7-24.pdf,https://www.wiltonct.gov/home/news/announcement-wiltons-building-department-regarding-new-online-permitting-and-licensing
+Selbyville,Delaware,Town,2878,Cloudpermit,in use,,Online licenses since January 2026,,Used for rental and business licenses.,https://selbyville.delaware.gov/2026/01/06/online-licensing-now-available-through-cloudpermit/,
+Washington,District of Columbia,City,689545,Accela,in use,,,,Its permit portal carries the Accela name.,https://citizenaccess.dc.gov/dc/Default.aspx,
+Cape Coral,Florida,City,194016,Tyler EPL (EnerGov),in use,eTRAKiT,Live since about February 2022,,,https://www.capecoral.gov/departments/development_services/permitting_services_division/energov_citizen_self_service_css.php,
+Cocoa,Florida,City,19041,Citizenserve,in use,,,,,https://www.cocoafl.gov/139/Building-Permitting,
+Coral Springs,Florida,City,134394,TRAKiT (CentralSquare),in use,,,,,https://etrakit.coralsprings.gov/etrakit/,
+Fort Myers Beach,Florida,Town,5582,GovWell,in use,iWorQ,"New permits since August 24, 2026",,,https://www.fortmyersbeachfl.gov/1069/Building-Services-Applications-Forms,https://www.fortmyersbeachfl.gov/971/Building-Services
+Homestead,Florida,City,80737,Tyler EPL (EnerGov),in use,,"First part live October 1, 2025. Second part planned for December 2026.",,,https://homesteadfl.gov/m/faq?cat=52,https://www.homesteadfl.gov/m/faq?cat=52
+Indian River County,Florida,County,159788,MyGovernmentOnline,in use,,"Live since July 10, 2023",,,https://indianriver.gov/news_detail_T23_R81.php,https://indianriver.gov/Document%20Center/Services/Building%20and%20Facilities%20Services/Building%20Division/MGO-HelpGuide.pdf?t=202509241611160
+Jacksonville,Florida,City,949611,Built by the city (JaxEPICS),in use,,"In use. Civil plans and plats moved in on February 28, 2026.",,,https://www.jacksonville.gov/mayor/transparency-dashboards/economic-development-jobs/permits-at-a-glance,https://www.jacksonville.gov/welcome/featured-news/city-of-jacksonville-to-launch-civil-plan-and-plat-reviews-in-jaxepics-on-february-28
+Lady Lake,Florida,Town,15970,Citizenserve,in use,,,,,https://www.ladylakefl.gov/341/Building-Permit,
+Monroe County,Florida,County,82874,Oracle OPAL,in use,CommunityPLUS,"New permits since October 1, 2022",,,https://www.monroecounty-fl.gov/1278/Online-Permitting-Services,
+Okeechobee County,Florida,County,39644,Tyler Technologies (product not named),in use,,"In use. Commissioners approved it on December 12, 2023.","$225,000 to start, then $80,078 a year",,"https://southcentralfloridalife.com/stories/new-technology-to-make-it-easier-to-access-building-permits-and-information,62017",https://www.okeechobeecountyfl.gov/departments/community-development/building-department/online-permitting-and-inspections
+Panama City,Florida,City,32939,Cloudpermit,in use,,,,,https://www.panamacity.gov/803/Cloudpermit,
+Pembroke Park,Florida,Town,6260,CivicPlus (CivicGov),in use,,,,,https://tppfl.gov/362/CivicGov-Community-Development-Portalv1,
+Sanford,Florida,City,61051,Citizenserve,in use,,,,,https://sanfordfl.gov/government/development-services/building-division/,
+St. Lucie County,Florida,County,329226,Tyler EPL (EnerGov),in use,,,,,https://www.stlucieco.gov/departments-and-services/planning-and-development-services/energov-online-platform,
+Stuart,Florida,City,17425,OpenGov,in use,,,,,https://www.stuartfl.gov/451/Online-Permit-Applications,
+Sumter County,Florida,County,129752,Citizenserve,in use,,Announced August 2024,,,https://www.sumtercountyfl.gov/m/newsflash/Archive/Item/1299?arcId=2024,
+Tampa,Florida,City,384959,Accela,in use,,Contract runs to June 2031,"$5,388,641 contract amount",,https://www.tampa.gov/sites/default/files/document/2026/current-contracts-web-november.pdf,
+Walton County,Florida,County,75305,Tyler EPL (EnerGov),in use,Citizenserve,"Live since November 1, 2023",,,https://www.mywaltonfl.gov/433/Planning-and-Development,
+Wilton Manors,Florida,City,11426,BS&A Online,in use,Citizenserve,"Live since January 27, 2026",,,https://wiltonmanors.gov/DocumentCenter/View/9618/Public-Notice-Citizenserve-to-BSA-12232025-_1_?bidId=,
+Atlanta,Georgia,City,498715,Oracle OPAL,in use,Accela,"Live since December 21, 2026. The public name is ATL OPAL.",,,https://www.atlantaga.gov/government/departments/city-planning/atl-opal,https://metroatlantaceo.com/news/2026/02/city-atlanta-modernizes-constituent-services-and-unlocks-ai-driven-innovation-oracle
+Augusta,Georgia,City,202081,CityView,in use,,,,,https://cityview.augustaga.gov/cityviewportal,
+Cherokee County,Georgia,County,266620,CityView,in use,,,,,https://www.cherokeecountyga.gov/dsc/building-permits-and-inspections/service-permits/,
+Cobb County,Georgia,County,766149,Accela,in use,,,,Its permit portal carries the Accela name.,https://cobbca.cobbcounty.gov/CitizenAccess/default.aspx,
+Columbus,Georgia,City,206922,Tyler EPL (EnerGov),in use,,Used since about 2008,"$72,866 for the 2018 yearly renewal, with business licenses",,https://ecap.apps.columbusga.gov/CouncilAgendaDocuments/Details/76D01097F180C7A4852582AD0068B6A3,
+Milton,Georgia,City,41296,CityView,in use,,"Set to open on November 22, 2021. All building applications go through it now.",,,https://www.miltonga.gov/government/community-development/building,
+Sugar Hill,Georgia,City,25076,CityView,bought or planned,An older system from the same company,Contract papers from January 2026,"$151,127 to set up, then $51,183 a year",,https://cityofsugarhill.com/wp-content/uploads/2026/01/CityView-Software-Contract-Approval-.pdf,
+Hawaii County,Hawaii,County,200629,Tyler EPL (EnerGov),in use,A system with three separate permits,"Live since July 26, 2021. The public name is EPIC.",,,https://records.hawaiicounty.gov/weblink/1/edoc/148363/2025-02%20DPW%20Building%20Permits.pdf,
+Honolulu,Hawaii,City,1016508,Clariti,in use,"POSSE, used since 1998","Live since August 4, 2025. The public name is HNL Build.",$5.6 million announced in March 2024. A June 2026 news story puts it at about $7.3 million.,,https://spectrumlocalnews.com/hi/hawaii/news/2024/03/28/dpp-launches-new-software-to-improve-efficiency,https://www.staradvertiser.com/2025/08/05/hawaii-news/honolulu-dpp-launches-new-building-permitting-software/ ; https://wtop.com/national/2026/06/honolulu-building-permits-moving-faster-for-homes-slower-for-businesses/
+Pocatello,Idaho,City,56320,TRAKiT (CentralSquare),in use,,,,The city said other Idaho cities and the state used it too.,https://pocatello.gov/m/newsflash/Archive/Item/2217?arcId=3959,
+Chicago,Illinois,City,2746388,Infor Public Sector,in use,"Hansen, from the same company","In use in 2026, next to the older Hansen version",,,"https://www.chicago.gov/content/dam/city/depts/dps/SoleSource/NCRB2026/Infor%20Public%20Sector%20Inc.%20(DTI)%20-%20Hansen%20and%20IPS%20Software%20License,%20Helpdesk,%20Maintenance%20and%20Support.pdf",
+Illinois professional licensing (IDFPR),Illinois,State,,NIC Licensing Solutions,in use,,Announced in 2024,About $9 million over three years,,https://idfpr.illinois.gov/news/2024/idfpr-announces-plans-for-new-digital-licensure-process.html,
+Quincy,Illinois,City,39463,iWorQ,in use,,,,,https://www.quincyil.gov/Government/City-Departments/Inspections/Permits,
+Indianapolis,Indiana,City,887642,Accela,in use,,,,,https://www.indy.gov/activity/apply-for-permits-online,
+Jamestown,Indiana,Town,942,iWorQ,in use,,,"$2,900 to set up, then $4,350 a year, in the price sheet",,https://www.in.gov/towns/jamestown/files/iWorq-Contract-and-Pricing-Updated.pdf,
+St. John,Indiana,Town,20303,Cloudpermit,in use,,,,,https://stjohnin.gov/cloudpermit-infomation-and-link/,
+Zionsville,Indiana,Town,30603,Cloudpermit,bought or planned,Paper and email,"Required from January 4, 2027",,,https://zionsville-in.gov/m/faq?cat=40,
+Johnson County,Iowa,County,152854,Citizenserve,in use,,,,,https://www.johnsoncountyiowa.gov/pds/building-services,
+Polk City,Iowa,City,5543,Citizenserve,in use,,,,,https://www.polkcityia.gov/187/Building,
+Polk County,Iowa,County,492401,OpenGov,in use,,,,Used for air quality permits.,https://www.polkcountyiowa.gov/public-works/air-quality/construction-permits/,
+Manhattan,Kansas,City,54100,Oracle OPAL,in use,,"Live since June 29, 2026",,,https://www.manhattanks.gov/3979/Online-Portal,
+South Hutchinson,Kansas,City,2521,GovWell,in use,,,,Used for smaller permits.,https://www.southhutchinson.gov/article/3081045,
+Louisville,Kentucky,City,633045,Accela,in use,Hansen,,,,https://catalog.data.gov/dataset/louisville-ky-metro-planning-applications,https://louisvilleky.gov/government/metro-technology-services/accela
+Baton Rouge,Louisiana,City,227470,MyGovernmentOnline,in use,,,,Shared with East Baton Rouge Parish.,https://www.brla.gov/2691/Residential,
+Jefferson Parish,Louisiana,County,440781,MyGovernmentOnline,in use,,,,,https://www.jeffparish.gov/m/newsflash/Archive/Item/212?arcId=345,
+Plaquemines Parish,Louisiana,County,23515,MyGovernmentOnline,in use,,,,,https://www.plaqueminesparish.gov/DocumentCenter/View/2232/Plaquemines-Parish-Government-and-the-Parishs-Permits-Department-Introduce-the-New-MGO-Connect-Customer-Portal-,
+Shreveport,Louisiana,City,187593,MyGovernmentOnline,in use,Accela (once called Sierra),Agreement before the council in June 2018,"$5,417 a month for permits, $958 a month for planning and zoning, and up to $24,000 for set-up travel, in 2018",,https://shreveportla.gov/AgendaCenter/ViewFile/Item/17165?fileID=20107,
+St. Charles Parish,Louisiana,County,52549,MyGovernmentOnline,in use,,,,,https://www.stcharlesparish.gov/departments/planning-and-zoning/permits-and-applications,
+Cape Elizabeth,Maine,Town,9535,GovWell,in use,,Launched May 2025,,,https://www.capeelizabeth.gov/news_detail_T6_R65.php,
+Gorham,Maine,Town,18336,SmartGov,in use,,The town said it was live in September 2026,,,https://www.gorhammaine.gov/home/news/online-permitting-system-smartgov-now-live,https://www.gorhammaine.gov/code-division/pages/permit-applications
+Aberdeen,Maryland,City,16254,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Annapolis,Maryland,City,40812,TRAKiT (CentralSquare),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Baltimore,Maryland,City,585708,Accela,in use,A system the city built (CCE and E-plans),"Live since February 3, 2025","$5,685,006 contract, approved in September 2023",,https://www.baltimorecity.gov/dhcd/news/baltimore-city-enhances-permits-application-process-system-transition-dates-announced,https://www.baltimorecity.gov/comptroller/news-media/agenda-releases/2023-09-20-release-board-estimates-agenda ; https://www.baltimorecity.gov/dhcd/building-permits-help-center/resolved-issues
+Baltimore County,Maryland,County,854535,Accela,in use,In 2021 the county was moving from its own mainframe to Cityworks PLL,"Trade permits moved on October 26, 2026. Building permits stay in the older portal for now.",,,https://www.baltimorecountymd.gov/departments/communications/news/baltimore-county-launches-new-trade-permit-portal-electrical,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf
+Calvert County,Maryland,County,92783,Infor,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Cambridge,Maryland,City,13096,Comcate,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Caroline County,Maryland,County,33293,LAMA,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Carroll County,Maryland,County,172891,Accela,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Cecil County,Maryland,County,103725,OpenGov,in use,Infor,"Live since July 3, 2023",,,https://www.cecilcountymd.gov/402/OpenGov-FAQs,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf ; https://www.cecilcountymd.gov/m/faq?cat=22#question-185
+Charles County,Maryland,County,166617,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+College Park,Maryland,City,34740,Accela,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Cumberland,Maryland,City,19076,Citizenserve,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Dorchester County,Maryland,County,32531,Edmunds,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Easton,Maryland,Town,17101,CentralSquare (product not named),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Frederick,Maryland,City,78171,CitySuite,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Frederick County,Maryland,County,271717,Infor,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Gaithersburg,Maryland,City,69657,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Hagerstown,Maryland,City,43527,Tyler Munis,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Harford County,Maryland,County,260924,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Havre de Grace,Maryland,City,14807,Edmunds,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Howard County,Maryland,County,332317,Accela,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Kent County,Maryland,County,19198,CentralSquare (product not named),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+La Plata,Maryland,Town,10159,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Laurel,Maryland,City,30060,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Montgomery County,Maryland,County,1062061,Infor (Hansen),older record,,"In use in a 2021 state survey, and in a 2002 federal one. It may have changed.",,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf
+Ocean City,Maryland,Town,6844,CentralSquare (product not named),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Prince George's County,Maryland,County,967201,Infor,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Queen Anne's County,Maryland,County,49874,Tyler EPL (EnerGov),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Rockville,Maryland,City,67117,MyGovernmentOnline,in use,Permit Plan (Tidemark),"First phase went live October 25, 2021",,,https://www.rockvillemd.gov/news/2021/06/30/first-phase-of-new-online-permitting-system-to-go-live-in-july/,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf ; https://www.rockvillemd.gov/services/apply-for-a-building-or-trade-permit/
+Salisbury,Maryland,City,33050,Tyler Munis,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Somerset County,Maryland,County,24620,Edmunds,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+St. Mary's County,Maryland,County,113777,CentralSquare (product not named),older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Talbot County,Maryland,County,37526,Tyler Munis,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Washington County,Maryland,County,154705,Accela,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Wicomico County,Maryland,County,103588,Tyler Munis,older record,,In use in a 2021 state survey. It may have changed.,,,https://planning.maryland.gov/Documents/OurWork/2021-0525-FINAL-Building-Permit-Software-Survey-Rpt.pdf,
+Berkley,Massachusetts,Town,6764,OpenGov,bought or planned,,"Starts January 1, 2027",,,https://townofberkleyma.gov/a-better-way-to-permit-is-coming-to-berkley/,
+Chelsea,Massachusetts,City,40787,Citizenserve,in use,,"Live since March 2026 for public works, licensing and law",,,https://www.chelseama.gov/news_detail_T2_R834.php,
+Framingham,Massachusetts,City,72362,OpenGov,in use,,"Live since July 1, 2025",,,https://www.framinghamma.gov/4035/OpenGov,
+Hanover,Massachusetts,Town,14833,OpenGov,in use,,,,,https://www.hanover-ma.gov/opengov,
+Massachusetts licensing (ABCC and professional licensure),Massachusetts,State,,Accela,older record,Microsoft Access databases,"Bought in 2012. This is from a 2014 report, so it may have changed.",,,https://www.mass.gov/files/documents/2017/09/27/2014TransitionReport.pdf,
+Millis,Massachusetts,Town,8460,PermitEyes,in use,Paper,,,,https://www.millisma.gov/page/millis-launches-permiteyes-e-permitting-system/,
+Pembroke,Massachusetts,Town,18361,SimpliCITY,in use,,,,,https://www.pembroke-ma.gov/1754/Building-Inspectional-Services,
+Somerville,Massachusetts,City,81045,Citizenserve,in use,,,,,https://www.somervillema.gov/citizenserve,
+Taunton,Massachusetts,City,59408,PermitEyes,in use,Accela,,,,https://www.taunton-ma.gov/169/Online-Building-Permits,
+Delta Township,Michigan,Township,33119,BS&A Online,in use,,,,,https://www.deltami.gov/departments/building/online_permitting.php,
+Detroit,Michigan,City,639111,Accela,in use,Tidemark,In the council papers March 2015. The public name is eLAPS.,"$4,027,000 budgeted in March 2015",,https://detroitmi.gov/sites/detroitmi.localhost/files/migrated_docs/legislative-policy-reports/2015%20Contract%20Reviews/2015March17.pdf,
+Macomb Township,Michigan,Township,91663,BS&A Online,in use,,,,,https://www.macomb-mi.gov/501/Apply-for-Permit-Online,
+Michigan licensing department (LARA),Michigan,State,,Accela,in use,,,,Used for construction trade licenses.,https://www.michigan.gov/lara/bureau-list/bcc/sections/licensing-section,
+Tittabawassee Township,Michigan,Township,10606,BS&A Online,in use,,,,,https://www.tittabawasseetwpmi.gov/news_detail_T5_R103.php,
+Elko New Market,Minnesota,City,4846,iWorQ,in use,,,,,https://elkonewmarketmn.gov/onlinepermitting,
+Little Canada,Minnesota,City,10819,Springbrook Cirrus,bought or planned,OpenGov,Planned. The council memo is from September 2026.,"$32,000 to set up, then $15,000 a year. The old contract was about $25,000 a year.",,https://www.littlecanada.gov/AgendaCenter/ViewFile/Item/8366?fileID=8015,
+Otsego,Minnesota,City,19966,GovWell,in use,,,,,https://www.otsegomn.gov/CivicAlerts.aspx?AID=109,
+Saint Paul,Minnesota,City,311527,Tyler EPL (EnerGov),in use,AMANDA and ECLIPS,"Live since September 17, 2025. The public name is PAULIE.",,,https://www.stpaul.gov/departments/safety-inspections/paulie-permitting-and-licensing-system,https://www.stpaul.gov/news/city-saint-paul-launches-paulie-transformative-new-permitting-and-licensing-platform
+Branson,Missouri,City,12638,Citizenserve,in use,,,,,https://bransonmo.gov/309/Applications-Permits,
+Clayton,Missouri,City,17355,Citizenserve,in use,,,,,https://www.claytonmo.gov/government/public-works,
+Jefferson City,Missouri,City,43228,GovWell,in use,,"In use since fall 2026. Business licenses were added on November 16, 2026.",,,https://www.jeffersoncitymo.gov/news_detail_T58_R474.php,
+Kansas City,Missouri,City,508090,Tyler EPL (EnerGov),in use,"KIVA, in a 2002 federal survey",In use. The public name is CompassKC.,,,https://www.kcmo.gov/?navid=256,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf
+Parkville,Missouri,City,7117,CivicPlus (CivicGov),in use,,,,,https://parkvillemo.gov/city-news/permitting-licensing-software/,
+Billings,Montana,City,117116,CityView,in use,,,,,https://cityview.billingsmt.gov/Portal/,
+Lake County,Montana,County,31134,Cloudpermit,in use,,,,,https://www.lakemt.gov/263/Planning-Department,
+Lincoln,Nebraska,City,291082,Accela,in use,,,,Shared with Lancaster County.,https://permits.lincoln.ne.gov/CitizenAccess/Cap/CapApplyDisclaimer.aspx?TabName=ROW&module=ROW,
+Omaha,Nebraska,City,486051,Accela,in use,"A system the city built, in a 2002 federal survey",,,,https://planning.omaha.gov/applications/,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf
+Sarpy County,Nebraska,County,190604,SmartGov,in use,,,,,https://www.sarpy.gov/276/Online-Permitting,
+Clark County,Nevada,County,2265461,Accela,in use,"HTE, in a 2002 federal survey",,,,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf,https://www.clarkcountynv.gov/government/departments/building___fire_prevention/how-do-i
+Douglas County,Nevada,County,49488,Oracle OPAL,in use,Accela,"Live since March 23, 2026",,,https://www.douglascountynv.gov/news/recent-news/communitydevelopmenttolaunchopal,
+Hollis,New Hampshire,Town,8342,Cloudpermit,bought or planned,,"The select board approved it on April 27, 2026","$8,000 to set up, then $8,500 a year",,https://www.hollisnh.gov/AgendaCenter/ViewFile/Minutes/_04272026-269,
+New Hampshire professional licensing (OPLC),New Hampshire,State,,Salesforce,in use,An older licensing system,Moving over since 2024,"Up to $1,281,972 for one part of the move, November 2024 to December 2025",,https://media.sos.nh.gov/govcouncil/2024/1113/026%20GC%20Agenda%20111324.pdf,https://media.sos.nh.gov/govcouncil/2023/0118/038%20GC%20Agenda%20011823.pdf
+Sunapee,New Hampshire,Town,3342,OpenGov,in use,,,,,https://www.sunapeenh.gov/government-resources/page/permits-and-applications-now-opengov,
+Berkeley Heights,New Jersey,Township,13285,SDL,in use,,,,,https://www.berkeleyheights.gov/1388/Check-Permit-Status-Online,
+Hamilton Township,New Jersey,Township,92297,SDL,in use,,,,,https://www.hamiltontwpnj.gov/274/Online-Permits-Licenses,
+Hillsborough,New Jersey,Township,43276,SDL,in use,,"Online permits since October 9, 2024",Paid for with a federal American Rescue Plan grant,,https://hillsboroughnj.gov/news-announcements/1702-hillsborough-building-department-embraces-new-technology,
+Millstone,New Jersey,Township,10376,GovPilot,in use,,,,,https://www.millstonenj.gov/departments/construction-department/,
+West Windsor,New Jersey,Township,29518,SDL,in use,,,,,https://www.westwindsortwp.gov/departments/code_enforcement_construction/index.php,
+Albuquerque,New Mexico,City,564559,Tyler EPL (EnerGov),in use,POSSE and Avolve,Live since January 2025. The public name is ABQ-PLAN.,,,https://www.cabq.gov/planning/abq-plan,https://www.cabq.gov/planning/news/planning-department-provides-abq-plan-update
+Bernalillo County,New Mexico,County,676444,Accela,in use,"KIVA, in a 2002 federal survey",,,,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf,https://www.bernco.gov/planning/accela-citizen-access-portal/
+New Mexico Regulation and Licensing Department,New Mexico,State,,Salesforce,in use,,Most license programs have moved. The public name is NM-PLUS.,,,https://www.rld.nm.gov/wp-content/uploads/2025/12/NMRLD-2026-StrategicPlan-Final.pdf,
+Cedarhurst,New York,Village,7374,Municity / CitySquared,in use,,,,,https://www.cedarhurst.gov/departments/building-department/,
+Clifton Park,New York,Town,38029,Citizenserve,in use,,,,,https://engage.cliftonparkny.gov/citizenserve-onlinepermittingportal,
+Clinton,New York,Town,4037,iWorQ,in use,,,"$5,000 a year with set-up included, in a 2023 price sheet",,https://www.clintondcny.gov/wp-content/uploads/iWorQ-Systems-ComDev-Proposal-.pdf,
+New York State Canal Corporation,New York,State,,Accela,in use,,,,Used for canal land permits.,https://www.canals.ny.gov/Real-Property-and-Permits/Permits/Accela-Customer-Access-Portal,
+Pelham,New York,Village,7326,GovWell,bought or planned,,"Agreement on the October 13, 2026 agenda","$68,000 for three years: $28,000, then $20,000 a year",,https://www.pelhamny.gov/AgendaCenter/ViewFile/Agenda/_10132026-1028,
+Rye Brook,New York,Village,10047,GovWell,in use,,"Live since July 20, 2026",,,https://ryebrookny.gov/building-department-online-permitting-now-live/,
+Southampton,New York,Town,69036,Clariti,bought or planned,,Planned. The town board approved it in May 2025 and widened it in September 2026.,"$355,000 for three years",,https://www.southamptontownny.gov/m/newsflash/Home/Detail/2105,
+Cumberland County,North Carolina,County,334728,Tyler EPL (EnerGov),in use,,New online tools in July 2026,,,https://www.cumberlandcountync.gov/departments/public-information-group/public-information/news-releases/news-release-full-story/2026/07/02/planning-inspections-rolls-out-online-permitting-tools,https://www.cumberlandcountync.gov/home/2021/07/26/county-offers-new-online-service-for-permit-applications-plans-and-inspections
+Durham,North Carolina,City,283506,Cityworks PLL,in use,,The city asked for help setting it up in August 2024,,,https://www.durhamnc.gov/bids.aspx?bidID=1890,
+High Point,North Carolina,City,114059,Accela,in use,,,,,https://www.highpointnc.gov/1481/Connections,
+Lexington,North Carolina,City,19632,CityView,in use,,,,,https://cityview.lexingtonnc.gov/CityViewPortal/,
+Lincoln County,North Carolina,County,86810,OpenGov,in use,eTRAKiT,Live. The older portal is retired.,,,https://www.lincolncountync.gov/2729/OpenGov-Permitting-Licensing,
+Mecklenburg County,North Carolina,County,1115482,Accela,in use,POSSE for permits and EPM for plans,"Land development moved on December 11, 2023",,,https://stormwaterservices.mecknc.gov/news/land-development-application-submittals-accela,https://code.mecknc.gov/customer-tools/aca
+Bismarck,North Dakota,City,73622,TRAKiT (CentralSquare),in use,,,,,https://trakitapi.bismarcknd.gov/etrakit/,
+Cleveland,Ohio,City,372624,Accela,in use,,New public portal announced in January 2026,$1.15 million for the new portal,,https://www.govtech.com/biz/cleveland-looks-to-accela-permit-tech-to-boost-development,https://data.clevelandohio.gov/
+Cleveland Heights,Ohio,City,45312,Citizenserve,in use,,,,,https://www.clevelandheights.gov/1415/Online-Portal,
+Columbus,Ohio,City,905748,Accela,in use,,,,Its permit portal carries the Accela name.,https://portal.columbus.gov/permits/Welcome.aspx,
+Dublin,Ohio,City,49328,Accela,in use,,,,Uses ProjectDox for plan review.,https://dublinohiousa.gov/applications-permits/building-permits-applications/,
+Hamilton,Ohio,City,63399,Cityworks PLL,in use,,,,,https://cityworks.hamilton-oh.gov/CustomerPortal/index.html,
+Lakewood,Ohio,City,50942,Citizenserve,in use,,,,,https://lakewoodoh.gov/housing-and-building/building-permits/,
+Ohio professional licensing (eLicense Ohio),Ohio,State,,Salesforce,in use,CAVU,The state asked for bids on a pilot in 2015,,,https://dam.assets.ohio.gov/image/upload/procure.ohio.gov/pdf/118762132015165526RFQOIT095-sup%201.pdf,
+Parma Heights,Ohio,City,20863,iWorQ,in use,,"In use. It was on the council agenda May 8, 2023.","$7,000 to set up, then $20,000 a year, for the permit and code part",,https://parmaheightsoh.gov/wp-content/uploads/2023/08/5-08-2023-CC-Packet.pdf,https://parmaheightsoh.gov/building-department/
+Richland County,Ohio,County,124936,OpenGov,bought or planned,,"Starts January 11, 2027","$34,526 in 2026, then about $25,000 a year",,https://www.richlandcountyoh.gov/departments/buildingdepartment,https://www.richlandsource.com/2026/07/28/richland-county-seeks-to-modernize-building-department-with-new-online-portal/
+Shaker Heights,Ohio,City,29439,Citizenserve,in use,,Used since 2019,"Up to $182,400 for three years. That includes $30,000 to connect other departments.",,https://www.shakerheightsoh.gov/AgendaCenter/ViewFile/Item/8773?fileID=22061,https://www.shakerheightsoh.gov/AgendaCenter/ViewFile/Item/7970?fileID=18832
+Wyoming,Ohio,City,8756,Cloudpermit,in use,,,,,https://wyomingohio.gov/362/Apply-for-a-Permit,
+Oklahoma City,Oklahoma,City,681054,Accela,in use,"An out-of-date system, in a 2002 federal survey",,,Its permit portal carries the Accela name.,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf,https://access.okc.gov/
+Oklahoma Department of Labor,Oklahoma,State,,Tyler State Regulatory Platform,bought or planned,Older systems,Announced August 2025. Online licensing was due in November 2026.,,,https://oklahoma.gov/labor/newsroom/2026/odol-advances-digital-licensing-and-regulatory-modernization-eff.html,
+Franklin,Pennsylvania,City,6077,Cloudpermit,in use,,,,,https://franklinpa.gov/permits,
+Philadelphia,Pennsylvania,City,1603797,POSSE,in use,Hansen,Live for permits since March 2020. The public name is eCLIPSE.,,,https://www.phila.gov/departments/department-of-licenses-and-inspections/eclipse-faqs/,https://controller.phila.gov/wp-content/uploads/2025/08/CityController_LI_AuditReport_2025.pdf
+Salisbury Township,Pennsylvania,Township,13621,GovWell,in use,,,,,https://www.salisburylehighpa.gov/article/2772909/,
+Tredyffrin Township,Pennsylvania,Township,31927,Clariti,in use,A system that was not cloud-based,"Live since January 13, 2025","$30,000 to set up, then $18,000 a year, in the 2024 proposal. The older system cost about $14,000 a year.",,https://www.tredyffrin.gov/News-articles/New-Online-Permitting-System-Launching-January-13-2025,https://www.tredyffrin.gov/files/assets/township/v/1/document-central/meeting-agendas/board-of-supervisors-agendas/2024-bos-agendas/05202024-bos-agenda-and-meeting-materials.pdf
+Barrington,Rhode Island,Town,17153,OpenGov,in use,,"On the state’s shared permit site since January 3, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Bristol,Rhode Island,Town,22493,OpenGov,in use,,"On the state’s shared permit site since November 1, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Burrillville,Rhode Island,Town,16158,OpenGov,in use,,"On the state’s shared permit site since July 31, 2023",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Central Falls,Rhode Island,City,22583,OpenGov,in use,,"On the state’s shared permit site since July 31, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Charlestown,Rhode Island,Town,7997,Municity / CitySquared,in use,,"On the state’s shared permit site since October 30, 2025",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Coventry,Rhode Island,Town,35688,OpenGov,in use,,"On the state’s shared permit site since November 30, 2020",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Cranston,Rhode Island,City,82934,OpenGov,in use,,"On the state’s shared permit site since November 29, 2016",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Cumberland,Rhode Island,Town,36405,OpenGov,in use,,"On the state’s shared permit site since December 19, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+East Greenwich,Rhode Island,Town,14312,OpenGov,in use,,"On the state’s shared permit site since June 11, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+East Providence,Rhode Island,City,47139,OpenGov,in use,,"On the state’s shared permit site since December 15, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Exeter,Rhode Island,Town,6460,OpenGov,in use,,"On the state’s shared permit site since October 1, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Foster,Rhode Island,Town,4469,OpenGov,in use,,"On the state’s shared permit site since April 8, 2022",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Glocester,Rhode Island,Town,9974,OpenGov,in use,,"On the state’s shared permit site since January 3, 2024",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Hopkinton,Rhode Island,Town,8398,OpenGov,in use,,"On the state’s shared permit site since June 20, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Jamestown,Rhode Island,Town,5559,OpenGov,in use,,"On the state’s shared permit site since December 20, 2023",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Johnston,Rhode Island,Town,29568,OpenGov,in use,,"On the state’s shared permit site since November 15, 2023",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Lincoln,Rhode Island,Town,22529,OpenGov,in use,,"On the state’s shared permit site since October 23, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Little Compton,Rhode Island,Town,3616,OpenGov,in use,,"On the state’s shared permit site since February 21, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Middletown,Rhode Island,Town,17075,OpenGov,in use,,"On the state’s shared permit site since October 17, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Narragansett,Rhode Island,Town,14532,OpenGov,in use,,"On the state’s shared permit site since October 29, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+New Shoreham,Rhode Island,Town,1410,OpenGov,in use,,"On the state’s shared permit site since April 12, 2021",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Newport,Rhode Island,City,25163,OpenGov,in use,,"On the state’s shared permit site since April 24, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+North Kingstown,Rhode Island,Town,27732,OpenGov,in use,,"On the state’s shared permit site since February 9, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+North Providence,Rhode Island,Town,34114,OpenGov,in use,,"On the state’s shared permit site since January 18, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+North Smithfield,Rhode Island,Town,12588,OpenGov,in use,,"On the state’s shared permit site since September 1, 2016",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Pawtucket,Rhode Island,City,75604,OpenGov,in use,,"On the state’s shared permit site since November 21, 2016",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Portsmouth,Rhode Island,Town,17871,OpenGov,in use,,"On the state’s shared permit site since June 28, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Providence,Rhode Island,City,190934,OpenGov,in use,,"On the state’s shared permit site since December 22, 2016",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Rhode Island state offices,Rhode Island,State,,OpenGov,in use,,"State building office since June 27, 2016. Contractor board since June 24, 2020.",,Most Rhode Island cities and towns share it.,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Richmond,Rhode Island,Town,8020,OpenGov,in use,,"On the state’s shared permit site since July 11, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Scituate,Rhode Island,Town,10384,OpenGov,in use,,"On the state’s shared permit site since November 30, 2020",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Smithfield,Rhode Island,Town,22118,OpenGov,in use,,"On the state’s shared permit site since July 17, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+South Kingstown,Rhode Island,Town,31931,OpenGov,in use,,"On the state’s shared permit site since June 27, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Tiverton,Rhode Island,Town,16359,OpenGov,in use,,"On the state’s shared permit site since November 18, 2018",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Warren,Rhode Island,Town,11147,OpenGov,in use,,"On the state’s shared permit site since March 31, 2023",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Warwick,Rhode Island,City,82823,OpenGov,in use,,"On the state’s shared permit site since January 25, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+West Greenwich,Rhode Island,Town,6528,Cloudpermit,in use,,"On the state’s shared permit site since February 24, 2025",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+West Warwick,Rhode Island,Town,31012,OpenGov,in use,,"On the state’s shared permit site since October 17, 2016",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Westerly,Rhode Island,Town,23359,OpenGov,in use,,"On the state’s shared permit site since May 1, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Woonsocket,Rhode Island,City,43240,OpenGov,in use,,"On the state’s shared permit site since April 17, 2017",,,https://ribcc.ri.gov/forms-resources-and-e-permitting/statewide-e-permitting-portal,
+Charleston,South Carolina,City,150227,Tyler EPL (EnerGov),in use,BluePrince,The city planned to open online applications in November 2017,,,https://charleston-sc.gov/DocumentCenter/View/15715/Energov-System-Flyer?bidId=,
+Goose Creek,South Carolina,City,45946,Tyler EPL (EnerGov),in use,,,,,https://www.goosecreeksc.gov/sites/default/files/PIO/CSS%20User%20Guide%202020.1.pdf,
+Spartanburg County,South Carolina,County,327997,Tyler EPL (EnerGov),in use,,,,,https://www.spartanburgcounty.gov/723/Residential-ConstructionPermitting,
+West Columbia,South Carolina,City,17416,Tyler EPL (EnerGov),in use,,,,,https://westcolumbiasc.gov/wp-content/uploads/2021/08/West-Columbia-EnerGov-Citizen-Self-Service-User-Guide.pdf,
+Watertown,South Dakota,City,22655,OpenGov,in use,Paper,,,,https://www.watertownsd.gov/246/Permits,
+East Ridge,Tennessee,City,22167,OpenGov,in use,,,,,https://www.eastridgetn.gov/building_codes.html,
+Lakeland,Tennessee,City,13904,Cityworks PLL,in use,,,,,https://www.lakelandtn.gov/120/Permits,
+Madison County,Tennessee,County,98823,CivicPlus (CivicGov),in use,,,,,https://www.madisoncountytn.gov/574/Citizen-Portal,
+Memphis and Shelby County,Tennessee,County,929744,Accela,in use,,Online portal since 2020. The public name is Develop 901.,,,https://www.shelbycountytn.gov/DocumentCenter/View/38133/Develop-901-Citizen-Portal-FAQs-Dec-2020,
+Murfreesboro,Tennessee,City,152769,Cityworks PLL,in use,,,,,https://www.murfreesborotn.gov/2808/Cityworks-Project-Portal,
+Nashville,Tennessee,City,689447,Cityworks,in use,,In use when the council took up a contract in March 2024 to replace older versions,City auditors said in 2015 that the cost was still under the approved $5 million,,https://www.nashville.gov/sites/default/files/2024-03/Government-Operations-and-Regulations-Committee_3.19.pdf?ct=1710432065,https://filetransfer.nashville.gov/Portals/0/SiteContent/InternalAudit/docs/FY2016/20150831CityworksInterimFinalReportIII.pdf
+Tennessee health licensing (Department of Health),Tennessee,State,,Tyler Technologies (LARS),in use,,In use. The support contract runs from July 2026 to June 2029.,"Up to $1,750,769 for three years of support",,"https://capitol.tn.gov/Archives/Joint/committees/fiscal-review/contracts/2026/10-28-26/04.%20Health%20(Tyler%20Technologies,%20Inc.)%20Amend%201_91177_Redacted.pdf",
+White House,Tennessee,City,12982,Tyler EPL (EnerGov),in use,,,,,https://www.whitehousetn.gov/274/Electronic-Plans-Submittal-and-Permit-Ap,
+Austin,Texas,City,961855,Clariti,bought or planned,AMANDA,"Planned. Two contracts were on the September 24, 2026 agenda.","Up to $31.2 million to set up and support it over five years, plus up to $28.1 million for licenses over nine",,https://www.austintexas.gov/council/2026/20260924-reg,https://services.austintexas.gov/edims/document.cfm?id=481448
+Bryan,Texas,City,83980,Citizenserve,in use,,Building permits since June 2023. The council approved it in June 2022.,,,https://www.bryantx.gov/development-services/online-permitting/,
+Cedar Park,Texas,City,77595,MyGovernmentOnline,in use,,,,,https://www.cedarparktexas.gov/673/MGO-Connect-Customer-Portal,
+Celina,Texas,City,16739,MyGovernmentOnline,in use,MyGov,New home permits since December 2025,,The page also lists MyGov.,https://www.celina-tx.gov/921/Permit-Applications,
+College Station,Texas,City,120511,Tyler Technologies (product not named),bought or planned,eTRAKiT,"The council approved it on April 9, 2026",$1.32 million contract,,https://insider.govtech.com/texas/news/college-station-approves-1-3m-contract-for-planning-permitting-software,https://communityimpact.com/bryan-college-station/government/college-station-approves-13m-cloud-based-software-overhaul/
+Collin County,Texas,County,1064465,Tyler EPL (EnerGov),in use,,Renewed in September 2026 for one more year,,,https://eagenda.collincountytx.gov/docs/2026/CC/202609257_3235/60811_996_-_60811.pdf,
+Dallas,Texas,City,1304379,Accela,in use,POSSE and ProjectDox,"Live since May 5, 2025. The public name is DallasNow.",,,https://dallas.gov/DallasNow,https://dallascityhall.com/government/citymanager/Documents/FY24-25%20Memos/DallasNow%20Update%20and%20System%20Launch.pdf ; https://www.nbcdfw.com/news/local/dallas-launches-new-online-permitting-system-to-speed-up-service/3833495/
+Fort Bend County,Texas,County,822779,Clariti,bought or planned,"MyGovernmentOnline, used since 2015","Agreement on the September 23, 2025 agenda","$97,000 the first year, then $75,000 a year for four years",,https://agendalink.fortbendcountytx.gov/docs/2025/CCTR/20250923_4026/65583_R24-077.Agreement.Clariti.pdf,https://www.fortbendcountytx.gov/your-county/news/online-permitting-now-available
+Fort Worth,Texas,City,918915,Accela,in use,Permits Plus,Live since June 2013,"About $800,000 was paid to set it up",,https://fortworthtexas.gov/files/assets/public/v/4/internal-audit/documents/archived/2017-02-03-planning-development-software-audit.pdf,
+Houston,Texas,City,2304580,Infor Public Sector,bought or planned,ILMS,Being built. The public name will be HouPermits.,About $10 million set aside in 2022. A council office page puts it at about $15 million.,,https://houstontx.gov/council/committees/tti/20220609/Hou-Permits-Project-Appropriations.pdf,https://www.houstontx.gov/council/5/permitting-panel.html
+Jonestown,Texas,City,2365,MyGovernmentOnline,in use,,,,,https://www.jonestowntx.gov/DocumentCenter/View/533/Residential-Building-Packet-Revised-2026630,
+Kemah,Texas,City,1807,MyGov,in use,,,,,https://kemahtx.gov/232/Building-Department---Permits-and-Inspec,
+La Porte,Texas,City,35124,Tyler EPL (EnerGov),in use,,,,,https://www.laportetx.gov/m/newsflash/Home/Detail/356,
+Mansfield,Texas,City,72602,MyGov,in use,,,,,https://www.mansfieldtexas.gov/1315/Online-Permit-Application-Plan-Review,
+Pflugerville,Texas,City,65191,Cityworks PLL,in use,,,,,https://library.pflugervilletx.gov/building-inspections-permits,
+Rowlett,Texas,City,62535,MyGov,in use,,,,,https://www.rowletttx.gov/1815/Online-Permitting,
+San Antonio,Texas,City,1434625,Accela,in use,Hansen,In use. The public name is BuildSA.,,,https://webapp1.sanantonio.gov/FileUploads/DSD/ACAOnlineGuideforPermitting.pdf,
+Texas Department of Licensing and Regulation,Texas,State,,TDLR CORE (maker not checked),in use,Nine separate systems,Moving over one license type at a time,$32.9 million set aside by the state,,https://www.tdlr.texas.gov/core-info.htm,https://www.lbb.texas.gov/Documents/HAC_Summary_Recs/89R/Agency%20452.pdf
+Payson,Utah,City,21101,GovWell,in use,iWorQ,"New permits since November 2, 2026",,,https://www.paysonutah.gov/334/Building-Permits-Inspections,
+Salt Lake City,Utah,City,199723,Accela,in use,,,,,https://www.slc.gov/mystreet/wp-content/uploads/sites/19/2024/03/ENG-Permit-Accela-Application-Proccess-1.pdf,
+Saratoga Springs,Utah,City,37696,Cityworks PLL,in use,,Since 2014. The city has asked for bids to replace it.,,,https://www.utah.gov/pmn/files/1494155.pdf,
+Vineyard,Utah,City,12543,SmartGov,in use,City Inspect,"Contract from October 1, 2023","$37,186 the first year, then about $15,000 a year",,https://www.utah.gov/pmn/files/1026139.pdf,
+Burlington,Vermont,City,44743,OpenGov,in use,"Three small systems, in a 2002 federal survey",,,,https://data.burlingtonvt.gov/datasets/burlingtonvt::opengov-fire-building-and-trades-applications-and-permits/about,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf
+Chesterfield County,Virginia,County,364548,Accela,in use,"POSSE, in a 2002 federal survey",In use. The public name is ELM.,,,https://www.chesterfield.gov/1557/Enterprise-Land-Management-ELM,https://www.huduser.gov/publications/pdf/permitting_all_4_12_02.pdf
+Danville,Virginia,City,42590,Cityworks PLL,in use,CityView,The city asked for help moving over in spring 2020,,,https://danvilleva.gov/DocumentCenter/View/25410/19-20-103-RFP-Cityworks-to-PLL-Migration?bidId=,
+Fairfax County,Virginia,County,1150309,Accela,in use,"FIDO, PAWS and ProjectDox","The main switch was October 31, 2022. The public name is PLUS.",,,https://www.fairfaxcounty.gov/landdevelopment/news-and-information,https://plus.fairfaxcounty.gov/CitizenAccess/Login.aspx
+Hanover County,Virginia,County,109979,TRAKiT (CentralSquare),in use,,,,,https://communitydevelopment.hanovercounty.gov/eTRAKiT/,
+Montgomery County,Virginia,County,99721,OpenGov,in use,,"Live since January 5, 2026",,,https://www.montgomerycountyva.gov/1/news/n/2026/01/05/montgomery-county-launches-new-online-permitting-system,
+Richmond,Virginia,City,226610,Tyler EPL (EnerGov),in use,Cornerstone,Used since May 2016,,,https://www.rva.gov/sites/default/files/2019-09/2020-02_PermitsAndInspections.pdf,
+Roanoke,Virginia,City,100011,TRAKiT (CentralSquare),in use,,,,,https://trakit.roanokeva.gov/eTrakit/,
+Virginia Board of Accountancy,Virginia,State,,Evoke,in use,MyLicenseOffice,"Project from June 2024, planned to end September 2025","$1,458,785 is the latest estimate. It began at $972,800.",,https://www.vita.virginia.gov/media/vitavirginiagov/it-governance/quarterly-list-of-major-it-projects/pdf/November-2025-Quarterly-List-of-Major-IT-Projects.pdf,
+Virginia environmental permits (DEQ),Virginia,State,,Oracle OPAL,bought or planned,"CEDS, an older system",Planned in the 2024 to 2026 technology plan,,,https://www.vita.virginia.gov/media/vitavirginiagov/it-governance/agency-it-strategic-plans/2024-2026/ITSP_FY24-26_440_summary.pdf,
+Virginia health licensing (Department of Health Professions),Virginia,State,,Evoke,bought or planned,MyLicense,Planned. The project is listed for May 2027 to June 2031.,$14.5 million estimate,,https://www.vita.virginia.gov/media/vitavirginiagov/it-governance/quarterly-list-of-major-it-projects/pdf/November-2025-Quarterly-List-of-Major-IT-Projects.pdf,
+Bainbridge Island,Washington,City,24825,SmartGov,in use,,,,,https://www.portorchardwa.gov/m/newsflash/home/detail/138,
+Bremerton,Washington,City,43505,SmartGov,in use,,,,,https://www.portorchardwa.gov/m/newsflash/home/detail/138,
+Chelan-Douglas Health District,Washington,Regional,,SmartGov,in use,,,,Used for environmental health.,https://www.cdhd.wa.gov/smartgov,
+Clark County,Washington,County,503311,POSSE,in use,,Support contract from 2021,"About $150,000 for a version upgrade in 2026",,https://clark.wa.gov/sites/default/files/media/document/2025-10/2026-ab-community-development.pdf,
+Everett,Washington,City,110629,TRAKiT (CentralSquare),in use,,,,,https://onlinepermits.everettwa.gov/etrakit/,
+Fife,Washington,City,10999,SmartGov,in use,,,,,https://www.fifewa.gov/477/Permitting,
+Kent,Washington,City,136588,AMANDA,in use,,,,,https://www.kentwa.gov/departments/econ-community-dev/city-planning-copy,
+Kitsap County,Washington,County,275611,SmartGov,in use,,Used since May 2012. The county asked for bids on a new or upgraded system in 2026.,,,https://www.kitsap.gov/das/Documents/2025-005%20RFP%20Kitsap%20County%20Community%20Develpment%20Permitting%20Software.pdf,https://www.kitsap.gov/dis/Pages/Applications.aspx ; https://app.leg.wa.gov/ReportsToTheLegislature/home/GetPDF?fileName=CommerceReports+2024+LGD+Digital+Permitting+FINAL_5309a3bd-829d-4c0e-87b7-8b7e3c542fc7.pdf
+Lake Forest Park,Washington,City,13630,iWorQ,in use,Accela,"New permits since July 1, 2025","$19,000 the first year, then $18,500 a year",,https://www.cityoflfp.gov/Archive/ViewFile/Item/2517,https://www.cityoflfp.gov/165/Permit-Center
+North Bend,Washington,City,7461,Cloudpermit,in use,PDF forms,"New portal since October 19, 2026",,,https://northbendwa.gov/m/newsflash/Home/Detail/2772,https://www.northbendwa.gov/DocumentCenter/View/11244/CloudPermit_Customer-Guidance
+Port Orchard,Washington,City,15587,SmartGov,in use,,In use. Its Camino front page was due to be replaced by the end of 2026.,,,https://www.portorchardwa.gov/m/newsflash/home/detail/138,
+Poulsbo,Washington,City,11975,SmartGov,in use,,,,,https://www.portorchardwa.gov/m/newsflash/home/detail/138,
+Seattle,Washington,City,737015,Accela,in use,Hansen,Live since 2018. The public name is Seattle Services Portal.,$5.5 million in 2016 and $5.1 million in 2017 for the transportation department's part,,https://seattle.gov/documents/departments/financedepartment/1621adoptedcip/sdotcap.pdf,https://www.seattle.gov/documents/Departments/CityAuditor/auditreports/2023/ConstructionPermittingAudit_final.pdf ; https://www.seattle.gov/construction-and-inspections/resources/research-a-project
+Skagit County,Washington,County,129523,Tyler EPL (EnerGov),in use,,In use. Commissioners chose it in November 2022.,"The county expected about $600,000 the first year, then about $130,000 a year",,https://www.govtech.com/computing/software-upgrade-to-streamline-permitting-in-skagit-county-wash,https://www.skagitcountywa.gov/services/planning-and-building/
+Tukwila,Washington,City,21798,SmartGov,in use,,"Live since October 6, 2026",,,https://www.tukwilawa.gov/city-to-launch-new-smartgov-permitting-system-on-october-6/,
+Yakima,Washington,City,96968,SmartGov,in use,,,,,https://www.yakimawa.gov/services/planning/files/2017/12/Create-an-Account-SMARTGov-Portal.pdf,
+Clarksburg,West Virginia,City,16061,Cloudpermit,in use,,,,,https://www.clarksburgwv.gov/residents/permits/,
+Morgantown,West Virginia,City,30347,Cityworks PLL,in use,,,,,https://www.morgantownwv.gov/690/PLL-Help,
+Fitchburg,Wisconsin,City,29609,OpenGov,in use,,,,,https://www.fitchburgwi.gov/136/Building-Inspection,
+Milwaukee,Wisconsin,City,577222,Accela,in use,"NSS, the city’s older system","Live since October 3, 2016. The public name is LMS.",,,https://city.milwaukee.gov/DNS/Property-Information.htm,https://city.milwaukee.gov/ImageLibrary/Groups/ccLicenses/LD_Newsletter_Winter_2025.pdf
+Wisconsin Rapids,Wisconsin,City,18877,MyGov,in use,,,,,https://www.wirapids.gov/DocumentCenter/View/2636/RFP-for-Assessment-Services-RFP-Dated-2026-04-01,
+Teton County,Wyoming,County,23331,CityView,in use,,Used since May 2008,"$27,390 plus travel to move to the browser version. Yearly support was $21,291.",,https://www.tetoncountywy.gov/DocumentCenter/View/5475/0102-07-CityView-Workspace-Contract,
