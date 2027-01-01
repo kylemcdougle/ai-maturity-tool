@@ -1,5 +1,29 @@
 [
 {
+"g": "Alexander City",
+"s": "AL",
+"k": "City",
+"sw": "Cityworks PLL",
+"was": "",
+"since": "",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.alexandercityal.gov/building/page/permit-portal-pll"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Cityworks PLL",
+"xy": [
+687.8,
+426.7
+],
+"pop": 14843,
+"sw1": false
+},
+{
 "g": "Auburn",
 "s": "AL",
 "k": "City",
@@ -122,6 +146,54 @@
 ],
 "pop": 228954,
 "sw1": true
+},
+{
+"g": "Orange Beach",
+"s": "AL",
+"k": "City",
+"sw": "Citizenserve",
+"was": "",
+"since": "",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.orangebeachal.gov/182/Permit-Portal"
+]
+],
+"note": "Business licenses and utilities use OpenGov.",
+"st": "live",
+"grp": "Citizenserve",
+"xy": [
+662.6,
+489.8
+],
+"pop": 8095,
+"sw1": false
+},
+{
+"g": "Wasilla",
+"s": "AK",
+"k": "City",
+"sw": "Citizenserve",
+"was": "",
+"since": "",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.cityofwasilla.gov/677/Administrative-Permits"
+]
+],
+"note": "Used for planning permits.",
+"st": "live",
+"grp": "Citizenserve",
+"xy": [
+113.8,
+541.3
+],
+"pop": 9054,
+"sw1": false
 },
 {
 "g": "Maricopa County",
@@ -378,6 +450,30 @@
 ],
 "pop": 19251,
 "sw1": false
+},
+{
+"g": "Alameda",
+"s": "CA",
+"k": "City",
+"sw": "Accela",
+"was": "Camino, for plan uploads",
+"since": "In use. All plan uploads moved to it on March 4, 2024.",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.alamedaca.gov/Departments/Planning-Building-and-Transportation/Apply-for-a-Building-Permit"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Accela",
+"xy": [
+37.5,
+262.3
+],
+"pop": 78280,
+"sw1": true
 },
 {
 "g": "Antioch",
@@ -1073,11 +1169,15 @@
 "https://development.saccounty.gov/content/cd/us/en/building-permits-inspection.html"
 ],
 [
+"County fee notice, 2025",
+"https://development.saccounty.gov/content/cd/us/en/building-permits-inspection/news/technology-fee-notice-2025.html"
+],
+[
 "Official page",
 "https://actonline.saccounty.gov/CitizenAccess/Default.aspx"
 ]
 ],
-"note": "",
+"note": "To help pay, the county proposed raising its technology fee from 4.5% to 6.5% in 2025.",
 "grp": "Accela",
 "st": "live",
 "xy": [
@@ -1503,9 +1603,13 @@
 [
 "County page",
 "https://ouraycountyco.gov/212/Building-Information"
+],
+[
+"County fee resolution, 2024",
+"https://ouraycountyco.gov/DocumentCenter/View/20684/D-1-----2024-037-Revised-Land-Use-Fee-Schedule-FINAL"
 ]
 ],
-"note": "",
+"note": "A 4% technology fee on building permits helps pay for it.",
 "st": "live",
 "grp": "Cloudpermit",
 "xy": [
@@ -2865,15 +2969,19 @@
 "k": "County",
 "sw": "OpenGov",
 "was": "",
-"since": "",
+"since": "Supervisors awarded the contract on March 26, 2024",
 "cost": "",
 "src": [
+[
+"Board minutes, March 2024",
+"https://www.polkcountyiowa.gov/umbraco/Api/BoardMinutesAttachmentsApi/GetAttachment?meetingId=2423&attachmentType=Minutes"
+],
 [
 "Official page",
 "https://www.polkcountyiowa.gov/public-works/air-quality/construction-permits/"
 ]
 ],
-"note": "Used for air quality permits.",
+"note": "Used by public works and for air quality permits.",
 "grp": "OpenGov",
 "st": "live",
 "xy": [
@@ -4004,17 +4112,157 @@
 "sw1": false
 },
 {
+"g": "Amesbury",
+"s": "MA",
+"k": "City",
+"sw": "OpenGov",
+"was": "PG Govern, in a 2007 state guide",
+"since": "In use",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.amesburyma.gov/208/Residential-Commercial-Permits"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+907.8,
+155.5
+],
+"pop": 17366,
+"sw1": false
+},
+{
+"g": "Amherst",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "Accela, in a 2007 state guide",
+"since": "In use",
+"cost": "",
+"src": [
+[
+"Town page",
+"https://www.amherstma.gov/1192/Permits-Inspections"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+885.1,
+173.1
+],
+"pop": 39263,
+"sw1": false
+},
+{
+"g": "Arlington",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "In use",
+"cost": "",
+"src": [
+[
+"Town page",
+"https://www.arlingtonma.gov/departments/inspectional-services"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+906.8,
+166.3
+],
+"pop": 46308,
+"sw1": false
+},
+{
+"g": "Barnstable",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "ViewPermit",
+"since": "In use",
+"cost": "",
+"src": [
+[
+"Town page",
+"https://barnstable.gov/departments/building/Online-Permit-Center.asp"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "The state guide lists MUNIS there in 2007.",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+924.9,
+178.3
+],
+"pop": 48916,
+"sw1": true
+},
+{
+"g": "Bedford",
+"s": "MA",
+"k": "Town",
+"sw": "PermitEyes",
+"was": "",
+"since": "Live since June 8, 2020",
+"cost": "$37,700 state grant for online permits, fiscal year 2019",
+"src": [
+[
+"Town page",
+"https://www.bedfordma.gov/172/Online-Permitting"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "PermitEyes",
+"xy": [
+904.4,
+165.1
+],
+"pop": 14383,
+"sw1": false
+},
+{
 "g": "Berkley",
 "s": "MA",
 "k": "Town",
 "sw": "OpenGov",
 "was": "",
 "since": "Starts January 1, 2027",
-"cost": "",
+"cost": "$45,000 state grant for online permits, fiscal year 2026",
 "src": [
 [
 "Town news",
 "https://townofberkleyma.gov/a-better-way-to-permit-is-coming-to-berkley/"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
 ]
 ],
 "note": "",
@@ -4025,6 +4273,90 @@
 178.5
 ],
 "pop": 6764,
+"sw1": false
+},
+{
+"g": "Braintree",
+"s": "MA",
+"k": "Town",
+"sw": "PermitEyes",
+"was": "",
+"since": "In use",
+"cost": "$109,500 state grant for online permits, fiscal year 2024",
+"src": [
+[
+"Town page",
+"https://www.braintreema.gov/621/Online-Permitting"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "PermitEyes",
+"xy": [
+910.5,
+170.3
+],
+"pop": 39143,
+"sw1": false
+},
+{
+"g": "Brockton",
+"s": "MA",
+"k": "City",
+"sw": "Citizenserve",
+"was": "PeopleGIS",
+"since": "New permits since April 4, 2022",
+"cost": "$136,000 state grant for online permits, fiscal year 2021",
+"src": [
+[
+"City news, April 2022",
+"https://brockton.gov/news/city-of-brockton-launches-e-permitting-system/"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Citizenserve",
+"xy": [
+911,
+173
+],
+"pop": 105643,
+"sw1": true
+},
+{
+"g": "Brookline",
+"s": "MA",
+"k": "Town",
+"sw": "Accela",
+"was": "",
+"since": "In use since at least 2007",
+"cost": "",
+"src": [
+[
+"Town page",
+"https://www.brooklinema.gov/187/Online-Permits"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Accela",
+"xy": [
+907.8,
+168
+],
+"pop": 63191,
 "sw1": false
 },
 {
@@ -4056,13 +4388,17 @@
 "s": "MA",
 "k": "City",
 "sw": "OpenGov",
-"was": "",
+"was": "Accela, in a 2007 state guide",
 "since": "Live since July 1, 2025",
 "cost": "",
 "src": [
 [
 "City page",
 "https://www.framinghamma.gov/4035/OpenGov"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
 ]
 ],
 "note": "",
@@ -4097,6 +4433,98 @@
 171.5
 ],
 "pop": 14833,
+"sw1": false
+},
+{
+"g": "Lunenburg",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "In use",
+"cost": "$40,000 state grant for online permits, fiscal year 2017",
+"src": [
+[
+"Town page",
+"https://www.lunenburgma.gov/180/Building-Department"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+896.6,
+164.7
+],
+"pop": 11782,
+"sw1": false
+},
+{
+"g": "Marlborough",
+"s": "MA",
+"k": "City",
+"sw": "OpenGov",
+"was": "GeoTMS, in a 2007 state guide",
+"since": "In use",
+"cost": "$15,000 state grant for online permits, fiscal year 2016",
+"src": [
+[
+"City page",
+"https://www.marlborough-ma.gov/513/Applications"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+900.8,
+169.5
+],
+"pop": 41793,
+"sw1": false
+},
+{
+"g": "Mashpee",
+"s": "MA",
+"k": "Town",
+"sw": "PermitEyes",
+"was": "GeoTMS, in a 2007 state guide",
+"since": "In use",
+"cost": "$70,330 state grant for online permits, fiscal year 2018",
+"src": [
+[
+"Town page",
+"https://www.mashpeema.gov/1470/Online-Permitting---PermitEyes"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "PermitEyes",
+"xy": [
+922.3,
+180.2
+],
+"pop": 15060,
 "sw1": false
 },
 {
@@ -4158,11 +4586,15 @@
 "sw": "PermitEyes",
 "was": "Paper",
 "since": "",
-"cost": "",
+"cost": "$53,000 state grant for online permits, fiscal year 2023",
 "src": [
 [
 "Town news",
 "https://www.millisma.gov/page/millis-launches-permiteyes-e-permitting-system/"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
 ]
 ],
 "note": "",
@@ -4173,6 +4605,150 @@
 172.6
 ],
 "pop": 8460,
+"sw1": false
+},
+{
+"g": "Montague",
+"s": "MA",
+"k": "Town",
+"sw": "Citizenserve",
+"was": "MGMS, in a 2007 state guide",
+"since": "In use",
+"cost": "",
+"src": [
+[
+"Town page",
+"https://montague-ma.gov/p/417/Building-Department-On-line-Permits"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Citizenserve",
+"xy": [
+883.9,
+169.4
+],
+"pop": 8580,
+"sw1": false
+},
+{
+"g": "Needham",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "Live since March 18, 2020",
+"cost": "$23,500 state grant for online permits, fiscal year 2020",
+"src": [
+[
+"Town page",
+"https://needhamma.gov/227/Building-Department"
+],
+[
+"Town launch note, 2020",
+"https://www.needhamma.gov/1228/Easy-Permits"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+906.3,
+169.5
+],
+"pop": 32091,
+"sw1": false
+},
+{
+"g": "Northampton",
+"s": "MA",
+"k": "City",
+"sw": "OpenGov",
+"was": "GeoTMS, in a 2007 state guide",
+"since": "Live since June 29, 2026",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.northamptonma.gov/702/Building"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "It also serves the town of Williamsburg.",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+883.4,
+174.5
+],
+"pop": 29571,
+"sw1": false
+},
+{
+"g": "Northborough",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "GeoTMS, in a 2007 state guide",
+"since": "Required for street, water and sewer permits since September 1, 2022",
+"cost": "",
+"src": [
+[
+"Town page",
+"https://www.northboroughma.gov/public-works/pages/online-permit-center"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+899.5,
+170.5
+],
+"pop": 15741,
+"sw1": false
+},
+{
+"g": "Orleans",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "In use",
+"cost": "$9,500 state grant for online permits, fiscal year 2022",
+"src": [
+[
+"Town page",
+"https://www.orleansma.gov/191/Online-Permitting"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+929.4,
+174.9
+],
+"pop": 6307,
 "sw1": false
 },
 {
@@ -4197,6 +4773,62 @@
 172.4
 ],
 "pop": 18361,
+"sw1": false
+},
+{
+"g": "Pittsfield",
+"s": "MA",
+"k": "City",
+"sw": "PermitEyes",
+"was": "PG Govern, in a 2007 state guide",
+"since": "In use",
+"cost": "",
+"src": [
+[
+"City page",
+"https://www.pittsfieldma.gov/627/Public-Works-Engineering"
+],
+[
+"State guide, 2007",
+"https://www.mass.gov/doc/permittingguidesoftwareguidepdf/download"
+]
+],
+"note": "All public works permits go through it.",
+"st": "live",
+"grp": "PermitEyes",
+"xy": [
+872.9,
+174.1
+],
+"pop": 43927,
+"sw1": false
+},
+{
+"g": "Plymouth",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "No paper since 2023",
+"cost": "$100,000 state grant for online permits, fiscal year 2022",
+"src": [
+[
+"Town page",
+"https://www.plymouth-ma.gov/349/Inspectional-Services"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+917.4,
+174.2
+],
+"pop": 61217,
 "sw1": false
 },
 {
@@ -4230,11 +4862,15 @@
 "sw": "PermitEyes",
 "was": "Accela",
 "since": "",
-"cost": "",
+"cost": "$150,000 state grant for online permits, fiscal year 2021",
 "src": [
 [
 "City page",
 "https://www.taunton-ma.gov/169/Online-Building-Permits"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
 ]
 ],
 "note": "",
@@ -4246,6 +4882,86 @@
 ],
 "pop": 59408,
 "sw1": true
+},
+{
+"g": "Wellfleet",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "Live since February 5, 2024",
+"cost": "$190,708 state grant for online permits, fiscal year 2023",
+"src": [
+[
+"Town page",
+"https://www.wellfleet-ma.gov/356/All-Applications-for-Health-and-Conserva"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+927.8,
+171.9
+],
+"pop": 3566,
+"sw1": false
+},
+{
+"g": "West Boylston",
+"s": "MA",
+"k": "Town",
+"sw": "PermitLink",
+"was": "",
+"since": "",
+"cost": "",
+"src": [
+[
+"Town news",
+"https://www.westboylston-ma.gov/home/news/online-permitting-now-available-building-department-permits"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Another product",
+"xy": [
+896.9,
+170
+],
+"pop": 7877,
+"sw1": false
+},
+{
+"g": "Wrentham",
+"s": "MA",
+"k": "Town",
+"sw": "OpenGov",
+"was": "",
+"since": "In use",
+"cost": "$171,613 state grant for online permits, fiscal year 2024",
+"src": [
+[
+"Town page",
+"https://www.wrentham.gov/637/Online-Permitting"
+],
+[
+"State grant list",
+"https://www.mass.gov/info-details/community-compact-it-grant-recipients"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+906.1,
+174.7
+],
+"pop": 12178,
+"sw1": false
 },
 {
 "g": "Delta Township",
@@ -4490,6 +5206,30 @@
 ],
 "pop": 311527,
 "sw1": true
+},
+{
+"g": "Jackson",
+"s": "MS",
+"k": "City",
+"sw": "OpenGov",
+"was": "",
+"since": "In use. The city posts its 2026 permit counts from it.",
+"cost": "",
+"src": [
+[
+"City page",
+"https://jacksonms.gov/government/city-departments/planning-and-development/"
+]
+],
+"note": "",
+"st": "live",
+"grp": "OpenGov",
+"xy": [
+608.9,
+448.1
+],
+"pop": 153701,
+"sw1": false
 },
 {
 "g": "Branson",
@@ -8312,6 +9052,34 @@
 "sw1": true
 },
 {
+"g": "Anacortes",
+"s": "WA",
+"k": "City",
+"sw": "SmartGov",
+"was": "",
+"since": "In use",
+"cost": "$197,335 state grant to go digital, 2024",
+"src": [
+[
+"City page",
+"https://www.anacorteswa.gov/1382/Permit-Applications-Documents"
+],
+[
+"State grant news, 2024",
+"https://www.commerce.wa.gov/commerce-awards-3-million-to-boost-housing-production-pipeline/"
+]
+],
+"note": "",
+"st": "live",
+"grp": "SmartGov",
+"xy": [
+99.1,
+25.5
+],
+"pop": 17637,
+"sw1": false
+},
+{
 "g": "Bainbridge Island",
 "s": "WA",
 "k": "City",
@@ -8540,6 +9308,34 @@
 "sw1": true
 },
 {
+"g": "Lewis County",
+"s": "WA",
+"k": "County",
+"sw": "SmartGov",
+"was": "",
+"since": "In use",
+"cost": "$78,635 state grant to go digital, 2024",
+"src": [
+[
+"County page",
+"https://lewiscountywa.gov/departments/community-development/building-inspections/"
+],
+[
+"State grant news, 2024",
+"https://www.commerce.wa.gov/commerce-awards-3-million-to-boost-housing-production-pipeline/"
+]
+],
+"note": "",
+"st": "live",
+"grp": "SmartGov",
+"xy": [
+90.4,
+68.4
+],
+"pop": 82149,
+"sw1": false
+},
+{
 "g": "North Bend",
 "s": "WA",
 "k": "City",
@@ -8697,6 +9493,30 @@
 49.5
 ],
 "pop": 21798,
+"sw1": false
+},
+{
+"g": "Woodinville",
+"s": "WA",
+"k": "City",
+"sw": "Accela",
+"was": "",
+"since": "In use since 2018. In 2026 the city asked for bids on a new system.",
+"cost": "The new system has a budget of $250,000 for the whole project",
+"src": [
+[
+"City bid request, June 2026",
+"https://omwbe.wa.gov/bid-opportunities/rfp-ds-26-0001-permit-software-upgrade-project"
+]
+],
+"note": "",
+"st": "live",
+"grp": "Accela",
+"xy": [
+101,
+43.8
+],
+"pop": 13069,
 "sw1": false
 },
 {

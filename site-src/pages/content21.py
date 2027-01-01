@@ -35,7 +35,7 @@ def csvs():
     n4=wr('permit-project-reviews.csv',['place','state_or_country','record','year','what_it_says','source'],R)
     return n1,n2,n3,n4,tot
 def data():
-    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n4)==(30,35,9) and n3>=355 and tot==27131,(n1,n2,n3,n4,tot)
+    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;n6=len(list(csv.reader(open(OUT+'permit-software-grants.csv',encoding='utf-8-sig'))))-1;assert n6>=102 and n5==38 and (n1,n2,n4)==(30,35,9) and n3>=355 and tot==27131,(n1,n2,n3,n4,tot)
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
         'Some samples are small. San Francisco has only 22 permits in it and New York City has 26. The Kansas City and Honolulu records are older. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
@@ -46,15 +46,18 @@ def data():
         ['Permits counted, middle wait and slowest tenth, for both years','The change, and the usual swing from month to month',f'A second file with <a href="{U}permit-penalty-study-counts.csv">the counts behind it</a>, so you can run it again'],
         'It shows what happened, not what caused it. The waits include days when the applicant was fixing plans. Ten places is a small group.','/do-penalties-make-permits-faster/','Read the study'),
        ('software','Which government uses which software','permit-software-by-government.csv',n3,f'{n3} cities, counties, towns and state offices, and the permit or license software each one uses.',
-        ['Government, state, kind and number of people','The product now, the one before it, the start date and the price, where we found them','Links to the record or news story'],
+        ['Government, state, kind and number of people','The product now, the one before it, the start date and the price or grant, where we found them','Links to the record or news story'],
         'This is not market share. It shows what we could prove. Some governments use more than one product. A blank means the pages we read did not say.','/permit-software-map/','See the map'),
+       ('grants','Grants for permit systems','permit-software-grants.csv',n6,f'{n6} state grants that helped pay for a permit or code enforcement system, in Massachusetts, Washington, New York and Colorado.',
+        ['Place, state and number of people','How much they got, when, and from which program','What the money was for, and a link to the state record'],
+        'A grant is what the state gave, not the full price. Other states may have grants we did not find. We did not look at the places that asked and lost.','/permit-software-grants/','Find a grant'),
        ('reviews','What official reviews found','permit-project-reviews.csv',n4,f'{n4} public reviews of permit and license projects, from 2015 to 2026.',
         ['Place, record and year','One or two facts on cost, time or results','A link to the record'],
         'Auditors look for problems, and most reports describe a past moment. Nine records are not a study.','/permit-system-lessons-learned/','Read the lessons')]
     import repo_docs;repo_docs.write(S,OUT,U,D)
     ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2027-01-01','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
     ld=json.dumps(ld);assert '<' not in ld and '&' not in ld
-    B=page('Permit data you can use',"Five free files on wait times, deadline laws, late-permit penalties, software and past projects. Put them in your report, your council memo or your class.",sc('market')+'\n\n<!-- wp:html -->\n<script type="application/ld+json">'+ld+'</script>\n<!-- /wp:html -->\n\n'+
+    B=page('Permit data you can use',"Six free files on wait times, deadline laws, late-permit penalties, software, grants and past projects. Put them in your report, your council memo or your class.",sc('market')+'\n\n<!-- wp:html -->\n<script type="application/ld+json">'+ld+'</script>\n<!-- /wp:html -->\n\n'+
      '\n\n'.join(grp(h(t,anchor=i)+'\n\n'+p(d)+'\n\n'+ls(cols_)+'\n\n'+p('<strong>Know the limits:</strong> '+w)+'\n\n'+btns([(f'Download {n} rows',U+f),(lt,lu)]),bg='secondary' if k%2 else 'accent-2') for k,(i,t,f,n,d,cols_,w,lu,lt) in enumerate(S))+'\n\n'+
      grp(h('How to use it',anchor='terms')+'\n\n'+ls(['<strong>It is free.</strong> Use it in reports, news, classes and code. You do not need to ask.','<strong>Name us.</strong> Write "G3C, g3c.io/permit-data" and the date you downloaded it.','<strong>Check the source.</strong> Every row links to an official record. If you will act on a number, open that link first.','<strong>It comes as is.</strong> We fix mistakes when we find them, and the files change over time.'])+'\n\n'+p('The files open in Excel, Google Sheets or any spreadsheet.'),bg='secondary')+'\n\n'+
      grp(h('Help us make it better')+'\n\n'+p('Is your city missing? Does your county count days in a different way? Do you study permits or housing? Send us a link to your public records or tell us what you are working on. We will run the same math and add your place.')+'\n\n'+btns([('Write to us','/contact/'),('Ask in the forum','/forum/')]))+'\n\n'+

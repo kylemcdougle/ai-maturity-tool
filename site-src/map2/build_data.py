@@ -3,7 +3,7 @@ import csv,json,re,subprocess,os,sys
 sys.path.insert(0,'/home/claude/map2')
 import geonamescache
 from bs4 import BeautifulSoup as BS
-import rec,rec2,rec3,rec4,ri
+import rec,rec2,rec3,rec4,rec5,ri
 S={'Alabama':'AL','Alaska':'AK','Arizona':'AZ','Arkansas':'AR','California':'CA','Colorado':'CO','Connecticut':'CT','Delaware':'DE','District of Columbia':'DC','Florida':'FL','Georgia':'GA','Hawaii':'HI','Idaho':'ID','Illinois':'IL','Indiana':'IN','Iowa':'IA','Kansas':'KS','Kentucky':'KY','Louisiana':'LA','Maine':'ME','Maryland':'MD','Massachusetts':'MA','Michigan':'MI','Minnesota':'MN','Mississippi':'MS','Missouri':'MO','Montana':'MT','Nebraska':'NE','Nevada':'NV','New Hampshire':'NH','New Jersey':'NJ','New Mexico':'NM','New York':'NY','North Carolina':'NC','North Dakota':'ND','Ohio':'OH','Oklahoma':'OK','Oregon':'OR','Pennsylvania':'PA','Rhode Island':'RI','South Carolina':'SC','South Dakota':'SD','Tennessee':'TN','Texas':'TX','Utah':'UT','Vermont':'VT','Virginia':'VA','Washington':'WA','West Virginia':'WV','Wisconsin':'WI','Wyoming':'WY'}
 SN={v:k for k,v in S.items()}
 OLD='/home/claude/map2/old124.csv'
@@ -29,9 +29,9 @@ def merge(L):
         elif r['note'] and not re.search('CHECK|NEED|404|seen in',r['note']):d['note']=r['note']
         new=[x for x in r['src'] if 'NEEDURL' not in x[1]]
         d['src']=new+[x for x in d['src'] if x[1] not in [n[1] for n in new]]
-merge(rec.R);merge([r for r in rec2.R2 if (r['g'],r['s']) not in rec3.DROP]);merge(ri.RI);merge(rec3.R3);merge(rec4.R4)
-for r in rec4.R4:D[(r["g"],r["s"])]["st"]=r["st"]
-for k,f in list(rec3.FIX.items())+list(rec3.FIX2.items())+list(rec4.FIX4.items()):
+merge(rec.R);merge([r for r in rec2.R2 if (r['g'],r['s']) not in rec3.DROP]);merge(ri.RI);merge(rec3.R3);merge(rec4.R4);merge(rec5.R5)
+for r in rec4.R4+rec5.R5:D[(r["g"],r["s"])]["st"]=r["st"]
+for k,f in list(rec3.FIX.items())+list(rec3.FIX2.items())+list(rec4.FIX4.items())+list(rec5.FIX5.items()):
     assert k in D,k
     f=dict(f);add=f.pop('add',None);D[k].update(f)
     if add:srcadd(D[k],add)
@@ -84,7 +84,7 @@ print('places',len(D),'no position',bad,'city not found',miss)
 CP=json.load(open('/home/claude/map2/census.json'))
 for d in D.values():
     d['pop']=CP.get(d['g']+'|'+d['s'],0);w=d['was']
-    d['sw1']=bool(w) and '2002 federal survey' not in w and not re.match(r'(Paper|PDF forms|Older systems|An older)',w)
+    d['sw1']=bool(w) and not re.search('2002 federal survey|2007 state guide',w) and not re.match(r'(Paper|PDF forms|Older systems|An older)',w)
 L=sorted(D.values(),key=lambda d:(SN[d['s']],d['g']))
 json.dump(L,open('/home/claude/map2/final.json','w'),ensure_ascii=False,indent=0)
 from collections import Counter

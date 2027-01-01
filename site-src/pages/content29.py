@@ -53,9 +53,9 @@ CSS='''#sw{--i:#1d2170;--r:#d9342a;--y:#ffe14d;--m:#c4e6d5;color:var(--i);font-s
 def tool_():
     opt=lambda a:''.join(f'<option value="{v}">{t}</option>' for v,t in a)
     F='<div class="f"><label>Software<select id="sp"><option value="">Any software</option></select></label><label>State<select id="ss">'+opt([('','All states')]+sorted(SN.items(),key=lambda x:x[1]))+'</select></label><label>Kind<select id="sk">'+opt([('','Any kind'),('c','City or town'),('o','County'),('s','State office')])+'</select></label><label>Size<select id="sv">'+opt([('','Any size'),('1','Under 10,000 people'),('2','10,000 to 50,000'),('3','50,000 to 250,000'),('4','Over 250,000')])+'</select></label><label>Search<input id="sq" type="search" placeholder="A town, county or product" autocomplete="off"></label></div>'
-    C='<div class="c" role="group" aria-label="Show only">'+''.join(f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>' for k,t in(('','Everything'),('z','Switched software'),('c','With a price'),('n','In the news')))+'</div>'
+    C='<div class="c" role="group" aria-label="Show only">'+''.join(f'<button type="button" data-f="{k}" aria-pressed="{"true" if not k else "false"}">{t}</button>' for k,t in(('','Everything'),('z','Switched software'),('c','With a price or grant'),('n','In the news')))+'</div>'
     M='<div class="top"><div class="mp">'+svg()+'<div id="st" hidden></div><button type="button" id="sb" hidden>Back to all states</button><p class="lg"><span><i></i>In use</span><span><i class="o"></i>Bought or planned</span><span>Tap a state to zoom in.</span></p></div><div id="sc" aria-live="polite"></div></div>'
-    T='<div class="tb"><table class="swt"><thead><tr>'+''.join(f'<th scope="col">{x}</th>' for x in('Place','Software now','Before','Started','Price','Read it yourself'))+'</tr></thead><tbody id="sr"></tbody></table></div><p style="margin:18px 0 0"><button type="button" id="sm" hidden>Show more</button></p>'
+    T='<div class="tb"><table class="swt"><thead><tr>'+''.join(f'<th scope="col">{x}</th>' for x in('Place','Software now','Before','Started','Price or grant','Read it yourself'))+'</tr></thead><tbody id="sr"></tbody></table></div><p style="margin:18px 0 0"><button type="button" id="sm" hidden>Show more</button></p>'
     js=plain(open('/home/claude/build/swmap.js').read(),'permit-software-map',True)
     return '<!-- wp:html -->\n<style>'+CSS+'</style>\n<div id="sw">'+F+C+f'<p id="sn" role="status">Loading {N} places.</p>'+M+T+'</div>\n<script>(function(){'+js+'})();</script>\n<!-- /wp:html -->'
 A=lambda t,u:f'<a href="{esc(u)}">{t}</a>'
@@ -67,15 +67,6 @@ def paytable():
         d=by[(g,s)];u=next((x for x in d['src'] if re.search(r'memo|agenda|contract|agreement|minutes|packet|resolution|proposal|file|fact sheet|^News:|tracker',x[0])),d['src'][0])
         o+=f'<tr><td>{esc(g)}, {s}<td>{d["pop"]:,}<td>{esc(d["sw"])}<td>{y}<td>{b}<td>{A(esc(u[0]),u[1])}'
     return '<!-- wp:html -->\n<div><figure class="fg"><table class="swt pa"><thead><tr>'+''.join(f'<th scope="col">{x}</th>' for x in('Place','People','Software','Each year','To start','Record'))+f'</tr></thead><tbody>{o}</tbody></table></figure></div>\n<!-- /wp:html -->'
-MO='January|February|March|April|May|June|July|August|September|October|November|December'
-def when(d):
-    t=d['since'];m=re.search(rf'({MO})( \d+,)? (\d{{4}})',t)
-    if m:return m[1][:3]+' '+m[3] if len(m[1])>4 else m[1]+' '+m[3]
-    m=re.search(r'\b(19|20)\d\d\b',t);return m[0] if m else 'No date found'
-def switches():
-    R=[d for d in L if d['sw1'] and not re.match('Three older|Software run|A system (with|that)|Nine separate|In 2021 the',d['was'])];o=''
-    for d in R:o+=f'<tr><td>{esc(d["g"])}, {d["s"]}<td>{esc(d["was"])}<td>{esc(d["sw"])}<td>{A(when(d),(d["src"][-1] if d["g"]=="Seattle" else d["src"][0])[1])}'
-    return len(R),'<div><figure class="fg"><table class="swt sh"><thead><tr>'+''.join(f'<th scope="col">{x}</th>' for x in('Place','Before','Now','Record'))+f'</tr></thead><tbody>{o}</tbody></table></figure></div>'
 def byprod():
     B={}
     for d in L:B.setdefault(d['grp'],[]).append(d)
@@ -94,18 +85,18 @@ def lean(B):
         t=re.sub(r'<!-- /?wp:[^\n]*?-->\n?','',m.group(0));t=re.sub(r'\n\s*\n+','\n',t).replace(' style="font-size:18px;line-height:1.6"','').replace(' style="font-size:clamp(26px, 3.6vw, 38px);line-height:1.2"','').strip();return '<!-- wp:html -->\n'+t+'\n<!-- /wp:html -->'
     return B[:i]+re.sub(K+r'(?:\s*'+K+')*',one,T,flags=re.S)+B[j:]
 def swmap():
-    s=stat();ns,sw=switches()
+    s=stat();nb=sum(1 for d in L if d['was'])
     B=page('Who uses which permit software?',f'See the permit and license software that {N} cities, counties, towns and state offices use. For many of them, you also get what they used before, when they switched, what it cost and the record or news story behind it.',
      grp(tool_(),size='1232px',bot='80px')+'\n\n'+
-     grp(h('What other places pay')+'\n\n'+p('These prices come from public records, from the smallest place to the largest. Each place buys different parts, so use them to check a quote, not to compare products.')+'\n\n'+paytable()+'\n\n'+btns([(f"See all {s['cost']} prices",'/permit-software-map/#prices'),('Work out your five-year cost','/permitting-software-total-cost/'),('Check the contract','/software-contract-checklist-government/')]),bg='secondary',size='1100px')+'\n\n'+
+     grp(h('What other places pay')+'\n\n'+p('These prices come from public records, from the smallest place to the largest. Each place buys different parts, so use them to check a quote, not to compare products.')+'\n\n'+paytable()+'\n\n'+btns([(f"See all {s['cost']} prices and grants",'/permit-software-map/#prices'),('Work out your five-year cost','/permitting-software-total-cost/'),('Find a grant','/permit-software-grants/')]),bg='secondary',size='1100px')+'\n\n'+
      grp(h('What to ask a neighbor')+'\n\n'+ls(['What did you spend that was not in the first price?','How long did old permits take to move over?','What do your counter staff say about it when nobody from the vendor is in the room?','What would you put in the contract if you could start again?'],True)+'\n\n'+btns([('Print 19 more questions','/software-reference-check-questions/'),('Ask in the forum','/forum/buying-software/')])+'\n\n'+
-      h('The same facts as plain lists')+'\n\n<!-- wp:html -->\n<details class="swd"><summary>'+f'{ns} places that switched</summary>{sw}</details><details class="swd"><summary>Every place, by product</summary>{byprod()}</details>\n<!-- /wp:html -->')+'\n\n'+
+      h('The same facts as plain lists')+'\n\n'+p(f'{nb} of these offices left one system for another, or left paper. <a href="/permit-software-switches/">See who switched, from what, and what they picked</a>.')+'\n\n<!-- wp:html -->\n<details class="swd"><summary>Every place, by product</summary>'+byprod()+'</details>\n<!-- /wp:html -->')+'\n\n'+
      grp(h('How to read this map')+'\n\n'+ls([
       f'<strong>Where it comes from.</strong> Almost every place is here because its own page, portal or public record names the product. A few come from a news story. We checked on {D}.',
       '<strong>It is not market share.</strong> It shows what we could prove. Rhode Island looks full because one state page lists its towns.',
       '<strong>A blank is not a no.</strong> "We did not find this" means the pages we read did not say.',
-      '<strong>Prices differ in kind.</strong> Some cover one year and some cover five. Some include the work to set it up. Read the record before you quote one.',
-      '<strong>Some facts are old.</strong> Most Maryland places come from a 2021 state survey. Some earlier systems come from a 2002 federal survey, so there may have been another one in between.',
+      '<strong>Prices differ in kind.</strong> Some cover one year and some cover five. Some include the work to set it up. A grant is what the state gave, not the full price. Read the record before you quote one.',
+      '<strong>Some facts are old.</strong> Most Maryland places come from a 2021 state survey. Some earlier systems come from a 2002 federal survey or a 2007 Massachusetts guide, so there may have been another one in between.',
       '<strong>More than one product.</strong> Some offices run several. We list the one that the page names.',
       '<strong>Not all links are official.</strong> Citizen Portal writes up public meetings and Civic IQ tracks contracts. Check the office\'s own record before you quote them.',
       'The number of people is from the 2020 Census. Dots that would overlap are moved apart a little.'])+'\n\n'+
@@ -113,7 +104,7 @@ def swmap():
       h('Is your office missing?')+'\n\n'+p('Send us the name of your government and a link to your permit page. Tell us what you used before, when you switched and what it cost, if you can. We will check it and add it.')+'\n\n'+btns([('Add my office','/contact/'),('Meet the companies','/permit-software-companies/')]),bg='secondary'))
     B=lean(B)
     for m in re.findall(r'href="(/[^"#]*)["#]',B):assert m.endswith('/'),m
-    open('/home/claude/pages/p_permit-software-map.html','w',encoding='utf-8').write(B);print('page',len(B.encode()),'bytes, switches',ns)
+    open('/home/claude/pages/p_permit-software-map.html','w',encoding='utf-8').write(B);print('page',len(B.encode()),'bytes, left another system or paper',nb)
 if __name__=='__main__':
     if 'data' in sys.argv:data()
     swmap()
