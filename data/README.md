@@ -78,7 +78,7 @@ The files open in Excel, Google Sheets or any spreadsheet. Text is saved as UTF-
 
 ## Which government uses which software
 
-**[permit-software-by-government.csv](permit-software-by-government.csv)**, 355 rows. 355 cities, counties, towns and state offices, and the permit or license software each one uses.
+**[permit-software-by-government.csv](permit-software-by-government.csv)**, 384 rows. 384 cities, counties, towns and state offices, and the permit or license software each one uses.
 
 | Column | What it means |
 |---|---|
@@ -98,6 +98,26 @@ The files open in Excel, Google Sheets or any spreadsheet. Text is saved as UTF-
 **Know the limits:** This is not market share. It shows what we could prove. Some governments use more than one product. A blank means the pages we read did not say.
 
 [See the map](https://g3c.io/permit-software-map/)
+
+## Grants for permit systems
+
+**[permit-software-grants.csv](permit-software-grants.csv)**, 102 rows. 102 state grants that helped pay for a permit or code enforcement system, in Massachusetts, Washington, New York and Colorado.
+
+| Column | What it means |
+|---|---|
+| `place` | City, town, county or group that got the money |
+| `state` | Two letters |
+| `people_2020_census` | 2020 Census count, blank for shared projects |
+| `amount_usd` | How much the state gave, in dollars |
+| `year` | Year of the grant |
+| `year_type` | Calendar year, or the state budget year (fiscal year) |
+| `program` | Name of the grant |
+| `what_it_paid_for` | What the state says the money was for |
+| `source` | Link to the state list or notice |
+
+**Know the limits:** A grant is what the state gave, not the full price. Other states may have grants we did not find. We did not look at the places that asked and lost.
+
+[Find a grant](https://g3c.io/permit-software-grants/)
 
 ## What official reviews found
 
