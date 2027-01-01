@@ -11,12 +11,18 @@ AXE=open('node_modules/axe-core/axe.min.js').read()
 TAGS=['wcag2a','wcag2aa','wcag21a','wcag21aa','wcag22aa']
 ks=sys.argv[1:] or sorted(os.path.basename(f)[:-5] for f in glob.glob('loc/*.html'))
 allv={}
+def gh(r):
+    # the software map reads its data file from GitHub, so hand the page the local copy
+    f='/home/claude/ai-maturity-tool/data/'+r.request.url.split('/data/')[-1].split('?')[0]
+    if '/data/' in r.request.url and os.path.isfile(f):r.fulfill(status=200,content_type='application/json',headers={'access-control-allow-origin':'*'},body=open(f,encoding='utf-8').read())
+    else:r.abort()
 with S() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome',args=['--no-sandbox'])
     for k in ks:
         for w,h in((390,844),(1280,800)):
             c=b.new_context(viewport={'width':w,'height':h},reduced_motion='reduce');g=c.new_page()
-            for q in('**/g3c.io/**','**/fonts.g*/**','**/*.jsdelivr.net/**','**/kylemcdougle.github.io/**'):g.route(q,lambda r:r.abort())
+            for q in('**/g3c.io/**','**/fonts.g*/**','**/*.jsdelivr.net/**'):g.route(q,lambda r:r.abort())
+            g.route('**/kylemcdougle.github.io/**',gh)
             g.goto(f'http://localhost:8131/loc/{k}.html',wait_until='domcontentloaded');g.wait_for_timeout(500)
             g.evaluate(AXE)
             r=g.evaluate('t=>axe.run(document,{runOnly:{type:"tag",values:t},rules:{"document-title":{enabled:false}},resultTypes:["violations"]})',TAGS)

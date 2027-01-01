@@ -94,3 +94,21 @@ IN (updated the same evening): Open States gives the text of the state's own PDF
 
 Leads for the 15 states still gray: Alabama 11-52-32 says 30 days then approved, but we only saw a copy with a note about a later version. Louisiana R.S. 33:113, Oklahoma 11 O.S. 45-104, Kentucky KRS 100.281, New Mexico 3-20-7, Alaska AS 29.40.110 and South Dakota 11-6 may have plat clocks. None was opened. Wisconsin's home permit rule (SPS 320.09) loaded, but the part we could read names no number of days.
 Tip: the Apify fetch tool opens most state law sites. Wisconsin needs /document/statutes/NUMBER, not the long address.
+
+# Found for the last 15 gray states, read once on December 31, 2026, late afternoon. NOT on the page yet.
+
+| State | Law | Address we read | What it says |
+|---|---|---|---|
+| AK | AS 29.40.110 | https://www.akleg.gov/basis/statutes.asp?media=print&secStart=29.40.110&secEnd=29.40.110 | Plats: 60 days after filing; late = approved, certificate on demand |
+| DE | 9 Del. C. 4811 (Kent) and 6811 (Sussex) | https://delcode.delaware.gov/title9/c048/index.html and /c068/index.html | Plats: 45 days (Kent counts from acceptance with all papers); late = approved, certificate on demand. New Castle chapter 30 names no clock |
+| IL | 65 ILCS 5/11-12-8 | https://ilga.gov/legislation/ilcs/documents/006500050K11-12-8.htm | City plats: plan commission 90 days preliminary, final 60 days from the last paper. Late on a final plat: 5 days written notice, then a court orders it recorded; damages if willful |
+| KY | KRS 100.281(1) | https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=26759 | All plats approved or disapproved within 90 days; no penalty in that section |
+| LA | R.S. 33:113 | https://www.legis.la.gov/legis/Law.aspx?d=88661 | Plats: 60 days; late = approved, certificate on demand; hearing first |
+| MD | Land Use 5-201 | https://mgaleg.maryland.gov/mgawebsite/Laws/StatuteText?article=glu&section=5-201 | Final plats: 30 days; late = approved, certificate on demand |
+| NV | NRS 278.02327, 278.330, 278.464, 278.4725 (as in AB 213 of 2023) | https://www.leg.state.nv.us/Session/82nd2023/Bills/AB/AB213_EN.pdf | Land use files: 10 workdays to say if complete, 5 for a fixed one; late = counts as complete. Maps: 45 days in Clark County and its cities, 60 elsewhere; late parcel or final map = approved. Current code page is too long for the fetch tool; read 278.350 before adding |
+| OK | 11 O.S. 47-115 | https://www.oscn.net/applications/oscn/DeliverDocument.asp?CiteID=76559 | Plats in cities over 200,000: 30 days; late = approved, certificate on demand. The law for smaller cities (45-104) names no clock |
+| OR | ORS 227.178 (cities), 215.427 (counties) | https://www.oregonlegislature.gov/bills_laws/ors/ors227.html and ors215.html | Land use: 30 days to say what is missing; 120 days (cities, and counties inside a growth boundary), 150 (other county land), 100 affordable housing, 63 expedited land division. Late = refund the unspent fee or half, whichever is more, and the applicant can ask a court to order approval |
+| SD | SDCL 11-6-32 | https://sdlegislature.gov/Statutes/11-6-32 | City plats: 90 days; late = approved, certificate on demand |
+
+Still to open: Alabama 11-52-32, Colorado 31-23-215, New Mexico 3-20-7 (https://nmonesource.com/nmos/nmsa/en/item/4362/index.do#!b/3-20-7, needs a real browser), Mississippi and Nebraska (nothing found in chapters 16, 19, 23). Open States searches for a building permit clock in these 15 states found no signed law.
+Room: the page is at 64.4 KB. Relative map paths, buttons made by script and plain quotes in data-r would free about 8 KB.

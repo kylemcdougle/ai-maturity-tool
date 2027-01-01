@@ -2,7 +2,7 @@
 from kit2 import *
 import csv,io,os
 from bs4 import BeautifulSoup as BS
-D='December 31, 2026';OUT=next(d for d in('/home/claude/mainwt/data/','/home/claude/ai-maturity-tool/data/') if os.path.isdir(os.path.dirname(d.rstrip('/'))+'/.git') or os.path.isfile(os.path.dirname(d.rstrip('/'))+'/.git'));U='https://kylemcdougle.github.io/ai-maturity-tool/data/'
+D='January 1, 2027';OUT=next(d for d in('/home/claude/mainwt/data/','/home/claude/ai-maturity-tool/data/') if os.path.isdir(os.path.dirname(d.rstrip('/'))+'/.git') or os.path.isfile(os.path.dirname(d.rstrip('/'))+'/.git'));U='https://kylemcdougle.github.io/ai-maturity-tool/data/'
 tx1=lambda e:re.sub(r'\s+',' ',e.get_text(' ')).replace(' .','.').replace(' ,',',').strip()
 def wr(name,head,rows):
     f=io.StringIO();w=csv.writer(f);w.writerow(head);w.writerows(rows)
@@ -22,12 +22,7 @@ def csvs():
         for x in r.select('a[href^="/briefs/"]'):x.decompose()  # links to our own briefs make no sense in a spreadsheet
         c=r.find_all(['td','th']);R.append([re.sub(r'\.\s*\.$','.',tx1(x)) for x in c]+[c[-1].a['href']])
     n2=wr('permit-deadline-laws.csv',['state','covers','deadline','clock_starts','if_late','law','source'],R)
-    R=[]
-    for r in tbl('permit-software-map',124):
-        c=r.find_all('td');sm=c[2].small;note=tx1(sm) if sm else ''
-        if sm:sm.extract()
-        a=c[3].a['href'];y=re.search(r'\((\d{4})\)',c[3].get_text());R.append([tx1(c[0]),tx1(c[1]),r['data-k'],tx1(c[2]),note,y[1] if y else '',a])
-    n3=wr('permit-software-by-government.csv',['government','state','kind','software','note','source_year_if_known','source'],R)
+    n3=len(list(csv.reader(open(OUT+'permit-software-by-government.csv',encoding='utf-8-sig'))))-1  # made by content29.py from map2/final.json
     R=[['California licensing boards','California','State Auditor 2014-116',2015,'Estimate went from $28 million to $96 million for half of 37 offices. Testing took about 11 months, not 8 weeks.','https://information.auditor.ca.gov/reports/summary/2014-116'],
      ['San Diego','California','City Auditor OCA-19-011',2018,'Cost went from $10.9 million to $17.7 million, not counting staff time. Launch moved from May 2017 to February 2020.','https://www.sandiego.gov/sites/default/files/19-011_accela.pdf'],
      ['Montgomery County','Maryland','Inspector General 24-02',2023,'About $1.5 million was spent on a project that was ended, not counting staff time.','https://assets.montgomerycountymd.gov/files/OIG_24-02.pdf'],
@@ -40,7 +35,7 @@ def csvs():
     n4=wr('permit-project-reviews.csv',['place','state_or_country','record','year','what_it_says','source'],R)
     return n1,n2,n3,n4,tot
 def data():
-    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n3,n4)==(30,35,124,9) and tot==27131,(n1,n2,n3,n4,tot)
+    n1,n2,n3,n4,tot=csvs();n5=len(open(OUT+'permit-penalty-study.csv',encoding='utf-8-sig').read().strip().splitlines())-1;assert n5==38 and (n1,n2,n4)==(30,35,9) and n3>=355 and tot==27131,(n1,n2,n3,n4,tot)
     S=[('waits','How long permits take',f'permit-wait-times.csv',n1,f'The middle wait for a new-home permit in {n1} places. It is our own math from {tot:,} public permit records.',
         ['Place and state','Middle wait, fastest quarter and slowest tenth, in days','Number of permits counted, and a link to the city or county records'],
         'Some samples are small. San Francisco has only 22 permits in it and New York City has 26. The Kansas City and Honolulu records are older. Each office starts its clock in its own way.','/permit-wait-times/','See the ranking'),
@@ -50,14 +45,14 @@ def data():
        ('penalties','Late-permit penalties, before and after','permit-penalty-study.csv',n5,'The middle wait for a new-home permit, the year before and the year after three states added a penalty. Ten places had the penalty. The other rows are places that did not, in the same months.',
         ['Permits counted, middle wait and slowest tenth, for both years','The change, and the usual swing from month to month',f'A second file with <a href="{U}permit-penalty-study-counts.csv">the counts behind it</a>, so you can run it again'],
         'It shows what happened, not what caused it. The waits include days when the applicant was fixing plans. Ten places is a small group.','/do-penalties-make-permits-faster/','Read the study'),
-       ('software','Which government uses which software','permit-software-by-government.csv',n3,f'{n3} cities, counties and states, and the permit software each one names on its own page or record.',
-        ['Government, state and kind','Product name, and notes such as a planned switch','A link to the page that names it'],
-        'This is not market share. It shows what we could prove. Some governments use more than one product.','/permit-software-map/','See the map'),
+       ('software','Which government uses which software','permit-software-by-government.csv',n3,f'{n3} cities, counties, towns and state offices, and the permit or license software each one uses.',
+        ['Government, state, kind and number of people','The product now, the one before it, the start date and the price, where we found them','Links to the record or news story'],
+        'This is not market share. It shows what we could prove. Some governments use more than one product. A blank means the pages we read did not say.','/permit-software-map/','See the map'),
        ('reviews','What official reviews found','permit-project-reviews.csv',n4,f'{n4} public reviews of permit and license projects, from 2015 to 2026.',
         ['Place, record and year','One or two facts on cost, time or results','A link to the record'],
         'Auditors look for problems, and most reports describe a past moment. Nine records are not a study.','/permit-system-lessons-learned/','Read the lessons')]
     import repo_docs;repo_docs.write(S,OUT,U,D)
-    ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2026-12-31','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
+    ld={'@context':'https://schema.org','@graph':[{'@type':'Dataset','@id':'https://g3c.io/permit-data/#'+i,'name':t,'description':d+' '+w,'url':'https://g3c.io/permit-data/#'+i,'isAccessibleForFree':True,'license':'https://g3c.io/permit-data/#terms','dateModified':'2027-01-01','keywords':['building permits','permitting','state and local government'],'creator':{'@type':'Organization','name':'G3C','url':'https://g3c.io/'},'distribution':[{'@type':'DataDownload','encodingFormat':'text/csv','contentUrl':U+f}]} for i,t,f,n,d,_,w,_,_ in S]}
     ld=json.dumps(ld);assert '<' not in ld and '&' not in ld
     B=page('Permit data you can use',"Five free files on wait times, deadline laws, late-permit penalties, software and past projects. Put them in your report, your council memo or your class.",sc('market')+'\n\n<!-- wp:html -->\n<script type="application/ld+json">'+ld+'</script>\n<!-- /wp:html -->\n\n'+
      '\n\n'.join(grp(h(t,anchor=i)+'\n\n'+p(d)+'\n\n'+ls(cols_)+'\n\n'+p('<strong>Know the limits:</strong> '+w)+'\n\n'+btns([(f'Download {n} rows',U+f),(lt,lu)]),bg='secondary' if k%2 else 'accent-2') for k,(i,t,f,n,d,cols_,w,lu,lt) in enumerate(S))+'\n\n'+
