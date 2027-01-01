@@ -1,6 +1,6 @@
 # Permit data from G3C
 
-Files made on December 31, 2026. Free to use. Please name the source as "G3C, g3c.io/permit-data" with the date you downloaded it.
+Files made on January 1, 2027. Free to use. Please name the source as "G3C, g3c.io/permit-data" with the date you downloaded it.
 
 The files open in Excel, Google Sheets or any spreadsheet. Text is saved as UTF-8.
 
@@ -78,19 +78,24 @@ The files open in Excel, Google Sheets or any spreadsheet. Text is saved as UTF-
 
 ## Which government uses which software
 
-**[permit-software-by-government.csv](permit-software-by-government.csv)**, 124 rows. 124 cities, counties and states, and the permit software each one names on its own page or record.
+**[permit-software-by-government.csv](permit-software-by-government.csv)**, 355 rows. 355 cities, counties, towns and state offices, and the permit or license software each one uses.
 
 | Column | What it means |
 |---|---|
-| `government` | City, county or state |
+| `government` | City, county, town or state office |
 | `state` | State |
-| `kind` | City, county or state |
-| `software` | The product the government names |
-| `note` | For example, a planned switch |
-| `source_year_if_known` | Year of the source |
-| `source` | The page or record that names it |
+| `kind` | City, county, town or state |
+| `people_2020_census` | 2020 Census count, blank for state offices |
+| `software` | The product in use or bought |
+| `status` | In use, bought or planned, or from an older record |
+| `used_before` | The system before it, if we found one |
+| `started` | When it went live or was approved |
+| `price` | What a public record or news story says it cost. Terms differ, so read the source. |
+| `note` | Anything else worth knowing |
+| `source` | The main page or record |
+| `more_sources` | Other links, split by a semicolon |
 
-**Know the limits:** This is not market share. It shows what we could prove. Some governments use more than one product.
+**Know the limits:** This is not market share. It shows what we could prove. Some governments use more than one product. A blank means the pages we read did not say.
 
 [See the map](https://g3c.io/permit-software-map/)
 
